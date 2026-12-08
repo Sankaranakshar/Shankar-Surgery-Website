@@ -200,3 +200,57 @@ Nothing was deployed, no accounts were created and no DNS was touched. To undo, 
 - Akshar approves the plan and answers the 9 decisions in section 3.
 - Send Dr Sriram the questions in SEO-AUDIT.md section 7.
 - Then a new session starts Phase A (two home page designs) on a new branch, `site-v2`.
+
+---
+
+## 8 December 2026 (night): new website, Phase A (foundation) built locally
+
+Branch: `claude/site-v2-895bbe` (cut from `astro-rebuild`). Nothing merged, pushed or deployed. No accounts created, DNS untouched.
+
+### What changed
+- **Akshar's answers to the 9 decisions** are recorded in WEBSITE-PLAN.md section 3. Three differ from my recommendation: wait until all service pages are written before launching (4B); copy the project later for the sister company instead of building a shared two-site setup now (5B); a search box later, not on the first release (8B, wording "Add search" read this way, please confirm). Chinese pages are widened to **Chinese and Bahasa Melayu**.
+- **Design:** I built two home page designs (A clean and clinical, B warm and personal). Akshar chose **A**, with the instruction to keep the design and improve structure, content and usability. The two trial pages are removed again (they stay in the git history).
+- **New foundation** replaces the Webflow copy:
+  - One layout for every page: header, menu that works on phones without any code, footer, and a Book / Call / Email bar fixed to the bottom of the screen on phones.
+  - **Clinic facts file** (`src/sites/shankar-surgery/clinic.ts`): name, address, phone, hours, emergency number, appointment link, analytics ID, profile links, doctors with qualifications and short biographies. The header, footer, contact page, home page and the hidden search data all read from it.
+  - **Text lives in Markdown files** in `src/sites/shankar-surgery/content/` (pages, articles, services). Each file must have a title (60 characters or fewer), a description (155 or fewer) and a last-changed date; medical pages must also have an author, a reviewer and a review date, or the build stops.
+  - **Hidden search data** on every page: clinic (MedicalClinic) with address, hours and the Gleneagles, YouTube, LinkedIn links; doctors (Physician); breadcrumbs; page type and dates. No reviews or ratings, ever. Doctor titles that are not confirmed are not published.
+  - Automatic **sitemap with last-changed dates**, `robots.txt` allowing all search and AI crawlers (decision 7), `_redirects` (old /blog and /posts/srirams-first-blog now go to the Patient Education addresses, permanent 301), a **404 page**, and `_headers` (caching and basic security headers for Cloudflare).
+  - **Fonts stored on our own site** (Montserrat and Source Sans 3, 3 files, about 100 KB in total instead of 7 Google font families). Images are converted to WebP in several sizes automatically.
+  - Analytics: Google Analytics kept. A slot for the Cloudflare Web Analytics token is ready (decision 6C); it needs the token from Akshar's Cloudflare account.
+  - **Removed:** the Webflow import and check scripts, the Webflow CSS and JavaScript, the old images and the old page copies. They remain in the git history on `astro-rebuild`.
+- **Pages (skeletons, existing text only):** Home, About (with team), Services, Contact, Patient Education and the blog post. All old addresses work: /, /services, /about, /contact, /patient-education work directly; /blog and /posts/srirams-first-blog redirect.
+- **Structure and usability improvements, same design:** the Services page text is now real headings (Adults, Children, Consultation and second opinions, Less invasive surgery) with a "jump to" row of buttons; the long surgical technique descriptions are folded away by default; the home page cards link to the right part of Services; breadcrumbs on every inner page; the Contact page lists address, hours, phone, email and emergency number as separate cards with an "Open in Google Maps" link; the home page headline now says "heart, lung and blood vessel surgery" and the page title says "surgeon in Singapore".
+
+### Wording edits made while moving the text (please keep or reject)
+- "We specialise in a minimally invasive approach" became "We use a minimally invasive approach".
+- "determine the best approach" became "determine the most suitable approach" (the word "best" is on MOH's list, even in a clinical sense).
+- "We believe a less invasive approach ... is the way to go" became "We prefer a less invasive approach".
+- Dr Sriram's 2021 blog: "Knowledge sharing at best was limited to" became "Knowledge sharing was limited to" (same reason).
+- Biographies rewritten in the third person. Removed the running counts that go out of date ("a doctor for over 39 years", "a surgeon for 34 years", "over the last 5 years"). Dr Sriram should give fixed years instead (for example the year he qualified).
+- "Paediatric Practitioner" (Dr Bhavani) and "Adult Cardiothoracic Surgeon" (Dr Darren Lee) are **not shown anywhere**, and are kept out of the search data, until confirmed on the SMC register. Their qualifications and bios are shown.
+- The Google Maps screenshot on the old Contact page is not used (it is Google's image, and showed other businesses). A link to Google Maps is used instead.
+
+### Claims to confirm with Dr Sriram (the build prints these as warnings)
+"a technique we started in 1997" (beating-heart bypass), "a technique we started in 2015" (less invasive valve repair), "since 1987" (antenatal counselling). Such priority claims need to be provable; Dr Sriram confirms the years or the sentences change.
+
+### How it was tested (all local)
+- `npm run build` runs the **site checks** on every build and fails the build on any error: 7 pages, 2 redirects, 0 errors, 1 warning (the claim above). The checks cover: MOH banned words and similar phrases (list in `scripts/banned-words.json`), no forms, no WhatsApp, no review links or ratings, every link and in-page link, every old address resolves or redirects, redirect targets exist, one h1 per page and heading order, every image has a description, titles and descriptions present and not too long, canonical links, structured data (valid JSON, required clinic fields, phone and postcode match the clinic file, no unconfirmed titles, breadcrumbs), sitemap (every page listed, dates valid), robots file, first-load weight under 500 KB.
+- **Proof the banned-word check works:** I temporarily added "best", "world-class", "state-of-the-art", "five-star reviews" and a review link to the About page: the build failed with 5 errors. I then removed them and the build passed.
+- `npm run speed` (Lighthouse, simulated phone on a slow connection) for all 6 pages: performance 100, accessibility 100, best practices 100, SEO 100. Home page first load 403 KB (257 to 327 KB on the others; most of the home page figure is Google Analytics). Main image appears in 0.8 to 1.3 s (live Webflow site: 7.8 s).
+- Looked at every page on desktop width, and in the Browser pane at phone size (375 px wide): no sideways scrolling on any page, menu opens and works, call/email/book bar visible.
+- Not tested here (needs Cloudflare, Phase C): that Cloudflare applies the `_redirects` and `_headers` files, and real redirects on a live address.
+
+### What is NOT done or not verified
+- **MOH Annex A word list:** I could not download MOH's PDF (the link returned "not found"). `scripts/banned-words.json` was built from the rules summarised in SEO-AUDIT.md and MOH's published examples. It must be compared with the official Annex A and any missing word added. (Single most important open check.)
+- Structured data was checked by my own script, not by Google's Rich Results Test (needs a live address).
+- Google Business Profile address is not in the profile links yet (not supplied).
+- Doctor photos are the existing ones; the generic stock photo on the home page remains until the professional photo session (decision 2).
+- No Privacy notice or Terms page yet (Phase B). Google Analytics sets cookies; the privacy page should say so.
+- Cloudflare Pages build settings: Node 24 (file `.node-version`), command `npm run build`, output folder `dist`. Decided in Phase C with Akshar.
+
+### Next (Phase B needs)
+1. Dr Sriram's answers to SEO-AUDIT.md section 7 (hospitals, current roles, SMC titles for Dr Bhavani and Dr Darren, languages, publications, fixed years, insurance panels, suitable videos, author and reviewer names).
+2. Check `scripts/banned-words.json` against MOH's Annex A.
+3. Akshar: confirm decision 8 (search box) and whether to order the photo session.
+4. Then write: doctor profile page, home, about, your visit, contact, privacy, terms, aortic surgery, children's heart surgery (WEBSITE-PLAN.md section 4).

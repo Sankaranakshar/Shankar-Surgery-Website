@@ -1,5 +1,5 @@
 ---
-title: About Shankar Surgery
+title: Our approach, doctors and team
 description: How Shankar Surgery cares for patients with heart, lung and blood vessel conditions, and who our doctors and nurse are.
 heading: Why Shankar Surgery?
 intro: Our team of doctors will help you with your heart, lung and blood vessel problems. We take the time you need, with unhurried consultations.

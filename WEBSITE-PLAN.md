@@ -50,7 +50,7 @@ Answers are in the last column. Where Akshar's answer differs from the recommend
 | 6 | **Visitor statistics** | A) Keep Google Analytics. B) Switch to Cloudflare Web Analytics (free, no cookies, simpler). C) Both. | **C** for the first 3 months, then decide. Google Analytics keeps the history; Cloudflare's needs no cookie notice. | **6C.** Keep Google Analytics and add Cloudflare Web Analytics for the first 3 months, then decide. |
 | 7 | **AI tools reading the site** | A) Allow all AI crawlers. B) Allow AI search (ChatGPT search, Perplexity), block AI training. | **A.** The goal is to be known by AI tools; the content is public information about the clinic. Can be changed in one line at any time. | **7A.** Allow all AI crawlers. |
 | 8 | **Patient Education search box** | A) Remove it until there are 10 or more articles. B) Add a search later. | **A.** One article does not need search; the old box only works on Webflow. | **8B, changed.** Add a search later. His wording was "Add search"; read as: no search box on the first release, search is built later (to confirm, see note below). |
-| 9 | **Chinese pages** | A) Later phase, with a qualified Chinese-reading reviewer. B) Not at all. | **A**, after the English service pages are live. | **9A, widened.** Translations later, into **Chinese and Bahasa Melayu**, each checked by a qualified reader of that language. The build keeps the address structure ready for /zh and /ms. |
+| 9 | **Translations (Chinese pages)** | A) Later phase, with a qualified Chinese-reading reviewer. B) Not at all. | **A**, after the English service pages are live. | **9A, widened.** Translations later, into **Chinese and Bahasa Melayu**, each checked by a qualified reader of that language. The build keeps the address structure ready for /zh and /ms. |
 
 Note on decision 8: if Akshar meant a search box on the first release, say so and it will be added (a simple search of the site's own pages is free but is extra work and extra code to maintain).
 
@@ -140,6 +140,8 @@ Aim: 1,000 to 2,000 words per service page, written for patients and families, n
 
 ## 9. Sister company (built in from the start, used later)
 
+**Update 8 Dec 2026:** Akshar chose to copy the project later and edit the copy (decision 5B). The build already keeps each site's facts, text and photos in their own folder (`src/sites/shankar-surgery/`), so the copy only needs a new folder and one line changed in `src/site.ts`.
+
 - One codebase with a shared design and shared code.
 - Each site has its own folder: clinic facts, text, logo, colours, domain.
 - Each site is published as its own Cloudflare Pages project on its own domain, with its own Google Business Profile.
@@ -178,7 +180,7 @@ Order of writing: doctor profile, home, about and team, your visit, contact, aor
 
 | Phase | What | Rough effort |
 |---|---|---|
-| A. Foundation | 2 home page designs; after your pick: clinic facts file, page templates, header and footer, structured data, banned-word check, speed checks | about 2 working sessions |
+| A. Foundation (**built 8 Dec 2026, see STATUS.md**) | 2 home page designs; after your pick: clinic facts file, page templates, header and footer, structured data, banned-word check, speed checks | about 2 working sessions |
 | B. Core pages | Home, doctor profile, about and team, services overview, your visit, contact, privacy, terms, aortic surgery, children's heart surgery | depends on Dr Sriram's answers and review time |
 | C. Staging and launch | Cloudflare staging, full test, sign-off, DNS switch | about 1 working session plus your and Dr Sriram's checks |
 | D. Growth | Remaining service pages one at a time, for-doctors page, monthly articles, Chinese pages | ongoing |
