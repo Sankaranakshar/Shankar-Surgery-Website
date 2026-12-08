@@ -12,9 +12,9 @@ export const home = {
   heroAlt: 'Adult and child hands holding a small red heart, with a stethoscope beside them',
   areasHeading: 'What we treat',
   areas: [
-    { icon: 'heart', title: 'Heart disease', text: 'We manage patients with congenital heart disease and acquired valve and coronary disease.', href: '/services#adult' },
-    { icon: 'vessel', title: 'Blood vessel disease', text: 'We manage major vascular disease, including aortic aneurysm in adults and Marfan’s and Loeys-Dietz syndrome in children.', href: '/services#adult' },
-    { icon: 'lung', title: 'Lung conditions', text: 'We manage patients with lung disease, including tumours, and lung failure on ECMO, which supports breathing while the lung recovers.', href: '/services#adult' },
+    { icon: 'heart', title: 'Heart disease', text: 'We manage patients with congenital heart disease and acquired valve and coronary disease.', href: '/services#adults' },
+    { icon: 'vessel', title: 'Blood vessel disease', text: 'We manage major vascular disease, including aortic aneurysm in adults and Marfan’s and Loeys-Dietz syndrome in children.', href: '/services#adults' },
+    { icon: 'lung', title: 'Lung conditions', text: 'We manage patients with lung disease, including tumours, and lung failure on ECMO, which supports breathing while the lung recovers.', href: '/services#adults' },
     { icon: 'child', title: 'Children’s heart surgery', text: 'We offer antenatal counselling, surgery for complex heart defects and long term follow-up care.', href: '/services#children' },
   ],
   approachHeading: 'Why Shankar Surgery',

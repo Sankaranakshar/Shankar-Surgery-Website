@@ -10,9 +10,16 @@ import hero from '../sites/shankar-surgery/assets/hands-heart.png';
 import model from '../sites/shankar-surgery/assets/heart-model.jpg';
 import sriramPhoto from '../sites/shankar-surgery/assets/dr-sriram-shankar.jpg';
 import bhavaniPhoto from '../sites/shankar-surgery/assets/dr-bhavani-sriram.jpg';
+import darrenPhoto from '../sites/shankar-surgery/assets/dr-darren-lee.jpg';
+import manjitPhoto from '../sites/shankar-surgery/assets/ms-manjit-kaur.jpg';
 
 const sriram = clinic.doctors[0];
 const bhavani = clinic.doctors[1];
+const others = [
+  { id: bhavani.slug, name: bhavani.name, photo: bhavaniPhoto, line: bhavani.qualifications },
+  { id: clinic.doctors[2].slug, name: clinic.doctors[2].name, photo: darrenPhoto, line: clinic.doctors[2].shortQualifications ?? clinic.doctors[2].qualifications },
+  { id: 'ms-manjit-kaur', name: clinic.team[0].name, photo: manjitPhoto, line: clinic.team[0].role },
+];
 const nodes = [
   webPageNode({ path: '/', title: home.title, description: home.description, updated: new Date(home.updated) }),
   doctorNode(sriram), doctorNode(bhavani),
@@ -92,7 +99,12 @@ const icons: Record<string, string> = {
         </div>
       </div>
       <div class="team">
-        <div class="member"><Image src={bhavaniPhoto} alt={bhavani.name} width={160} format="webp" /><div><h3>{bhavani.name}</h3><p>{bhavani.qualifications}</p></div></div>
+        {others.map((m) => (
+          <a class="member" href={`/about#${m.id}`}>
+            {m.photo && <Image src={m.photo} alt="" width={160} format="webp" />}
+            <div><h3>{m.name}</h3><p>{m.line}</p></div>
+          </a>
+        ))}
       </div>
     </div>
   </section>

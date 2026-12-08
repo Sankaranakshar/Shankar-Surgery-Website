@@ -73,7 +73,7 @@
     .quals { font-family: var(--heading); font-size: .95rem; color: var(--muted); margin: -.2rem 0 .2rem; }
     .role { font-weight: 700; color: var(--red); font-family: var(--heading); margin: 0 0 1rem; }
     .team { display: grid; gap: 1rem; margin-top: 2rem; }
-    .member { display: flex; gap: 1rem; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 1rem; }
+    .member { text-decoration: none; display: flex; gap: 1rem; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 1rem; }
     .member img { width: 5rem; height: 5rem; border-radius: 50%; object-fit: cover; flex: none; }
     .member h3 { margin: 0; font-size: 1.05rem; } .member p { margin: 0; color: var(--muted); font-size: .95rem; }
 
@@ -150,3 +150,9 @@
     .person h3 { margin-bottom: .1rem; }
     [aria-current="page"] { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 6px; }
     @media (min-width: 48rem) { .person { grid-template-columns: 12rem 1fr; gap: 2rem; } .person-photo { width: 12rem; height: 14rem; } }
+
+    .prose > :first-child { margin-top: 0; }
+    .page-head + section { padding-top: 2rem; }
+    .visit .btn-light { color: var(--navy); }
+    .visit .btn-line-light { color: #fff; }
+    .contact-grid h2, .list-cards h2 { margin-top: 0; }

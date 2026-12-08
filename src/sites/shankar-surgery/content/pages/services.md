@@ -7,7 +7,7 @@ updated: 2026-12-08
 order: 2
 ---
 
-<h2 id="adult">Adults</h2>
+## Adults
 
 ### Coronary heart disease
 
@@ -25,7 +25,7 @@ We offer surgery for patients with aortic aneurysm in the thoracic and abdominal
 
 We manage patients with lung disease, including malignancy and mediastinal tumours, preferring a less invasive approach to their care. We manage patients with lung failure on ECMO, which is to support breathing while the lung recovers. We manage chest wall defects.
 
-<h2 id="children">Children</h2>
+## Children
 
 ### Congenital heart disorders
 
@@ -43,7 +43,7 @@ We manage chest wall defects in children. We have performed tracheal surgery bot
 
 We provide long term follow-up care for patients with congenital defects. We spend time on health education that helps parents and patients understand the underlying condition and the way forward.
 
-<h2 id="consultation">Consultation and second opinions</h2>
+## Consultation and second opinions
 
 ### Second opinion
 
@@ -63,7 +63,7 @@ The chest X-ray is reviewed carefully, to look at the lie of the rib spaces and 
 
 We explain the defect and the need for intervention, if there is one, to help patients understand. We discuss the choice of surgical approach between conventional and less invasive. The patient and family then decide on the approach to take.
 
-<h2 id="less-invasive">Less invasive surgery</h2>
+## Less invasive surgery
 
 Every patient has individualised surgery that is carefully planned for appropriate access. The descriptions below explain how less invasive surgery is done. They are written for readers who want the detail.
 

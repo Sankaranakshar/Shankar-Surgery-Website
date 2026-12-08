@@ -14,8 +14,9 @@ interface Props {
   medical?: { author: string; reviewer: string; reviewed: Date };
   headings?: { depth: number; slug: string; text: string }[];
   wide?: boolean;
+  hideVisit?: boolean;
 }
-const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false } = Astro.props;
+const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false } = Astro.props;
 const jump = headings.filter((h) => h.depth === 2);
 const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
 const author = medical ? doctorOf(medical.author) : null;
@@ -52,5 +53,5 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
       )}
     </div>
   </section>
-  <Visit />
+  {!hideVisit && <Visit />}
 </Base>

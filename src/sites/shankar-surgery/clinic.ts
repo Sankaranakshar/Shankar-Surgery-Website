@@ -10,6 +10,7 @@ export interface Doctor {
   slug: string;
   name: string; // as shown, with honorific
   qualifications: string;
+  shortQualifications?: string; // for small cards where the full list is too long
   title: string | null; // specialist title exactly as on the SMC register, or null
   titleConfirmed: boolean; // false: the title is NOT shown on the website yet
   photo?: string; // file name inside this site's assets folder
@@ -95,6 +96,7 @@ export const clinic = {
     {
       slug: 'dr-darren-lee',
       name: 'Dr Darren Hai Liang Lee',
+      shortQualifications: 'MRCSEd and MRCS(Glasgow)',
       qualifications: 'MB, BCh, BAO, BA (University of Dublin), MRCSEd and MRCS(Glasgow)',
       // The current site says "Adult Cardiothoracic Surgeon". Waiting for the SMC register check.
       title: null,

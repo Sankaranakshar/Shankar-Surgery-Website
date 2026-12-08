@@ -8,7 +8,7 @@ const d = entry.data;
 const a = clinic.address;
 const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${clinic.address.building} ${clinic.address.street} Singapore ${clinic.address.postalCode}`)}`;
 ---
-<PageLayout title={d.title} description={d.description} path="/contact" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} trail={[{ name: 'Contact', path: '/contact' }]}>
+<PageLayout title={d.title} description={d.description} path="/contact" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} hideVisit trail={[{ name: 'Contact', path: '/contact' }]}>
   <div class="actions" style="margin:0 0 1rem">
     <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
     <a class="btn btn-ghost" href={clinic.phoneLink}>Call {clinic.phone}</a>

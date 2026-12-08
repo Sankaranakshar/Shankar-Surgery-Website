@@ -10,8 +10,8 @@ const people = [
   ...clinic.team.map((t) => ({ name: t.name, quals: '', role: t.role, photo: photo(t.photo), bio: t.bio, id: t.name.toLowerCase().replace(/\W+/g, '-') })),
 ];
 ---
-<section aria-labelledby="team" style="padding-top:0">
-  <div class="wrap">
+<section aria-labelledby="team" style="padding:0">
+  <div>
     <h2 id="team">Our team</h2>
     <div class="people">
       {people.map((p) => (
