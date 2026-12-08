@@ -90,16 +90,16 @@ Only the preview changed. To undo, restore a Webflow backup from before 8 Decemb
 - Webflow's JavaScript is gone. Two small pieces of our own replace it: the mobile menu and the Services tabs (also usable with a keyboard).
 - Added: `robots.txt`, `sitemap.xml` (the six pages, no /search) and `_redirects` (/blog goes to /patient-education with a permanent 301 redirect).
 - The Services video now uses Vimeo's own player address instead of Webflow's embed service (the video is the same).
-- Contact form: NOT rebuilt. A red dashed box marked "PLACEHOLDER" stands where it was, with Call and Email buttons. Waiting for Akshar's decision (see below).
+- Contact form: replaced by two buttons, "Call +65 6479 7718" and "Email us" (opens the visitor's own email to healthyheart@shankarsurgery.com). Akshar's decision, 8 Dec 2026: no form, so no patient message (which may contain health data) passes through the website. The buttons sit in the same light band where the form was.
 
 ### How it was tested
 - Automatic check (`npm run check`) against the live preview, all pages: titles, descriptions, social tags, canonicals, H1/H2 order, structured data, page custom code, Analytics, footer, appointment links, every image present, robots/sitemap/redirect files. All passed.
-- Full-page screenshots of both sites at desktop (1440 wide), tablet (768) and mobile (375), compared pixel by pixel. Home, Services, Patient Education and the article: identical (Services on mobile: tiny JPEG speckles only). About: identical except tiny compression speckles in two photos, not visible. Contact: differs only where the form placeholder is.
+- Full-page screenshots of both sites at desktop (1440 wide), tablet (768) and mobile (375), compared pixel by pixel. Home, Services, Patient Education and the article: identical (Services on mobile: tiny JPEG speckles only). About: identical except tiny compression speckles in two photos, not visible. Contact: differs only where the form was (now the two buttons).
 - In the browser: mobile menu opens and closes the same way as the preview; Services tabs switch correctly and open on "Adult"; map and video load; no console errors; no files load from Webflow.
 - Not tested locally: the /blog redirect (the local preview server ignores `_redirects`; it only works on Cloudflare). The file itself was checked.
 
 ### Open questions for Akshar
-1. Contact form (messages may contain health data): A) a form that emails each message to the clinic and stores nothing, or B) no form, only Call and Email buttons.
+1. DECIDED: contact form replaced by Call and Email buttons (see above). Still open: the Contact page intro says questions can be sent "through the form below". That text comes from the preview, so it should be changed in Webflow (with Dr Sriram's sign-off) and re-copied, for example to "...through the buttons below or the telephone numbers on this page".
 2. Patient Education has a search box that uses Webflow's search page (/search). On the new site that page does not exist, so searching shows "Page Not Found". Options: remove the box (there is only one article), or point it at a Google search of the site.
 3. The structured data still names the logo by its Webflow address. Before the Webflow plan is cancelled, it must point at our own copy, otherwise Google sees a broken logo.
 
@@ -107,6 +107,10 @@ Only the preview changed. To undo, restore a Webflow backup from before 8 Decemb
 - `npm run import` re-copies everything from the preview (run it again after any Webflow edit; the preview is still being changed today).
 - `npm run build`, then `npm run check` compares the result with the preview.
 - `npm run preview` shows the built site at http://localhost:4321.
+
+### Contact buttons: how they were tested
+- Built the site, `npm run check` passed on all pages.
+- In the browser on desktop and phone size: both buttons show, are the same size, call +65 6479 7718 and email healthyheart@shankarsurgery.com. On a phone they stack one above the other. No console errors. The space below them is the Google map loading, the same as on the preview.
 
 ### How to roll back
 Nothing was deployed, no accounts were created and no DNS was touched. To undo, delete the branch `astro-rebuild` or the `Website` folder. The Webflow site is unaffected.
