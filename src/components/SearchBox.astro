@@ -1,0 +1,22 @@
+---
+// Site search (Pagefind). The search index is built when the site is built, so search does not work in
+// `npm run dev`; use `npm run build && npm run preview` to try it. No form is used: the box is drawn by script.
+---
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<div id="site-search" role="search" aria-label="Search this website"></div>
+<noscript><p>Search needs JavaScript. You can also call us on the number at the top of the page.</p></noscript>
+<script is:inline src="/pagefind/pagefind-ui.js"></script>
+<script is:inline>
+  window.addEventListener('DOMContentLoaded', function () {
+    if (!window.PagefindUI) return;
+    var ui = new PagefindUI({
+      element: '#site-search', processResult: function (r) { r.url = r.url.replace(/\.html$/, ''); return r; }, showImages: false, showSubResults: false, resetStyles: false, autofocus: false,
+      translations: { placeholder: 'Search this website', zero_results: 'No pages found for [SEARCH_TERM]. Try a simpler word, or call the clinic.' }
+    });
+    var q = new URLSearchParams(location.search).get('q');
+    if (q) ui.triggerSearch(q);
+  });
+</script>
+<style is:global>
+  #site-search { --pagefind-ui-primary: #003049; --pagefind-ui-text: #1b2a34; --pagefind-ui-background: #fff; --pagefind-ui-border: #d9e2e8; --pagefind-ui-tag: #eef4f8; --pagefind-ui-border-width: 2px; --pagefind-ui-border-radius: 12px; --pagefind-ui-font: 'Source Sans 3', system-ui, sans-serif; margin: 1.5rem 0; }
+</style>

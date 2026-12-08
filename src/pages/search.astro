@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import SearchBox from '../components/SearchBox.astro';
+---
+<Base title="Search" description="Search the Shankar Surgery website for services, conditions, doctors and patient education articles." path="/search" noindex trail={[{ name: 'Search', path: '/search' }]}>
+  <div class="page-head"><div class="wrap">
+    <Breadcrumbs trail={[{ name: 'Home', path: '/' }, { name: 'Search', path: '/search' }]} />
+    <h1>Search this website</h1>
+    <p class="lead">Type a word such as "valve", "aorta" or "second opinion".</p>
+  </div></div>
+  <section><div class="wrap prose"><SearchBox /></div></section>
+</Base>

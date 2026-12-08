@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import search from './scripts/search-integration.mjs';
 import checks from './scripts/checks-integration.mjs';
 
 export default defineConfig({
@@ -8,5 +9,6 @@ export default defineConfig({
   // https://shankarsurgery.com/about with no trailing slash, matching the addresses Google already knows.
   trailingSlash: 'never',
   build: { format: 'file' },
-  integrations: [checks()],
+  // The search index is built first so the checks can see its files.
+  integrations: [search(), checks()],
 });

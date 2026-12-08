@@ -208,7 +208,7 @@ Nothing was deployed, no accounts were created and no DNS was touched. To undo, 
 Branch: `claude/site-v2-895bbe` (cut from `astro-rebuild`). Nothing merged, pushed or deployed. No accounts created, DNS untouched.
 
 ### What changed
-- **Akshar's answers to the 9 decisions** are recorded in WEBSITE-PLAN.md section 3. Three differ from my recommendation: wait until all service pages are written before launching (4B); copy the project later for the sister company instead of building a shared two-site setup now (5B); a search box later, not on the first release (8B, wording "Add search" read this way, please confirm). Chinese pages are widened to **Chinese and Bahasa Melayu**.
+- **Akshar's answers to the 9 decisions** are recorded in WEBSITE-PLAN.md section 3. Three differ from my recommendation: wait until all service pages are written before launching (4B); copy the project later for the sister company instead of building a shared two-site setup now (5B); search added now (8B; Akshar confirmed after I first read "Add search" as later). Chinese pages are widened to **Chinese and Bahasa Melayu**.
 - **Design:** I built two home page designs (A clean and clinical, B warm and personal). Akshar chose **A**, with the instruction to keep the design and improve structure, content and usability. The two trial pages are removed again (they stay in the git history).
 - **New foundation** replaces the Webflow copy:
   - One layout for every page: header, menu that works on phones without any code, footer, and a Book / Call / Email bar fixed to the bottom of the screen on phones.
@@ -221,6 +221,8 @@ Branch: `claude/site-v2-895bbe` (cut from `astro-rebuild`). Nothing merged, push
   - **Removed:** the Webflow import and check scripts, the Webflow CSS and JavaScript, the old images and the old page copies. They remain in the git history on `astro-rebuild`.
 - **Pages (skeletons, existing text only):** Home, About (with team), Services, Contact, Patient Education and the blog post. All old addresses work: /, /services, /about, /contact, /patient-education work directly; /blog and /posts/srirams-first-blog redirect.
 - **Structure and usability improvements, same design:** the Services page text is now real headings (Adults, Children, Consultation and second opinions, Less invasive surgery) with a "jump to" row of buttons; the long surgical technique descriptions are folded away by default; the home page cards link to the right part of Services; breadcrumbs on every inner page; the Contact page lists address, hours, phone, email and emergency number as separate cards with an "Open in Google Maps" link; the home page headline now says "heart, lung and blood vessel surgery" and the page title says "surgeon in Singapore".
+
+- **Site search (added later the same night, at Akshar's request):** a search box on Patient Education and a /search page (hidden from Google), built with Pagefind (free, runs inside the build, no server). Searches the text of About, Services, Contact and the articles. Results link to clean addresses. Tested in the Browser pane ("valve" and "aortic" find the Services page). It does not work in `npm run dev`; use `npm run build` then `npm run preview`. The Lighthouse speed check still gives 100 on all measures (the /search page is hidden from Google on purpose, so SEO is not scored there). Patient Education first load is now 291 KB.
 
 ### Wording edits made while moving the text (please keep or reject)
 - "We specialise in a minimally invasive approach" became "We use a minimally invasive approach".
@@ -252,5 +254,5 @@ Branch: `claude/site-v2-895bbe` (cut from `astro-rebuild`). Nothing merged, push
 ### Next (Phase B needs)
 1. Dr Sriram's answers to SEO-AUDIT.md section 7 (hospitals, current roles, SMC titles for Dr Bhavani and Dr Darren, languages, publications, fixed years, insurance panels, suitable videos, author and reviewer names).
 2. Check `scripts/banned-words.json` against MOH's Annex A.
-3. Akshar: confirm decision 8 (search box) and whether to order the photo session.
+3. Akshar: whether to order the photo session.
 4. Then write: doctor profile page, home, about, your visit, contact, privacy, terms, aortic surgery, children's heart surgery (WEBSITE-PLAN.md section 4).
