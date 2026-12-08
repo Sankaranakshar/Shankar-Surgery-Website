@@ -309,3 +309,18 @@ Akshar chose "Safe pages + draft medical pages". Pages that only state facts alr
 3. **Dr Sriram's profile:** add hospitals, languages, publications and videos once he answers SEO-AUDIT.md section 7. "Training", "Career" and "Less invasive surgery" reuse the current wording.
 4. **Draft pages:** Dr Sriram must read both. The short plain explanations (what an aorta is, what congenital means, what a redo operation is) are new wording. After his review: delete `draft: true`, add `reviewer` and `reviewed`, link from the Services page, build and run the speed check.
 5. Still open from before: the MOH Annex A comparison, Akshar's decision on the photo session, the Google Business Profile address, Dr Bhavani's and Dr Darren's SMC titles.
+
+---
+
+## 8 December 2026 (night, last): wording shortened
+
+### Why
+Akshar said all the pages were too wordy.
+
+### What changed (words only; no layout or facts changed)
+- Shortened the home page, About, Services, Contact, Dr Sriram's profile, Your visit, Privacy, Terms and the two draft pages. Repeated sentences and long phrases were removed. Pages are about 25 to 45 percent shorter (for example About 190 to 115 words, Privacy 509 to 300, Terms 373 to 286).
+- Not touched: Dr Sriram's own blog article, and the "how less invasive surgery is done" detail on the Services page (it is folded away and written for readers who want the detail).
+- Meaning check for Dr Sriram: three phrases were reworded in plainer words. "concomitant electrophysiological resetting of the heart rhythm" is now "reset the heart rhythm during the same operation (electrophysiological resetting)"; "malignancy and mediastinal tumours" is now "cancer and tumours in the centre of the chest"; "minimally invasive" on the services text is now "less invasive". Please have him confirm these.
+
+### How it was tested
+Build: 12 pages, 0 errors, the same 1 warning (the "started in 1997 / 2015" claim). Looked at home and Services in the Browser pane. The speed check was not rerun, because only text got shorter.

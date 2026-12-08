@@ -2,7 +2,7 @@
 title: Heart, lung and vascular surgery services
 description: Surgery for heart, lung and blood vessel conditions in adults and children at Shankar Surgery, Singapore, and second opinions.
 heading: Cardiothoracic, paediatric and vascular surgery
-intro: The doctors at Shankar Surgery manage a wide range of heart, lung and blood vessel problems for both children and adults.
+intro: Heart, lung and blood vessel surgery for adults and children.
 updated: 2026-12-08
 order: 2
 ---
@@ -11,61 +11,59 @@ order: 2
 
 ### Coronary heart disease
 
-We manage coronary artery blockages in both children and adults. All procedures are performed on a beating heart, a technique we started in 1997. We prefer arterial conduits (grafts taken from arteries).
+Surgery for blocked coronary arteries, in children and adults. All procedures are done on a beating heart, a technique we started in 1997. We prefer grafts taken from arteries.
 
 ### Heart valve disorders
 
-We manage heart valve problems in all age groups. Heart valve repair is preferred in most patients. We prefer a less invasive approach, a technique we started in 2015. We also perform concomitant electrophysiological resetting of the heart rhythm.
+Valve problems in all age groups. We prefer valve repair in most patients, and a less invasive approach, a technique we started in 2015. We also reset the heart rhythm during the same operation (electrophysiological resetting).
 
 ### Aortic aneurysm and vascular disease
 
-We offer surgery for patients with aortic aneurysm in the thoracic and abdominal aorta. We offer valve sparing aortic root repair. We perform redo aortic surgery.
+Surgery for aortic aneurysm in the chest and abdomen, valve sparing aortic root repair, and redo aortic surgery.
 
 ### Lung health and ventilation
 
-We manage patients with lung disease, including malignancy and mediastinal tumours, preferring a less invasive approach to their care. We manage patients with lung failure on ECMO, which is to support breathing while the lung recovers. We manage chest wall defects.
+Lung disease, including cancer and tumours in the centre of the chest, with a less invasive approach preferred. Lung failure needing ECMO (breathing support while the lung recovers). Chest wall defects.
 
 ## Children
 
 ### Congenital heart disorders
 
-We offer antenatal counselling and also create individualised algorithms of care (since 1987). We perform surgery for patients with complex heart defects. We use a minimally invasive approach to surgery, especially in patients who need re-operative or redo surgery.
+Antenatal counselling and an individual plan of care (since 1987). Surgery for complex heart defects, using a less invasive approach, especially for a repeat (redo) operation.
 
 ### Heart defects found later in childhood
 
-Sometimes heart defects are diagnosed later in a child's life. These are usually holes in the heart in the atrial or ventricular septum. We now offer repair using minimally invasive techniques.
+Some defects are found later in childhood, usually holes between the heart's chambers (atrial or ventricular septum). We repair these with less invasive techniques.
 
 ### Chest and airway conditions in children
 
-We manage chest wall defects in children. We have performed tracheal surgery both for tracheal stenosis and for tracheomalacia. We manage congenital lung malformations.
+Chest wall defects, congenital lung malformations, and windpipe (tracheal) surgery for stenosis and tracheomalacia.
 
 ### Long term heart health
 
-We provide long term follow-up care for patients with congenital defects. We spend time on health education that helps parents and patients understand the underlying condition and the way forward.
+Long term follow-up for congenital defects, with time spent helping parents and patients understand the condition and the way forward.
 
 ## Consultation and second opinions
 
 ### Second opinion
 
-If you have been diagnosed with a heart, lung or vascular condition and would like clarity on the way forward, we can review your reports, scans and treatment plan and give you an independent second opinion.
+We review your reports, scans and treatment plan and give an independent second opinion.
 
 ### Medico-legal opinions
 
-We provide medical opinions for healthcare disputes and medico-legal cases.
+Medical opinions for healthcare disputes and medico-legal cases.
 
 ### Clinical assessment
 
-In the assessment phase the defect is diagnosed, investigations are reviewed and clinical decisions are made on the need for intervention.
-
-The chest X-ray is reviewed carefully, to look at the lie of the rib spaces and determine the most suitable approach to the aorta, the vena cava and the right atrium, all of which provide access for cardiopulmonary bypass, and to identify the surface marking of the underlying defect. Occasionally we do a CT scan.
+We diagnose the defect, review your tests and decide whether surgery is needed. We study the chest X-ray, and occasionally a CT scan, to plan the most suitable approach.
 
 ### Family counselling
 
-We explain the defect and the need for intervention, if there is one, to help patients understand. We discuss the choice of surgical approach between conventional and less invasive. The patient and family then decide on the approach to take.
+We explain the defect and whether surgery is needed, and discuss conventional against less invasive surgery. You and your family then decide.
 
 ## Less invasive surgery
 
-Every patient has individualised surgery that is carefully planned for appropriate access. The descriptions below explain how less invasive surgery is done. They are written for readers who want the detail.
+The descriptions below explain how less invasive surgery is done, for readers who want the detail.
 
 <details class="more">
 <summary>Less invasive cardiac surgery in adults</summary>

@@ -2,7 +2,7 @@
 title: Heart surgery for children
 description: Care for babies and children with congenital heart defects at Shankar Surgery, Singapore, from antenatal counselling to long term follow-up.
 heading: Heart surgery for children
-intro: Care for babies and children born with a heart defect, and for children whose defect is found later, together with their families.
+intro: Care for babies and children with a heart defect, and for children whose defect is found later, together with their families.
 author: Dr Sriram Shankar
 updated: 2026-12-08
 order: 2
@@ -11,24 +11,24 @@ draft: true
 
 ## Before birth
 
-We offer antenatal counselling, which means meeting parents before the baby is born when a heart problem has been found, and we create an individualised plan of care for the child.
+Antenatal counselling: we meet parents before the baby is born when a heart problem has been found, and plan the child's care.
 
 ## Congenital heart defects
 
-Congenital means present from birth. We perform surgery for children with complex heart defects. We use a less invasive approach to surgery, especially in children who need a repeat (redo) operation.
+Congenital means present from birth. We operate on complex heart defects, using a less invasive approach where possible, especially for a repeat (redo) operation.
 
-## Defects found later in childhood
+## Defects found later
 
-Sometimes a heart defect is found later in a child's life. These are usually holes in the heart in the wall between the upper chambers (atrial septum) or the lower chambers (ventricular septum). We now offer repair using less invasive techniques. You can read how this surgery is done on the [services page](/services#less-invasive-surgery).
+Some defects are found later in childhood, usually holes between the heart's chambers (atrial or ventricular septum). We repair these with less invasive techniques. See [how this surgery is done](/services#less-invasive-surgery).
 
-## Chest and airway conditions in children
+## Chest and airway conditions
 
-We manage chest wall defects and congenital lung malformations in children. We have performed windpipe (tracheal) surgery for tracheal stenosis and for tracheomalacia.
+Chest wall defects, congenital lung malformations, and windpipe (tracheal) surgery for stenosis and tracheomalacia.
 
 ## Assessment and family counselling
 
-The defect is diagnosed, the tests are reviewed and the need for surgery is decided. We then explain the defect and the need for surgery, if there is one, so that you understand. We discuss the choice between conventional and less invasive surgery, and you and your family decide on the approach.
+We diagnose the defect, review the tests and decide whether surgery is needed. We explain this, discuss conventional against less invasive surgery, and you and your family decide.
 
 ## Long term follow-up
 
-We provide long term follow-up care for patients with congenital defects. We spend time on health education that helps parents and patients understand the underlying condition and the way forward.
+Follow-up care for congenital defects, with time spent helping parents and patients understand the condition and the way forward.
