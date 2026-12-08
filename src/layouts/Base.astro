@@ -19,7 +19,7 @@ interface Props {
 }
 const { title, description, path, trail = [], nodes = [], noindex = false } = Astro.props;
 const fullTitle = path === '/' ? title : `${title} | ${clinic.name}`;
-const canonical = new URL(path, clinic.url).toString().replace(/(.)\/$/, '$1');
+const canonical = new URL(path, clinic.url).toString();
 const logoImg = await getImage({ src: logo, width: 512, format: 'png' });
 const iconImg = await getImage({ src: logo, width: 64, format: 'png' });
 const touchImg = await getImage({ src: logo, width: 180, format: 'png' });

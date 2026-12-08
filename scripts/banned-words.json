@@ -1,0 +1,43 @@
+{
+  "_about": "Words and phrases that must never appear on the website. Based on MOH's Healthcare Services (Advertisement) Regulations 2021 FAQ (Annex A, praise words), SMC Ethical Code G2 and the rules in SEO-AUDIT.md section 6. IMPORTANT: this list was compiled from the rules summarised in SEO-AUDIT.md and MOH's published examples; the official Annex A PDF could not be downloaded on 8 Dec 2026, so check this list against it and add any missing word. Each entry is a regular expression (case-insensitive). 'banned' stops the build. 'review' only prints a warning for a human to look at.",
+  "banned": [
+    { "word": "best", "pattern": "\\bbest\\b" },
+    { "word": "leading (praise)", "pattern": "\\bleading\\b(?! to\\b| up to\\b| cause\\b| causes\\b| edge\\b)" },
+    { "word": "premier", "pattern": "\\bpremier\\b" },
+    { "word": "foremost", "pattern": "\\bforemost\\b" },
+    { "word": "renowned", "pattern": "\\brenowned\\b" },
+    { "word": "famous", "pattern": "\\bfamous\\b" },
+    { "word": "pioneer", "pattern": "\\bpioneer" },
+    { "word": "number one / No. 1", "pattern": "\\b(number one|no\\.? ?1|#1)\\b" },
+    { "word": "top-rated / top surgeon", "pattern": "\\btop[- ](rated|notch|class|tier|surgeon|doctor|specialist|clinic|centre|center)\\b" },
+    { "word": "first-claim", "pattern": "\\b(first[- ]class|first of its kind|first and only|first in (singapore|asia|the region)|(singapore|asia|world)'?s? first|the first (surgeon|doctor|clinic|centre|center|to))\\b" },
+    { "word": "unique", "pattern": "\\bunique(ly)?\\b" },
+    { "word": "outstanding", "pattern": "\\boutstanding\\b" },
+    { "word": "excellent / excellence", "pattern": "\\bexcellen(t|ce)\\b" },
+    { "word": "superior", "pattern": "\\bsuperior\\b(?! vena| mesenteric| sagittal| vena)" },
+    { "word": "greatest", "pattern": "\\bgreatest\\b" },
+    { "word": "finest", "pattern": "\\bfinest\\b" },
+    { "word": "most advanced", "pattern": "\\bmost advanced\\b" },
+    { "word": "cutting-edge", "pattern": "\\bcutting[- ]edge\\b" },
+    { "word": "state-of-the-art", "pattern": "\\bstate[- ]of[- ]the[- ]art\\b" },
+    { "word": "world-class", "pattern": "\\bworld[- ]class\\b" },
+    { "word": "gold standard", "pattern": "\\bgold[- ]standard\\b" },
+    { "word": "champion", "pattern": "\\bchampion" },
+    { "word": "innovative", "pattern": "\\binnovative\\b" },
+    { "word": "expert / expertise", "pattern": "\\bexpert(s|ise)?\\b" },
+    { "word": "highly / fully experienced", "pattern": "\\b(highly|fully|very|extremely) (experienced|skilled|qualified)\\b" },
+    { "word": "extensive / wide experience", "pattern": "\\b(extensive|wide|vast|rich|unmatched|unrivalled|unrivaled) (experience|expertise)\\b" },
+    { "word": "miracle / guaranteed / risk-free", "pattern": "\\b(miracle|guarantee[ds]?|risk[- ]free|100% (safe|success))\\b" },
+    { "word": "safest / painless", "pattern": "\\b(safest|painless|pain-free)\\b" },
+    { "word": "discount / promotion / free offer", "pattern": "\\b(discount(s|ed)?|promotion(al|s)?|special offer|free (consultation|screening|check|gift)|complimentary|package deal)\\b" },
+    { "word": "testimonial / patient review / rating", "pattern": "\\b(testimonials?|patient reviews?|star rating|5[- ]star|five[- ]star|rated \\d)\\b" },
+    { "word": "WhatsApp", "pattern": "\\bwhats ?app\\b" },
+    { "word": "before and after photos", "pattern": "\\bbefore[- ]and[- ]after (photos?|pictures?|images?|results?|gallery)\\b" }
+  ],
+  "review": [
+    { "word": "experienced (grey area, prefer years or training)", "pattern": "\\bexperienced\\b" },
+    { "word": "specialise / specialist (title rules, Medical Registration Act)", "pattern": "\\bspeciali[sz]e[ds]?\\b|\\bspecialists?\\b" },
+    { "word": "all (a claim to check)", "pattern": "\\bfor all (cardio|heart|lung|conditions|disorders)" },
+    { "word": "we started / since year (claim to confirm)", "pattern": "\\b(a technique we started|since 19\\d\\d)\\b" }
+  ]
+}

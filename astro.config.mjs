@@ -1,12 +1,12 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-
+import checks from './scripts/checks-integration.mjs';
 
 export default defineConfig({
   site: 'https://shankarsurgery.com',
   // Pages are built as about.html (not about/index.html) so Cloudflare Pages serves
-  // https://shankarsurgery.com/about with no trailing slash, matching the canonical addresses.
+  // https://shankarsurgery.com/about with no trailing slash, matching the addresses Google already knows.
   trailingSlash: 'never',
   build: { format: 'file' },
-  
+  integrations: [checks()],
 });

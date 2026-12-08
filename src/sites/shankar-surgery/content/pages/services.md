@@ -57,7 +57,7 @@ We provide medical opinions for healthcare disputes and medico-legal cases.
 
 In the assessment phase the defect is diagnosed, investigations are reviewed and clinical decisions are made on the need for intervention.
 
-The chest X-ray is reviewed carefully, to look at the lie of the rib spaces and determine the best approach to the aorta, the vena cava and the right atrium, all of which provide access for cardiopulmonary bypass, and to identify the surface marking of the underlying defect. Occasionally we do a CT scan.
+The chest X-ray is reviewed carefully, to look at the lie of the rib spaces and determine the most suitable approach to the aorta, the vena cava and the right atrium, all of which provide access for cardiopulmonary bypass, and to identify the surface marking of the underlying defect. Occasionally we do a CT scan.
 
 ### Family counselling
 
