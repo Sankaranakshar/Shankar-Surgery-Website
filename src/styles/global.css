@@ -2,7 +2,8 @@
    Direction (Dec 2026): the quiet, flat look of the existing Shankar Surgery site (Montserrat, navy) with the
    restraint of the FettleMed site: thin lines instead of boxed cards, one dark colour, a two-colour headline,
    small square-cornered buttons, no decorative icons, real photos only.
-   Colours are the clinic's own: navy and the red of the heart logo. Everything else is a tint of navy.
+   Colours are the clinic's own: navy, with tints of navy. The red and orange of the heart appear only in the logo
+   (and orange in the keyboard focus ring).
    The font is stored on our own site (public/fonts), never loaded from Google. */
 
 @font-face { font-family: 'Montserrat'; font-weight: 100 900; font-display: swap; src: url('/fonts/montserrat-latin-wght-normal.woff2') format('woff2'); }
@@ -10,7 +11,7 @@
 :root {
   --navy: #003049;
   --navy-deep: #001e2e;
-  --red: #c1121f;          /* heart red, darkened slightly so text on white stays readable */
+  --accent: #3d6a85;       /* a lighter tint of the navy, for emphasis (red is kept for the logo only) */
   --orange: #ff890e;       /* heart orange: used only for the keyboard focus ring */
   --ink: #12222d;
   --muted: #4a5c68;
@@ -34,11 +35,11 @@ h1 { font-size: clamp(2rem, 6.4vw, 3.4rem); font-weight: 600; }
 h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); }
 h3 { font-size: 1.15rem; letter-spacing: -0.01em; }
 p { margin: 0 0 1em; }
-em.accent { font-style: normal; color: var(--red); }
+em.accent { font-style: normal; color: var(--accent); }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; z-index: 99; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
-[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 8px; }
+[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 8px; }
 
 /* ---- Buttons: small, square-cornered ---- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; font-family: var(--font); font-weight: 600; font-size: .95rem; text-decoration: none; padding: .8rem 1.4rem; border-radius: var(--radius); border: 1.5px solid var(--navy); min-height: 48px; cursor: pointer; }
@@ -51,7 +52,7 @@ em.accent { font-style: normal; color: var(--red); }
 .btn-line-light:hover { background: rgba(255,255,255,.1); }
 .link-arrow { font-weight: 600; text-decoration: none; border-bottom: 1.5px solid var(--navy); padding-bottom: 2px; }
 .link-arrow::after { content: ' \2192'; }
-.link-arrow:hover { border-color: var(--red); color: var(--red); }
+.link-arrow:hover { border-color: var(--accent); color: var(--accent); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin-top: 1.6rem; }
 
 /* ---- Header ---- */
@@ -61,7 +62,7 @@ header .bar { display: flex; align-items: center; justify-content: space-between
 .brand img { width: 2.5rem; height: auto; }
 nav.main ul { list-style: none; margin: 0; padding: 0; display: none; gap: 2rem; }
 nav.main a { text-decoration: none; font-weight: 500; font-size: .92rem; color: var(--ink); }
-nav.main a:hover { color: var(--navy); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 8px; }
+nav.main a:hover { color: var(--navy); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 8px; }
 .menu { position: relative; }
 .menu summary { list-style: none; cursor: pointer; font-weight: 600; font-size: .9rem; padding: .65rem 1rem; border: 1.5px solid var(--navy); border-radius: var(--radius); min-height: 44px; display: flex; align-items: center; color: var(--navy); }
 .menu summary::-webkit-details-marker { display: none; }
@@ -101,15 +102,15 @@ section { padding: 3.25rem 0; }
 .rows a.row, .rows .row { display: grid; gap: .25rem 2rem; padding: 1.35rem 0; text-decoration: none; color: inherit; }
 .rows h3 { margin: 0; }
 .rows p { margin: 0; color: var(--muted); }
-.rows a.row:hover h3 { color: var(--red); }
+.rows a.row:hover h3 { color: var(--accent); }
 .rows a.row .go { font-weight: 600; color: var(--navy); font-size: .9rem; }
 .rows a.row .go::after { content: ' \2192'; }
-.rows a.row:hover .go { color: var(--red); }
+.rows a.row:hover .go { color: var(--accent); }
 
 .approach { display: grid; gap: 1.5rem; }
 .numbered { list-style: none; counter-reset: n; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .numbered li { counter-increment: n; display: grid; grid-template-columns: 2.5rem 1fr; gap: 0 1rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
-.numbered li::before { content: counter(n, decimal-leading-zero); font-weight: 600; color: var(--red); font-size: .95rem; padding-top: .15rem; }
+.numbered li::before { content: counter(n, decimal-leading-zero); font-weight: 600; color: var(--accent); font-size: .95rem; padding-top: .15rem; }
 .numbered strong { color: var(--navy); }
 
 /* Doctors strip */
@@ -118,8 +119,8 @@ section { padding: 3.25rem 0; }
 .pcard img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: var(--radius); background: var(--tint); }
 .pcard h3 { margin: .7rem 0 0; font-size: 1rem; }
 .pcard p { margin: .1rem 0 0; font-size: .88rem; color: var(--muted); line-height: 1.45; }
-.pcard .role { color: var(--red); font-weight: 600; }
-.pcard:hover h3 { color: var(--red); }
+.pcard .role { color: var(--navy); font-weight: 600; }
+.pcard:hover h3 { color: var(--accent); }
 
 /* ---- Contact band ---- */
 .visit { background: var(--navy); color: #e4edf2; }
@@ -164,7 +165,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .notice { border-left: 3px solid var(--navy); padding: .25rem 0 .25rem 1rem; font-size: .95rem; color: var(--muted); margin: 2rem 0; }
 .jump { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
 .jump a { font-weight: 600; font-size: .92rem; text-decoration: none; border-bottom: 1.5px solid var(--line); padding-bottom: 2px; }
-.jump a:hover { border-color: var(--red); color: var(--red); }
+.jump a:hover { border-color: var(--accent); color: var(--accent); }
 details.more { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 1.25rem 0 0; }
 details.more + details.more { border-top: 0; margin-top: 0; }
 details.more summary { cursor: pointer; font-weight: 600; color: var(--navy); padding: 1rem 0; min-height: 44px; }
@@ -176,7 +177,7 @@ details.more > :not(summary) { max-width: 44rem; }
 .article-list li { border-bottom: 1px solid var(--line); }
 .article-list a { display: block; padding: 1.35rem 0; text-decoration: none; color: inherit; }
 .article-list h2 { margin: 0 0 .2rem; font-size: 1.25rem; padding: 0; border: 0; }
-.article-list a:hover h2 { color: var(--red); }
+.article-list a:hover h2 { color: var(--accent); }
 .article-list p { margin: 0; color: var(--muted); }
 .article-list time { font-size: .85rem; color: var(--muted); }
 
@@ -185,7 +186,7 @@ details.more > :not(summary) { max-width: 44rem; }
 .contact-list > div { padding: 1.25rem 0; border-bottom: 1px solid var(--line); display: grid; gap: .25rem 2rem; }
 .contact-list dt { font-weight: 600; color: var(--navy); }
 .contact-list dd { margin: 0; }
-.contact-list .em dt { color: var(--red); }
+.contact-list .em dt { color: var(--navy); }
 
 /* Team on About */
 .people { display: grid; margin-top: 1rem; border-top: 1px solid var(--line); }
@@ -193,7 +194,7 @@ details.more > :not(summary) { max-width: 44rem; }
 .person-photo { width: 9rem; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: var(--radius); }
 .person h3 { margin-bottom: .1rem; }
 .quals { font-size: .92rem; color: var(--muted); margin: 0 0 .2rem; }
-.role { font-weight: 600; color: var(--red); margin: 0 0 .8rem; }
+.role { font-weight: 600; color: var(--navy); margin: 0 0 .8rem; }
 
 @media (min-width: 48rem) {
   body { padding-bottom: 0; } .sticky { display: none; }
