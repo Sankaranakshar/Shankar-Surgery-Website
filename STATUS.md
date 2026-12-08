@@ -186,3 +186,17 @@ Nothing was deployed, no accounts were created and no DNS was touched. To undo, 
 - `npm run check`: all pages match the preview (titles, descriptions, headings, page data, custom code, Analytics, footer, appointment links, images). Passed.
 - Searched every built page, including hidden descriptions and page data, for the 16 flagged phrases: none left. All 7 new phrases found.
 - Screenshot comparison at desktop, tablet and phone sizes: Home, Services, Patient Education and the article match. Contact differs only where the call and email buttons replace the form. About matched once the screenshot tool's glitch on long pages was ruled out (checked screen by screen and in a real browser window: identical apart from compression specks).
+
+---
+
+## 8 December 2026 (late): plan for the new website
+
+### What changed
+- Akshar decided: Webflow is no longer the source. The new site will be built in this project only, in a new session, after the plan is approved.
+- Confirmed the live site now shows today's fixes (live homepage "Last Published" 11:24 UTC, title "Dr Sriram Shankar | Cardiothoracic & Paediatric Surgery Singapore"; /patient-education returns 200).
+- Wrote WEBSITE-PLAN.md: goals and targets, what stays the same, 9 decisions with recommendations, new site map, page template, design direction, technical build, advertising-rule checks built into the build, sister-company setup, content workflow, testing and launch with rollback, phases, costs and risks. Nothing was built.
+
+### Next
+- Akshar approves the plan and answers the 9 decisions in section 3.
+- Send Dr Sriram the questions in SEO-AUDIT.md section 7.
+- Then a new session starts Phase A (two home page designs) on a new branch, `site-v2`.
