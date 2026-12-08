@@ -23,7 +23,7 @@ A further operation on the aorta in a patient who has had aortic surgery before.
 
 ## Less invasive access
 
-Surgery is planned for each patient. Less invasive access is offered for aortic valve repair or replacement and for valve sparing root repair. See [how this surgery is done](/services#less-invasive-surgery).
+Surgery is planned for each patient. Less invasive access is offered for aortic valve repair or replacement and for valve sparing root repair. See [how this surgery is done](/services/minimally-invasive-heart-surgery).
 
 ## Your assessment
 

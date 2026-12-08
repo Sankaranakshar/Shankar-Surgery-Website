@@ -20,6 +20,17 @@ Every sentence in both drafts comes from text already on the current website (se
 - Dr Bhavani's paediatric role: keep her out of this page until her title is confirmed on the SMC register.
 - Recovery, hospital stay and follow-up schedule are not written.
 
+## The other six drafts (written 8 Dec 2026 from the old Services page text)
+- coronary-bypass: confirm "all procedures on a beating heart, a technique we started in 1997" and "we prefer arterial grafts". Is single vessel bypass through a small incision correct?
+- heart-valve-surgery: confirm "we prefer repair in most patients", "less invasive approach, a technique we started in 2015", and the heart rhythm line (the old text said "concomitant electrophysiological resetting of the heart rhythm"; I wrote it as "during the same operation").
+- thoracic-surgery: "cancer and tumours in the centre of the chest" replaces "malignancy and mediastinal tumours". Are lung cancer operations done, or only some tumours? Which children's chest wall conditions?
+- hole-in-the-heart: the ASD and VSD explanations (upper and lower chambers) and the echocardiography line are new plain-language wording.
+- second-opinion: confirm what he reviews, and what the medico-legal service covers (reports? court appearances?). Nothing is said about fees.
+- minimally-invasive-heart-surgery: the two folded detail sections are the old text unchanged, moved from the Services page. The new first paragraph is mine.
+
+## How the Services overview works
+The /services page is a short list (src/sites/shankar-surgery/services-overview.ts). A line becomes a "Read more" link automatically once its page stops being a draft. Until then the line shows without a link. So pages can be published one at a time, and the overview never links to a missing page.
+
 ## Claims already flagged elsewhere
 - "A technique we started in 1997 / 2015" and "since 1987" appear on the live services page, not in these drafts. They still need his confirmation (STATUS.md).
 

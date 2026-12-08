@@ -17,7 +17,7 @@ He has worked as a Senior Consultant at Singapore General Hospital. In 1997 he h
 
 ## Less invasive surgery
 
-Over the last 10 years he has developed less invasive procedures for many conditions in adults and children. See [how this surgery is done](/services#less-invasive-surgery).
+Over the last 10 years he has developed less invasive procedures for many conditions in adults and children. See [our services](/services).
 
 ## See Dr Sriram
 

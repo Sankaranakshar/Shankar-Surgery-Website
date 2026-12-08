@@ -1,0 +1,29 @@
+---
+// Services overview. Heading and intro come from content/pages/services.md; the list is in
+// src/sites/<site>/services-overview.ts. A line links to its page only when that page is published.
+import { getEntry } from 'astro:content';
+import PageLayout from '../layouts/PageLayout.astro';
+import { live } from '../lib/content';
+import { serviceGroups } from '../sites/shankar-surgery/services-overview';
+const entry = (await getEntry('pages', 'services'))!;
+const d = entry.data;
+const published = new Set((await live('services')).map((e) => e.id));
+---
+<PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} trail={[{ name: 'Services', path: '/services' }]}>
+  {serviceGroups.map((g) => (
+    <section class="svc-group" aria-labelledby={g.id}>
+      <h2 id={g.id}>{g.heading}</h2>
+      <ul class="rows">
+        {g.lines.map((l) => (
+          <li>
+            {published.has(l.slug) ? (
+              <a class="row" href={`/services/${l.slug}`}><h3>{l.title}</h3><p>{l.text}</p><span class="go">Read more</span></a>
+            ) : (
+              <div class="row"><h3>{l.title}</h3><p>{l.text}</p></div>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</PageLayout>

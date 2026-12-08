@@ -324,3 +324,24 @@ Akshar said all the pages were too wordy.
 
 ### How it was tested
 Build: 12 pages, 0 errors, the same 1 warning (the "started in 1997 / 2015" claim). Looked at home and Services in the Browser pane. The speed check was not rerun, because only text got shorter.
+
+---
+
+## 8 December 2026 (night, last): Services split into short pages
+
+### Why
+Akshar said the structure should change and chose "split Services into short pages".
+
+### What changed
+- **/services is now a short overview**: three groups (Adults, Children, More), one line per condition, instead of one long page. The list is in `src/sites/shankar-surgery/services-overview.ts`.
+- **Eight condition pages are written as drafts** (the aortic and children's pages from before, plus coronary bypass, heart valves, lung and chest, hole in the heart, second opinions, and less invasive heart surgery). The old long Services text now lives in these pages; the detailed "how less invasive surgery is done" sections moved unchanged to the last one. They are shown only in the local preview.
+- **Links appear by themselves**: a line on the overview links to its page only once that page is no longer a draft. Until then it shows as plain text, so nothing points at a missing page.
+- Dr Sriram's profile no longer links to the folded surgery detail (that page is a draft).
+
+### Important consequence
+In the built site (what would be deployed), /services is now just the short list with no "Read more" links, because all eight pages are drafts waiting for Dr Sriram. The current live website is not affected, because nothing has been deployed. This fits decision 4B: launch only when all service pages are written and reviewed.
+
+### How it was tested
+- Build: 12 pages, 0 errors, 0 warnings; no draft page in the build, sitemap or overview.
+- Looked at the overview, a condition page and the less invasive page in the local preview.
+- Review questions for Dr Sriram are in `src/sites/shankar-surgery/content/DRAFT-NOTES.md`.

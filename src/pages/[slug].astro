@@ -10,7 +10,7 @@ import { clinic, shownTitle } from '../site';
 import { doctorNode, ids } from '../lib/schema';
 
 export async function getStaticPaths() {
-  const own = new Set(['contact', 'patient-education', 'your-visit']);
+  const own = new Set(['contact', 'patient-education', 'your-visit', 'services']);
   const pages = await live('pages');
   return pages.filter((p) => !own.has(p.id)).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }

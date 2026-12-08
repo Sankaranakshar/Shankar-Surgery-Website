@@ -19,7 +19,7 @@ Congenital means present from birth. We operate on complex heart defects, using 
 
 ## Defects found later
 
-Some defects are found later in childhood, usually holes between the heart's chambers (atrial or ventricular septum). We repair these with less invasive techniques. See [how this surgery is done](/services#less-invasive-surgery).
+Some defects are found later in childhood, usually holes between the heart's chambers (atrial or ventricular septum). We repair these with less invasive techniques. See [hole in the heart](/services/hole-in-the-heart).
 
 ## Chest and airway conditions
 
