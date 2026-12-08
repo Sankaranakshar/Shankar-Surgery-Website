@@ -66,7 +66,7 @@ export function breadcrumbNode(trail: { name: string; path: string }[]) {
   };
 }
 
-export function webPageNode(o: { path: string; title: string; description: string; type?: string; updated?: Date; reviewed?: Date; author?: Doctor | null }) {
+export function webPageNode(o: { path: string; title: string; description: string; type?: string; updated?: Date; reviewed?: Date; author?: Doctor | null; mainEntity?: string }) {
   return {
     '@type': o.type ?? 'WebPage',
     '@id': abs(o.path) + '#webpage',
@@ -76,6 +76,7 @@ export function webPageNode(o: { path: string; title: string; description: strin
     inLanguage: clinic.language,
     isPartOf: { '@id': ids.site },
     about: { '@id': ids.clinic },
+    ...(o.mainEntity ? { mainEntity: { '@id': o.mainEntity } } : {}),
     ...(o.updated ? { dateModified: o.updated.toISOString().slice(0, 10) } : {}),
     ...(o.reviewed ? { lastReviewed: o.reviewed.toISOString().slice(0, 10) } : {}),
     ...(o.author ? { author: { '@id': ids.doctor(o.author) }, reviewedBy: { '@id': ids.doctor(o.author) } } : {}),

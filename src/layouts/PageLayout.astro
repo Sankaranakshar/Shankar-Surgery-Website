@@ -11,22 +11,28 @@ interface Props {
   title: string; description: string; path: string; heading: string; intro?: string;
   trail: { name: string; path: string }[];
   updated: Date;
-  medical?: { author: string; reviewer: string; reviewed: Date };
+  medical?: { author: string; reviewer?: string; reviewed?: Date };
+  draft?: boolean; // draft pages exist only in local preview; shows a banner
+  pageType?: string; // schema.org page type, for example ProfilePage
+  extraNodes?: object[]; // more structured data for this page
+  mainEntity?: string; // @id of the person or thing the page is about
   headings?: { depth: number; slug: string; text: string }[];
   wide?: boolean;
   hideVisit?: boolean;
 }
-const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false } = Astro.props;
+const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
 const jump = headings.filter((h) => h.depth === 2);
 const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
 const author = medical ? doctorOf(medical.author) : null;
 const nodes = [
-  webPageNode({ path, title, description, updated, type: medical ? 'MedicalWebPage' : 'WebPage', reviewed: medical?.reviewed, author }),
-  ...(author ? [doctorNode(author)] : []),
+  webPageNode({ path, title, description, updated, type: pageType ?? (medical ? 'MedicalWebPage' : 'WebPage'), reviewed: medical?.reviewed, author, mainEntity }),
+  ...(author && !extraNodes.length ? [doctorNode(author)] : []),
+  ...extraNodes,
 ];
 const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title={title} description={description} path={path} trail={trail} nodes={nodes}>
+  {draft && <p class="draft-banner" role="note"><strong>DRAFT.</strong> Not published. This page is visible only in the local preview until Dr Sriram has reviewed it. It is not in the built website, the sitemap or search.</p>}
   <div class="page-head">
     <div class="wrap">
       <Breadcrumbs trail={[{ name: 'Home', path: '/' }, ...trail]} />
@@ -41,9 +47,10 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
   </div>
   <section>
     <div class={wide ? 'wrap' : 'wrap'}>
+      <slot name="before" />
       <div class="prose" data-pagefind-body><slot /></div>
       <slot name="after" />
-      {medical && (
+      {medical && medical.reviewer && medical.reviewed && (
         <p class="byline prose">
           Written by <a href="/about">{medical.author}</a>{author && author.title ? `, ${author.title}` : ''}. Reviewed by {medical.reviewer}. Last reviewed: <time datetime={medical.reviewed.toISOString().slice(0, 10)}>{fmt(medical.reviewed)}</time>.
         </p>

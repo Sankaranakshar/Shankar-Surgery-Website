@@ -1,24 +1,49 @@
 ---
 // One address per Markdown file in content/pages (about, services, ...). The contact and
 // patient-education pages have their own files because they show more than text.
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
+import { Image, getImage } from 'astro:assets';
+import { live } from '../lib/content';
 import PageLayout from '../layouts/PageLayout.astro';
 import Team from '../components/Team.astro';
+import { clinic, shownTitle } from '../site';
+import { doctorNode, ids } from '../lib/schema';
 
 export async function getStaticPaths() {
-  const own = new Set(['contact', 'patient-education']);
-  const pages = await getCollection('pages');
+  const own = new Set(['contact', 'patient-education', 'your-visit']);
+  const pages = await live('pages');
   return pages.filter((p) => !own.has(p.id)).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
 const { Content, headings } = await render(entry);
 const d = entry.data;
+// A page named after a doctor (for example dr-sriram-shankar) is that doctor's profile page.
+const doctor = clinic.doctors.find((x) => x.slug === entry.id);
+const photos = import.meta.glob<{ default: ImageMetadata }>('../sites/shankar-surgery/assets/*.{jpg,png}', { eager: true });
+const photo = doctor?.photo ? photos[`../sites/shankar-surgery/assets/${doctor.photo}`]?.default : undefined;
+const photoUrl = photo ? new URL((await getImage({ src: photo, width: 640, format: 'jpg' })).src, clinic.url).toString() : undefined;
+const role = doctor ? shownTitle(doctor) : null;
 ---
 <PageLayout
   title={d.title} description={d.description} path={`/${entry.id}`}
   heading={d.heading ?? d.title} intro={d.intro} updated={d.updated}
   trail={[{ name: d.title, path: `/${entry.id}` }]} headings={headings}
+  pageType={doctor ? 'ProfilePage' : undefined} extraNodes={doctor ? [doctorNode(doctor, photoUrl)] : []} mainEntity={doctor ? ids.doctor(doctor) : undefined}
 >
+  {doctor && (
+    <div class="person profile" slot="before">
+      {photo && <Image src={photo} alt={doctor.name} width={360} class="person-photo" format="webp" loading="eager" style={`object-position:${doctor.focus ?? '50% 35%'}`} />}
+      <div>
+        <p class="quals">{doctor.qualifications}</p>
+        {role && <p class="role">{role}</p>}
+        {doctor.sameAs && doctor.sameAs.length > 0 && (
+          <ul class="plain-links" aria-label="Dr Sriram elsewhere online">
+            {doctor.sameAs.map((u) => <li><a href={u} rel="noopener">{new URL(u).hostname.replace('www.', '').replace('sg.', '')}</a></li>)}
+          </ul>
+        )}
+      </div>
+    </div>
+  )}
   <Content />
   {entry.id === 'about' && <Team slot="after" />}
 </PageLayout>

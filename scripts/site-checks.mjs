@@ -80,6 +80,26 @@ export async function runChecks({ dist, clinic: clinicArg, log = console }) {
     if (!resolves(must)) err('redirects', `old address ${must} neither exists nor redirects (it must keep working)`);
   }
 
+  // ---- draft pages must not be in the built site, and their source text is held to the same word rules ----
+  const contentDir = path.join(root, 'src/sites', clinic.siteId ?? 'shankar-surgery', 'content');
+  if (await exists(contentDir)) {
+    for (const f of (await walk(contentDir)).filter((x) => x.endsWith('.md'))) {
+      if (path.basename(f).startsWith('DRAFT')) continue; // notes for the clinic, not website text
+      const src = await readFile(f, 'utf8');
+      const name = 'source ' + path.relative(contentDir, f);
+      for (const w of words.banned) {
+        const m = src.match(new RegExp(w.pattern, 'i'));
+        if (m) {
+          const i = m.index ?? 0;
+          err(name, `BANNED WORD "${w.word}": "...${src.slice(Math.max(0, i - 40), i + 60).replace(/\s+/g, ' ')}..."`);
+        }
+      }
+    }
+  }
+  for (const f of pages) {
+    if (/class="draft-banner"/.test(await readFile(f, 'utf8'))) err(urlOf(f), 'a draft page was built (it shows the DRAFT banner)');
+  }
+
   // ---- read every page once ----
   const loaded = [];
   const ids = new Map();

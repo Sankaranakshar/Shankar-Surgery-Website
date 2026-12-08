@@ -1,0 +1,24 @@
+---
+// "Your visit": the written text is in content/pages/your-visit.md. The booking buttons, address and hours
+// come from the clinic facts file so they cannot disagree with the rest of the site.
+import { getEntry, render } from 'astro:content';
+import PageLayout from '../layouts/PageLayout.astro';
+import { clinic } from '../site';
+const entry = (await getEntry('pages', 'your-visit'))!;
+const { Content, headings } = await render(entry);
+const d = entry.data;
+const a = clinic.address;
+const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.building} ${a.street} Singapore ${a.postalCode}`)}`;
+---
+<PageLayout title={d.title} description={d.description} path="/your-visit" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} headings={headings} hideVisit trail={[{ name: 'Your visit', path: '/your-visit' }]}>
+  <div class="actions" style="margin:0 0 1.25rem">
+    <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
+    <a class="btn btn-ghost" href={clinic.phoneLink}>Call {clinic.phone}</a>
+    <a class="btn btn-ghost" href={`mailto:${clinic.email}`}>Email us</a>
+  </div>
+  <Content />
+  <dl class="contact-list">
+    <div><dt>Where</dt><dd>{a.unit} {a.building}<br>{a.street}<br>{a.city} {a.postalCode}<br><a href={mapUrl}>Open in Google Maps</a></dd></div>
+    <div><dt>Opening hours</dt><dd>{clinic.hours.map((h) => <div>{h.days}: {h.label}</div>)}</dd></div>
+  </dl>
+</PageLayout>

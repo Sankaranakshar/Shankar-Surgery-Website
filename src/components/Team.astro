@@ -22,6 +22,7 @@ const people = [
             {p.quals && <p class="quals">{p.quals}</p>}
             {p.role && <p class="role">{p.role}</p>}
             {p.bio.map((para) => <p>{para}</p>)}
+            {p.id === 'dr-sriram-shankar' && <p><a class="link-arrow" href="/dr-sriram-shankar">Read Dr Sriram's profile</a></p>}
           </div>
         </article>
       ))}

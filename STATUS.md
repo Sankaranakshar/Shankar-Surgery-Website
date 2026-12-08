@@ -276,3 +276,36 @@ Akshar said the design looked "super AI generated" and asked for it to be closer
 - Build checks: 8 pages, 0 errors (1 warning: the "started in 1997 / 2015" claims to confirm).
 - Lighthouse on a simulated phone: 100 on performance, accessibility and best practices for every page; SEO 100 (the hidden search page is not scored on SEO). Home first load 404 KB, other pages 229 to 298 KB.
 - Looked at home, About and Contact on desktop, and home on a phone-sized screen, in the Browser pane.
+
+---
+
+## 8 December 2026 (night, later still): Phase B, safe pages and draft medical pages
+
+### Why
+Akshar chose "Safe pages + draft medical pages". Pages that only state facts already on the site can be written now. Medical pages must not go live before Dr Sriram has read them, so they are written as drafts that cannot be published by accident.
+
+### What changed
+- **New pages (written, will be built):**
+  - `/dr-sriram-shankar`: profile with photo, qualifications, training, career, links to his Gleneagles, YouTube and LinkedIn profiles. Only facts already on the current site. Search engines also get a "Physician" profile for him.
+  - `/your-visit`: how to book, what to bring (reports and scans), what happens at the consultation, who to ask about fees, MediSave and insurance (call or email; Ms Manjit Kaur offers financial counselling), emergency advice (995). No prices, no insurance list, no referral rule, because none of these are known.
+  - `/privacy`: privacy notice (Singapore PDPA). Says there is no form, explains Google Analytics (cookies) and Cloudflare Web Analytics, calls and emails, the Plato booking link, and how to ask for or correct your data.
+  - `/terms`: website terms and medical disclaimer (general information, no doctor and patient relationship from the website, emergencies, other websites, copyright, Singapore law).
+- **Menu and footer:** "Your visit" added to the menu. The footer has a new column: Dr Sriram's profile, Privacy notice, Terms and disclaimer. Dr Sriram's card on the home page and the About page now link to his profile.
+- **Draft pages (not published):** `/services/aortic-surgery` and `/services/childrens-heart-surgery`. They are written from the text already on the Services page.
+  - A file marked `draft: true` shows in the local preview with a "DRAFT" banner but is **not built**: no page, no sitemap line, no search entry, no link.
+  - A medical page that is not a draft must name a reviewer and a review date, or the build fails.
+  - The build fails if a draft page is ever built, and the banned-word check now also reads the source text of drafts.
+  - Questions for Dr Sriram are in `src/sites/shankar-surgery/content/DRAFT-NOTES.md`.
+
+### How it was tested
+- Build: 12 pages (the 4 new pages included, the 2 drafts not), 0 errors, 1 warning (the "started in 1997" claim to confirm).
+- Deliberate failures: a banned word ("best") added to a draft failed the build; removing `draft: true` without a reviewer failed the build. Both files were restored afterwards.
+- Lighthouse on a simulated phone: 100 on all four scores for every new page; first load 230 to 261 KB.
+- Looked at the profile, Your visit and the draft aortic page (with its DRAFT banner) in the Browser pane; no sideways scrolling on phone width.
+
+### Needs checking by people (not verified by me)
+1. **Privacy and Terms** are standard wording that I wrote; they were not reviewed by a lawyer. Points to confirm: (a) Cloudflare Web Analytics is mentioned, but its token is not set up yet, so it is not active; either set it up in Phase C or delete that line; (b) "we do not sell personal data" and "share only with the services that run this website and the booking service"; (c) the clinic's named contact for personal data questions (a PDPA requirement, currently the clinic email); (d) "photographs and logo belong to Shankar Surgery or are used with permission".
+2. **Your visit:** the clinic should add real answers on fees, MediSave, insurance panels and whether a referral letter is needed. Nothing is claimed about these now.
+3. **Dr Sriram's profile:** add hospitals, languages, publications and videos once he answers SEO-AUDIT.md section 7. "Training", "Career" and "Less invasive surgery" reuse the current wording.
+4. **Draft pages:** Dr Sriram must read both. The short plain explanations (what an aorta is, what congenital means, what a redo operation is) are new wording. After his review: delete `draft: true`, add `reviewer` and `reviewed`, link from the Services page, build and run the speed check.
+5. Still open from before: the MOH Annex A comparison, Akshar's decision on the photo session, the Google Business Profile address, Dr Bhavani's and Dr Darren's SMC titles.

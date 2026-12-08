@@ -21,6 +21,7 @@ const pages = defineCollection({
     intro: z.string().optional(), // one or two plain sentences under the heading
     updated: day, // used as the sitemap "last changed" date; change it when the text changes
     order: z.number().default(100),
+    draft: z.boolean().default(false), // true: shown only in local preview, never built (see src/lib/content.ts)
   }),
 });
 
@@ -31,21 +32,26 @@ const medicalFields = {
   heading: z.string().optional(),
   intro: z.string().optional(),
   author: z.string(), // e.g. "Dr Sriram Shankar"
-  reviewer: z.string(), // the doctor who checked the medical statements
-  reviewed: day, // date of that review, shown on the page
+  reviewer: z.string().optional(), // the doctor who checked the medical statements
+  reviewed: day.optional(), // date of that review, shown on the page
   updated: day,
   order: z.number().default(100),
+  // A draft is shown only in local preview and is never built, so unreviewed medical text cannot go live.
+  draft: z.boolean().default(false),
 };
+// A page that is not a draft must name who reviewed it and when.
+const reviewed = (d: { draft: boolean; reviewer?: string; reviewed?: Date }) => d.draft || (!!d.reviewer && !!d.reviewed);
+const reviewedMessage = { message: 'A medical page that is not a draft needs a reviewer and a reviewed date' };
 
 const services = defineCollection({
   loader: glob({ pattern: '**/*.md', base: base('services') }),
-  schema: z.object(medicalFields),
+  schema: z.object(medicalFields).refine(reviewed, reviewedMessage),
 });
 
 // Patient education articles.
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: base('articles') }),
-  schema: z.object({ ...medicalFields, published: day }),
+  schema: z.object({ ...medicalFields, published: day }).refine(reviewed, reviewedMessage),
 });
 
 export const collections = { pages, services, articles };

@@ -1,10 +1,11 @@
 ---
-import { getCollection, getEntry } from 'astro:content';
+import { getEntry } from 'astro:content';
+import { live } from '../lib/content';
 import PageLayout from '../layouts/PageLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
 const entry = (await getEntry('pages', 'patient-education'))!;
 const d = entry.data;
-const articles = (await getCollection('articles')).sort((a, b) => +b.data.published - +a.data.published);
+const articles = (await live('articles')).sort((a, b) => +b.data.published - +a.data.published);
 const fmt = (x: Date) => x.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} trail={[{ name: 'Patient education', path: '/patient-education' }]}>

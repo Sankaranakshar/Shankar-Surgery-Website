@@ -180,7 +180,7 @@ Order of writing: doctor profile, home, about and team, your visit, contact, aor
 | Phase | What | Rough effort |
 |---|---|---|
 | A. Foundation (**built 8 Dec 2026, see STATUS.md**) | 2 home page designs; after your pick: clinic facts file, page templates, header and footer, structured data, banned-word check, speed checks | about 2 working sessions |
-| B. Core pages | Home, doctor profile, about and team, services overview, your visit, contact, privacy, terms, aortic surgery, children's heart surgery | depends on Dr Sriram's answers and review time |
+| B. Core pages (profile, your visit, privacy, terms written; aortic and children pages drafted, 8 Dec 2026) | Home, doctor profile, about and team, services overview, your visit, contact, privacy, terms, aortic surgery, children's heart surgery | depends on Dr Sriram's answers and review time |
 | C. Staging and launch | Cloudflare staging, full test, sign-off, DNS switch | about 1 working session plus your and Dr Sriram's checks |
 | D. Growth | Remaining service pages one at a time, for-doctors page, monthly articles, Chinese pages | ongoing |
 | E. Sister site | Second site from the same codebase | after launch |

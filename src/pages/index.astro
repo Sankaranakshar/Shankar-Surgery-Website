@@ -88,7 +88,7 @@ const people = [
       <div class="sec-head"><h2 id="doctors">{home.doctorsHeading}</h2></div>
       <div class="people-strip">
         {people.map((m) => (
-          <a class="pcard" href={`/about#${m.id}`}>
+          <a class="pcard" href={m.id === 'dr-sriram-shankar' ? '/dr-sriram-shankar' : `/about#${m.id}`}>
             <Image src={m.photo} alt={m.name} width={320} format="webp" style={`object-position:${m.focus ?? '50% 35%'}`} />
             <h3>{m.name}</h3>
             {m.role && <p class="role">{m.role}</p>}

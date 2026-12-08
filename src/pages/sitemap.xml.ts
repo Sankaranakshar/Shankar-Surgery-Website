@@ -1,15 +1,15 @@
 // Sitemap with a real "last changed" date for every page, built from the content files.
 // A page's date is the `updated` date in its Markdown file, so it only changes when the text changes.
 import type { APIRoute } from 'astro';
-import { getCollection } from 'astro:content';
+import { live } from '../lib/content';
 import { clinic } from '../site';
 import { home } from '../sites/shankar-surgery/home';
 
 export const GET: APIRoute = async () => {
   const day = (d: Date | string) => new Date(d).toISOString().slice(0, 10);
-  const pages = await getCollection('pages');
-  const services = await getCollection('services');
-  const articles = await getCollection('articles');
+  const pages = await live('pages');
+  const services = await live('services');
+  const articles = await live('articles');
   const urls: { loc: string; lastmod: string }[] = [
     { loc: '/', lastmod: day(home.updated) },
     ...pages.map((p) => ({ loc: `/${p.id}`, lastmod: day(p.data.updated) })),
