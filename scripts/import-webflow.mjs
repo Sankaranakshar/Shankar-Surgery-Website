@@ -9,8 +9,8 @@
 //   - downloads the site stylesheet into public/css/webflow.css, also pointing at local images
 //
 // Deliberate changes (kept small, listed here so they are easy to find):
-//   - the contact form is swapped for a marker; src/pages/contact.astro puts a placeholder there
-//     until Akshar decides how contact messages should be handled (they may contain health data)
+//   - the contact form is swapped for a marker; src/pages/contact.astro puts call and email buttons
+//     there instead (Akshar's decision, 8 Dec 2026: no form, as messages may contain health data)
 //   - the Services video uses Vimeo's own player address instead of Webflow's embed.ly wrapper
 //   - Webflow's JavaScript (webflow.js, jQuery) is not copied; src/scripts/site.js replaces the
 //     mobile menu and the Services tabs

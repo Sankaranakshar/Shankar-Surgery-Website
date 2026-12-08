@@ -1,0 +1,33 @@
+---
+// Stands where the Webflow contact form was. Akshar decided on 8 Dec 2026: no form, only call and
+// email buttons, so no patient message (which may contain health data) passes through the website.
+// Uses the form's own band (form-block: full width, light gradient) so the page keeps its look.
+---
+<div class="form-block contact-buttons">
+  <a class="w-button contact-buttons__button" href="tel:+6564797718">Call +65 6479 7718</a>
+  <a class="w-button contact-buttons__button" href="mailto:healthyheart@shankarsurgery.com">Email us</a>
+</div>
+<style>
+  .contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px 50px;
+  }
+  .contact-buttons__button {
+    background-color: #003049;
+    border-radius: 25px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 12px 32px;
+    min-width: 240px;
+    text-align: center;
+  }
+  .contact-buttons__button:hover { background-color: #00456a; }
+  @media (max-width: 479px) {
+    .contact-buttons { flex-direction: column; align-items: center; }
+    .contact-buttons__button { width: 260px; }
+  }
+</style>
