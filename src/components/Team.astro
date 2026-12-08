@@ -1,0 +1,30 @@
+---
+// Everyone listed in the clinic facts file, with photo and short biography.
+// A doctor's specialist title appears only once it is confirmed on the SMC register (see clinic.ts).
+import { Image } from 'astro:assets';
+import { clinic, shownTitle } from '../site';
+const photos = import.meta.glob<{ default: ImageMetadata }>('../sites/shankar-surgery/assets/*.{jpg,png}', { eager: true });
+const photo = (file?: string) => (file ? photos[`../sites/shankar-surgery/assets/${file}`]?.default : undefined);
+const people = [
+  ...clinic.doctors.map((d) => ({ name: d.name, quals: d.qualifications, role: shownTitle(d), photo: photo(d.photo), bio: d.bio, id: d.slug })),
+  ...clinic.team.map((t) => ({ name: t.name, quals: '', role: t.role, photo: photo(t.photo), bio: t.bio, id: t.name.toLowerCase().replace(/\W+/g, '-') })),
+];
+---
+<section aria-labelledby="team" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="team">Our team</h2>
+    <div class="people">
+      {people.map((p) => (
+        <article class="person" id={p.id}>
+          {p.photo && <Image src={p.photo} alt={p.name} width={320} class="person-photo" format="webp" />}
+          <div>
+            <h3>{p.name}</h3>
+            {p.quals && <p class="quals">{p.quals}</p>}
+            {p.role && <p class="role">{p.role}</p>}
+            {p.bio.map((para) => <p>{para}</p>)}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

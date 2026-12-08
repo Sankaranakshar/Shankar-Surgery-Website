@@ -13,7 +13,8 @@ export interface Doctor {
   title: string | null; // specialist title exactly as on the SMC register, or null
   titleConfirmed: boolean; // false: the title is NOT shown on the website yet
   photo?: string; // file name inside this site's assets folder
-  role?: string; // plain description of the role, only for people who are not doctors
+  sameAs?: string[]; // the doctor's own public profiles
+  bio: string[]; // short biography, one string per paragraph (becomes a Markdown profile page in Phase B)
 }
 
 export const clinic = {
@@ -50,6 +51,8 @@ export const clinic = {
   ],
   appointmentUrl: 'https://clinic.platomedical.com/book/ZHJzaGFua2Fy/9d7e83a91fdb4c74b30a37c8b427d161',
   analyticsId: 'G-LYXCDC2595',
+  // Cloudflare Web Analytics (decision 6C). Paste the site token here once Akshar creates it in his Cloudflare account.
+  cloudflareAnalyticsToken: null as string | null,
   // Profiles that belong to the clinic or Dr Sriram. Used for the structured data "sameAs" links.
   sameAs: [
     'https://www.gleneagles.com.sg/patient-services/specialists/profile/sriram-shankar',
@@ -67,6 +70,15 @@ export const clinic = {
       title: 'Cardiothoracic Surgeon',
       titleConfirmed: true,
       photo: 'dr-sriram-shankar.jpg',
+      bio: [
+        'Dr Sriram trained in general, hepato-biliary and vascular surgery, then chose to train in cardiothoracic surgery. After training in adult cardiothoracic surgery he also trained in heart surgery for children.',
+        'Over the last 10 years he has developed less invasive surgical procedures for a number of conditions in both adults and children. He has worked as a Senior Consultant at Singapore General Hospital. In 1997 he helped establish heart surgery for children at KK Women\u2019s and Children\u2019s Hospital.',
+      ],
+      sameAs: [
+        'https://www.gleneagles.com.sg/patient-services/specialists/profile/sriram-shankar',
+        'https://www.youtube.com/user/rudram121',
+        'https://sg.linkedin.com/in/drsriramshankar',
+      ],
     },
     {
       slug: 'dr-bhavani-sriram',
@@ -76,6 +88,9 @@ export const clinic = {
       title: null,
       titleConfirmed: false,
       photo: 'dr-bhavani-sriram.jpg',
+      bio: [
+        'Dr Bhavani trained in paediatrics and neonatology. In addition to her neonatal duties she established a clinic for people with Down\u2019s syndrome at KK Women\u2019s and Children\u2019s Hospital, and she has established a clinic at MINDS Singapore for persons with intellectual disability.',
+      ],
     },
     {
       slug: 'dr-darren-lee',
@@ -85,10 +100,20 @@ export const clinic = {
       title: null,
       titleConfirmed: false,
       photo: 'dr-darren-lee.jpg',
+      bio: [
+        'Dr Lee was Clinical Lead Surgeon and Programme Director for the Endoscopic Harvest of Long Saphenous Vein (EVH) programme, as part of the departmental approach to minimally invasive cardiac surgery. He also expanded the programme to include endoscopic harvest of radial artery and of sural nerve, and established the expanded programme as a clinical service, with ongoing surveillance, training and standards.',
+      ],
     },
   ] as Doctor[],
   team: [
-    { name: 'Ms Manjit Kaur', role: 'Clinic Manager and Head Nurse', photo: 'ms-manjit-kaur.jpg' },
+    {
+      name: 'Ms Manjit Kaur',
+      role: 'Clinic Manager and Head Nurse',
+      photo: 'ms-manjit-kaur.jpg',
+      bio: [
+        'Ms Kaur graduated in nursing in Singapore and has cared for patients with cardiovascular diseases for over 28 years, including children with heart disease. She offers nursing and financial counselling to patients, speaks several languages and supports patients both in and out of hospital.',
+      ],
+    },
   ],
 };
 

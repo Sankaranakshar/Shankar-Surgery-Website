@@ -1,0 +1,9 @@
+---
+// Visible trail (also sent to search engines as BreadcrumbList by the layout).
+const { trail } = Astro.props as { trail: { name: string; path: string }[] };
+---
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    {trail.map((t, i) => <li>{i < trail.length - 1 ? <a href={t.path}>{t.name}</a> : <span aria-current="page">{t.name}</span>}</li>)}
+  </ol>
+</nav>

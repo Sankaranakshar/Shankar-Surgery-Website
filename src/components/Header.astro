@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import { clinic } from '../site';
+import { nav } from '../lib/nav';
+import logo from '../sites/shankar-surgery/assets/logo-heart.png';
+const { current = '' } = Astro.props;
+---
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label={`${clinic.name}, home`}>
+      <Image src={logo} alt="" width={84} loading="eager" />
+      <span>SHANKAR SURGERY</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        {nav.map((n) => <li><a href={n.href} aria-current={current === n.href ? 'page' : undefined}>{n.label}</a></li>)}
+      </ul>
+    </nav>
+    <a class="btn btn-primary head-cta" href={clinic.appointmentUrl}>Book an appointment</a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <ul>
+        {nav.map((n) => <li><a href={n.href} aria-current={current === n.href ? 'page' : undefined}>{n.label}</a></li>)}
+      </ul>
+    </details>
+  </div>
+</header>

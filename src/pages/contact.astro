@@ -1,8 +1,37 @@
 ---
-import WebflowPage from '../layouts/WebflowPage.astro';
-import ContactButtons from '../components/ContactButtons.astro';
-import page from '../webflow/contact.json';
+import { getEntry, render } from 'astro:content';
+import PageLayout from '../layouts/PageLayout.astro';
+import { clinic } from '../site';
+const entry = (await getEntry('pages', 'contact'))!;
+const { Content } = await render(entry);
+const d = entry.data;
+const a = clinic.address;
+const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${clinic.address.building} ${clinic.address.street} Singapore ${clinic.address.postalCode}`)}`;
 ---
-<WebflowPage page={page}>
-  <ContactButtons slot="contact-form" />
-</WebflowPage>
+<PageLayout title={d.title} description={d.description} path="/contact" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} trail={[{ name: 'Contact', path: '/contact' }]}>
+  <div class="actions" style="margin:0 0 1rem">
+    <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
+    <a class="btn btn-ghost" href={clinic.phoneLink}>Call {clinic.phone}</a>
+    <a class="btn btn-ghost" href={`mailto:${clinic.email}`}>Email us</a>
+  </div>
+  <Content />
+  <div class="contact-grid">
+    <div class="card">
+      <h2 style="font-size:1.15rem">Address</h2>
+      <p>{a.unit} {a.building}<br>{a.street}<br>{a.city} {a.postalCode}</p>
+      <p><a href={mapUrl}>Open in Google Maps</a></p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:1.15rem">Opening hours</h2>
+      <dl>{clinic.hours.map((h) => <><dt>{h.days}</dt><dd>{h.label}</dd></>)}</dl>
+    </div>
+    <div class="card">
+      <h2 style="font-size:1.15rem">Phone and email</h2>
+      <dl><dt>Phone</dt><dd><a href={clinic.phoneLink}>{clinic.phone}</a></dd><dt>Email</dt><dd><a href={`mailto:${clinic.email}`}>{clinic.email}</a></dd></dl>
+    </div>
+    <div class="card emergency">
+      <h2 style="font-size:1.15rem">In an emergency</h2>
+      <p>Please call <a href={clinic.emergency.phoneLink}>{clinic.emergency.phone}</a> ({clinic.emergency.note}).</p>
+    </div>
+  </div>
+</PageLayout>

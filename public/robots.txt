@@ -1,3 +1,25 @@
+# Decision 7 (8 Dec 2026): allow search engines and AI tools to read the whole site.
+# To block AI model training later, add "Disallow: /" under GPTBot, ClaudeBot, Google-Extended and CCBot
+# (keep OAI-SearchBot, PerplexityBot and Bingbot allowed so the site still appears in AI search answers).
 User-agent: *
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://shankarsurgery.com/sitemap.xml

@@ -1,0 +1,56 @@
+---
+// Template for every text page: heading, plain-language intro, Markdown body, contact band.
+// For medical pages (services, articles) pass `medical`: adds author, reviewer, review date and disclaimer.
+import Base from './Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Visit from '../components/Visit.astro';
+import { clinic } from '../site';
+import { webPageNode, doctorNode } from '../lib/schema';
+
+interface Props {
+  title: string; description: string; path: string; heading: string; intro?: string;
+  trail: { name: string; path: string }[];
+  updated: Date;
+  medical?: { author: string; reviewer: string; reviewed: Date };
+  headings?: { depth: number; slug: string; text: string }[];
+  wide?: boolean;
+}
+const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false } = Astro.props;
+const jump = headings.filter((h) => h.depth === 2);
+const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
+const author = medical ? doctorOf(medical.author) : null;
+const nodes = [
+  webPageNode({ path, title, description, updated, type: medical ? 'MedicalWebPage' : 'WebPage', reviewed: medical?.reviewed, author }),
+  ...(author ? [doctorNode(author)] : []),
+];
+const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={title} description={description} path={path} trail={trail} nodes={nodes}>
+  <div class="page-head">
+    <div class="wrap">
+      <Breadcrumbs trail={[{ name: 'Home', path: '/' }, ...trail]} />
+      <h1>{heading}</h1>
+      {intro && <p class="lead">{intro}</p>}
+      {jump.length >= 3 && (
+        <ul class="jump" aria-label="On this page">
+          {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+        </ul>
+      )}
+    </div>
+  </div>
+  <section>
+    <div class={wide ? 'wrap' : 'wrap'}>
+      <div class="prose"><slot /></div>
+      <slot name="after" />
+      {medical && (
+        <p class="byline prose">
+          Written by <a href="/about">{medical.author}</a>{author && author.title ? `, ${author.title}` : ''}. Reviewed by {medical.reviewer}. Last reviewed: <time datetime={medical.reviewed.toISOString().slice(0, 10)}>{fmt(medical.reviewed)}</time>.
+        </p>
+      )}
+      {medical && (
+        <p class="notice prose">This information is for education only. It is not a substitute for professional medical advice. Always seek the guidance of your healthcare provider for any medical concern.</p>
+      )}
+    </div>
+  </section>
+  <Visit />
+</Base>

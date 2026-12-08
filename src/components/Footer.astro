@@ -1,0 +1,34 @@
+---
+import { clinic } from '../site';
+import { nav } from '../lib/nav';
+const a = clinic.address;
+---
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <strong style="color:#fff;font-family:var(--heading);letter-spacing:.06em">SHANKAR SURGERY</strong>
+        <p style="margin-top:.5rem">
+          {a.unit} {a.building}<br>{a.street}, {a.city} {a.postalCode}<br>
+          <a href={clinic.phoneLink}>{clinic.phone}</a><br>
+          <a href={`mailto:${clinic.email}`}>{clinic.email}</a>
+        </p>
+      </div>
+      <ul aria-label="Pages">
+        <li><a href="/">Home</a></li>
+        {nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+      </ul>
+      <ul aria-label="Appointments">
+        <li><a href={clinic.appointmentUrl}>Book an appointment</a></li>
+        <li><a href={clinic.phoneLink}>Call the clinic</a></li>
+        <li><a href={`mailto:${clinic.email}`}>Email the clinic</a></li>
+      </ul>
+    </div>
+    <small>© {new Date().getFullYear()} {clinic.name}. All rights reserved. This website gives general information and is not a substitute for medical advice.</small>
+  </div>
+</footer>
+<div class="sticky" role="region" aria-label="Contact the clinic">
+  <a class="btn btn-primary" href={clinic.appointmentUrl}>Book</a>
+  <a class="btn btn-ghost" href={clinic.phoneLink}>Call</a>
+  <a class="btn btn-ghost" href={`mailto:${clinic.email}`}>Email</a>
+</div>

@@ -1,5 +1,101 @@
 ---
-import WebflowPage from '../layouts/WebflowPage.astro';
-import page from '../webflow/index.json';
+// Home page. Wording is in src/sites/<site>/home.ts; people and contact details come from the clinic facts file.
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Visit from '../components/Visit.astro';
+import { clinic, shownTitle } from '../site';
+import { home } from '../sites/shankar-surgery/home';
+import { webPageNode, doctorNode } from '../lib/schema';
+import hero from '../sites/shankar-surgery/assets/hands-heart.png';
+import model from '../sites/shankar-surgery/assets/heart-model.jpg';
+import sriramPhoto from '../sites/shankar-surgery/assets/dr-sriram-shankar.jpg';
+import bhavaniPhoto from '../sites/shankar-surgery/assets/dr-bhavani-sriram.jpg';
+
+const sriram = clinic.doctors[0];
+const bhavani = clinic.doctors[1];
+const nodes = [
+  webPageNode({ path: '/', title: home.title, description: home.description, updated: new Date(home.updated) }),
+  doctorNode(sriram), doctorNode(bhavani),
+];
+// Simple line icons, drawn for this site.
+const icons: Record<string, string> = {
+  heart: '<path d="M16 27S4 20 4 11.5A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 12 3.5C28 20 16 27 16 27Z"/>',
+  vessel: '<path d="M16 4v10c0 5-4 6-4 12M16 14c0 5 4 6 4 12M6 26h20"/>',
+  lung: '<path d="M16 5v9M16 14c-2 0-3-2-5-2-4 0-7 8-7 13 0 2 2 2 4 1 3-1 4-3 8-3M16 14c2 0 3-2 5-2 4 0 7 8 7 13 0 2-2 2-4 1-3-1-4-3-8-3"/>',
+  child: '<circle cx="16" cy="9" r="4"/><path d="M8 28v-6a8 8 0 0 1 16 0v6M12 20l4 4 4-4"/>',
+};
 ---
-<WebflowPage page={page} />
+<Base title={home.title} description={home.description} path="/" nodes={nodes}>
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <p class="eyebrow">{home.eyebrow}</p>
+        <h1>{home.heading}</h1>
+        <p class="lead">{home.lead}</p>
+        <div class="actions">
+          <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
+          <a class="btn btn-ghost" href={clinic.phoneLink}>Call {clinic.phone}</a>
+        </div>
+      </div>
+      <figure>
+        <Image src={hero} alt={home.heroAlt} widths={[480, 720, 960]} sizes="(min-width: 48rem) 45vw, 100vw" loading="eager" fetchpriority="high" format="webp" />
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="treat">
+    <div class="wrap">
+      <p class="eyebrow">Areas of practice</p>
+      <h2 id="treat">{home.areasHeading}</h2>
+      <ul class="cards list-cards" style="margin-top:1.75rem">
+        {home.areas.map((x) => (
+          <li>
+            <a class="card" href={x.href}>
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[x.icon]} />
+              <h3>{x.title}</h3>
+              <p>{x.text}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p style="margin-top:1.75rem"><a class="btn btn-ghost" href="/services">See all our services</a></p>
+    </div>
+  </section>
+
+  <section class="tint" aria-labelledby="why">
+    <div class="wrap split">
+      <figure><Image src={model} alt={home.approachImageAlt} widths={[480, 720, 960]} sizes="(min-width: 48rem) 45vw, 100vw" format="webp" /></figure>
+      <div>
+        <p class="eyebrow">Our approach</p>
+        <h2 id="why">{home.approachHeading}</h2>
+        <p>{home.approachIntro}</p>
+        <ul class="ticks">
+          {home.approach.map((x) => <li><strong>{x.lead}</strong> {x.text}</li>)}
+        </ul>
+        <p style="margin-top:1.5rem"><a class="btn btn-ghost" href="/about">About our approach</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="doctors">
+    <div class="wrap">
+      <p class="eyebrow">Our doctors</p>
+      <h2 id="doctors">{home.doctorsHeading}</h2>
+      <div class="doc">
+        <div class="portrait"><Image src={sriramPhoto} alt="Dr Sriram Shankar seated at his desk in the clinic" widths={[320, 480, 640]} sizes="(min-width: 48rem) 20rem, 90vw" format="webp" /></div>
+        <div>
+          <h3 style="font-size:1.6rem;margin-bottom:.2rem">{sriram.name}</h3>
+          <p class="quals">{sriram.qualifications}</p>
+          {shownTitle(sriram) && <p class="role">{shownTitle(sriram)}</p>}
+          {sriram.bio.map((p) => <p>{p}</p>)}
+          <p><a class="btn btn-ghost" href="/about">More about our team</a></p>
+        </div>
+      </div>
+      <div class="team">
+        <div class="member"><Image src={bhavaniPhoto} alt={bhavani.name} width={160} format="webp" /><div><h3>{bhavani.name}</h3><p>{bhavani.qualifications}</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <Visit heading={home.visitHeading} text={home.visitText} />
+</Base>

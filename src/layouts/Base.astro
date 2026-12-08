@@ -1,0 +1,77 @@
+---
+// The one layout every page uses: head tags, search data, header, footer, call buttons.
+import '../styles/global.css';
+import { getImage } from 'astro:assets';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { clinic } from '../site';
+import { clinicNode, websiteNode, breadcrumbNode } from '../lib/schema';
+import logo from '../sites/shankar-surgery/assets/logo-heart.png';
+import ogSource from '../sites/shankar-surgery/assets/hands-heart.png';
+
+interface Props {
+  title: string; // page title, 60 characters or fewer; the clinic name is added at the end
+  description: string; // 155 characters or fewer
+  path: string; // address of the page, for example /about
+  trail?: { name: string; path: string }[]; // breadcrumb trail (home is added automatically)
+  nodes?: object[]; // extra structured data for this page (page type, doctors, article)
+  noindex?: boolean;
+}
+const { title, description, path, trail = [], nodes = [], noindex = false } = Astro.props;
+const fullTitle = path === '/' ? title : `${title} | ${clinic.name}`;
+const canonical = new URL(path, clinic.url).toString().replace(/(.)\/$/, '$1');
+const logoImg = await getImage({ src: logo, width: 512, format: 'png' });
+const iconImg = await getImage({ src: logo, width: 64, format: 'png' });
+const touchImg = await getImage({ src: logo, width: 180, format: 'png' });
+const ogImg = await getImage({ src: ogSource, width: 1200, height: 630, format: 'jpg', fit: 'cover' });
+const abs = (p: string) => new URL(p, clinic.url).toString();
+const fullTrail = [{ name: 'Home', path: '/' }, ...trail];
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [clinicNode(abs(logoImg.src)), websiteNode(), ...(trail.length ? [breadcrumbNode(fullTrail)] : []), ...nodes],
+};
+---
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{fullTitle}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  {noindex && <meta name="robots" content="noindex, nofollow">}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content={clinic.name}>
+  <meta property="og:title" content={fullTitle}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={abs(ogImg.src)}>
+  <meta property="og:locale" content="en_SG">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#003049">
+  <link rel="icon" href={iconImg.src} type="image/png">
+  <link rel="apple-touch-icon" href={touchImg.src}>
+  <link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+  <slot name="head" />
+</head>
+<body>
+  <Header current={path} />
+  <main id="main">
+    <slot />
+  </main>
+  <Footer />
+  <!-- Google Analytics (decision 6: kept). Loaded after the page so it never slows the first view. -->
+  <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${clinic.analyticsId}`}></script>
+  <script is:inline define:vars={{ id: clinic.analyticsId }}>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', id);
+  </script>
+  {clinic.cloudflareAnalyticsToken && (
+    <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: clinic.cloudflareAnalyticsToken })}></script>
+  )}
+</body>
+</html>

@@ -1,6 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import compressImages from './scripts/compress-images.mjs';
+
 
 export default defineConfig({
   site: 'https://shankarsurgery.com',
@@ -8,5 +8,5 @@ export default defineConfig({
   // https://shankarsurgery.com/about with no trailing slash, matching the canonical addresses.
   trailingSlash: 'never',
   build: { format: 'file' },
-  integrations: [compressImages()],
+  
 });

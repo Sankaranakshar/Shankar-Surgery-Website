@@ -1,5 +1,13 @@
 ---
-import WebflowPage from '../layouts/WebflowPage.astro';
-import page from '../webflow/404.json';
+import Base from '../layouts/Base.astro';
+import { clinic } from '../site';
+import { nav } from '../lib/nav';
 ---
-<WebflowPage page={page} />
+<Base title="Page not found" description="This page does not exist or has moved. Use the links below to find what you need at Shankar Surgery." path="/404" noindex>
+  <div class="page-head"><div class="wrap"><h1>Page not found</h1><p class="lead">The page you are looking for does not exist or has been moved.</p></div></div>
+  <section><div class="wrap prose">
+    <p>You may be looking for one of these:</p>
+    <ul>{nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}<li><a href="/">Home</a></li></ul>
+    <p>To speak to the clinic, call <a href={clinic.phoneLink}>{clinic.phone}</a>.</p>
+  </div></section>
+</Base>

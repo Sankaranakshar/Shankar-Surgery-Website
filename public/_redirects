@@ -1,2 +1,3 @@
-# Cloudflare Pages redirects. The old blog address moved to Patient Education.
+# Cloudflare Pages redirects (permanent, 301). Old addresses that Google already knows must keep working.
 /blog /patient-education 301
+/posts/srirams-first-blog /patient-education/srirams-first-blog 301
