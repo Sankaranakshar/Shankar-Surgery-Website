@@ -6,8 +6,13 @@
 - Found at 11:19 UTC: shankarsurgery.com was published at 11:07:42 UTC on 8 Dec 2026. It now matches the preview from that time: testimonials removed, new contact line, /blog redirects to /patient-education, the new headings and degrees.
 - This means the earlier notes below that say "live unchanged" were true only before 11:07. Who or what published to live is not known. The likely cause is the Publish button in the Webflow Designer, which publishes to every domain unless the custom domains are unticked.
 - Live robots.txt still allows Google ("Allow: /"). Checked.
-- The live site still has the old praise wording listed below, because this afternoon's publish went to webflow.io only (live still shows "Last Published 11:07:42").
+- At first the live site still had the old praise wording, because the 11:22 publish went to webflow.io only. It was released to live at 11:24, see below.
 - Decision needed from Akshar: whether to release this wording to live (needs his explicit yes and a rollback note).
+
+### Released to live (11:24 UTC, on Akshar's "yes push to live")
+- Published the whole site to shankarsurgery.com, www.shankarsurgery.com, drshankarsurgery.com, www.drshankarsurgery.com and webflow.io. Before publishing, checked that no page was edited after the 11:22 preview publish, so live got exactly what was tested.
+- Tested on live: live shows "Last Published 11:24:15". None of the old praise wording is on any live page (Home, Services, About, Contact, Patient Education, the article). Hidden page data is valid. Home, Services, About, Contact and Patient Education are identical to the tested preview, apart from the web address. www and drshankarsurgery.com still redirect (301) to shankarsurgery.com. robots.txt still allows Google. Visual check of the live homepage looks right.
+- Rollback: restore the Webflow backup from before 8 Dec 2026 11:21 UTC (Site settings > Backups), then publish to all domains. That brings back the 11:07 version, which had the old praise wording.
 
 ### What changed (preview only: shankarsurgery.webflow.io, published 11:22 UTC)
 Reason: Singapore's Healthcare Services (Advertisement) Regulations 2021, MOH's advertising FAQ (Annex A banned praise words) and SMC Ethical Code G2. Wording only, no layout or style changes.
