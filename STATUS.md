@@ -256,3 +256,23 @@ Branch: `claude/site-v2-895bbe` (cut from `astro-rebuild`). Nothing merged, push
 2. Check `scripts/banned-words.json` against MOH's Annex A.
 3. Akshar: whether to order the photo session.
 4. Then write: doctor profile page, home, about, your visit, contact, privacy, terms, aortic surgery, children's heart surgery (WEBSITE-PLAN.md section 4).
+
+---
+
+## 8 December 2026 (night, later): design made calmer and less generic
+
+### Why
+Akshar said the design looked "super AI generated" and asked for it to be closer to the existing Shankar Surgery design, or inspired by the FettleMed website, using only Shankar Surgery's colours.
+
+### What changed (look only; no wording or facts changed)
+- **Colours:** only navy, the heart red (used for the key phrase in the home headline, small numbers and hover) and tints of navy. The orange of the heart is used only for the keyboard focus ring. Removed the gradient backgrounds, the orange card borders and the gradient dots.
+- **Font:** Montserrat only, as on the existing site. The second font (Source Sans) is removed, so there is one font file instead of two.
+- **Shapes:** small square-cornered buttons instead of pill buttons; thin lines between items instead of boxed cards; no shadows; no decorative icons.
+- **Home page:** the headline has a two-colour phrase, like FettleMed. A real photo of Dr Sriram replaces the stock "hands and heart" picture. A new strip under the headline shows address, opening hours, phone and email. "What we treat" is a list with thin lines and links to Adults or Children on the Services page. "Why Shankar Surgery" is a numbered list. The team is a row of four real photos with names (faces framed properly by a per-person crop setting in the clinic facts file). The stock heart-model picture is no longer used.
+- **Inner pages:** flat headings with a thin line, section headings separated by lines, the Contact page is a clean list instead of four boxes, Patient Education is a plain list of articles, team photos are portrait-shaped.
+- Social sharing picture is now the photo of Dr Sriram.
+
+### How it was tested
+- Build checks: 8 pages, 0 errors (1 warning: the "started in 1997 / 2015" claims to confirm).
+- Lighthouse on a simulated phone: 100 on performance, accessibility and best practices for every page; SEO 100 (the hidden search page is not scored on SEO). Home first load 404 KB, other pages 229 to 298 KB.
+- Looked at home, About and Contact on desktop, and home on a phone-sized screen, in the Browser pane.

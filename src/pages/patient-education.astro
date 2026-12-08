@@ -9,12 +9,12 @@ const fmt = (x: Date) => x.toLocaleDateString('en-SG', { day: 'numeric', month: 
 ---
 <PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
   <SearchBox />
-  <ul class="list-cards" style="max-width:none">
+  <ul class="article-list">
     {articles.map((a) => (
       <li>
-        <a class="card" href={`/patient-education/${a.id}`}>
+        <a href={`/patient-education/${a.id}`}>
+          <time datetime={a.data.published.toISOString().slice(0, 10)}>{fmt(a.data.published)}</time>
           <h2>{a.data.heading ?? a.data.title}</h2>
-          <p><small>{fmt(a.data.published)}</small></p>
           <p>{a.data.description}</p>
         </a>
       </li>

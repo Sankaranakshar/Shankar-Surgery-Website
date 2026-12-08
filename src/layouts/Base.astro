@@ -7,7 +7,7 @@ import Footer from '../components/Footer.astro';
 import { clinic } from '../site';
 import { clinicNode, websiteNode, breadcrumbNode } from '../lib/schema';
 import logo from '../sites/shankar-surgery/assets/logo-heart.png';
-import ogSource from '../sites/shankar-surgery/assets/hands-heart.png';
+import ogSource from '../sites/shankar-surgery/assets/dr-sriram-shankar.jpg';
 
 interface Props {
   title: string; // page title, 60 characters or fewer; the clinic name is added at the end
@@ -52,7 +52,6 @@ const graph = {
   <link rel="icon" href={iconImg.src} type="image/png">
   <link rel="apple-touch-icon" href={touchImg.src}>
   <link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script type="application/ld+json" set:html={JSON.stringify(graph)} />
   <slot name="head" />
 </head>

@@ -9,29 +9,17 @@ const a = clinic.address;
 const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${clinic.address.building} ${clinic.address.street} Singapore ${clinic.address.postalCode}`)}`;
 ---
 <PageLayout title={d.title} description={d.description} path="/contact" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} hideVisit trail={[{ name: 'Contact', path: '/contact' }]}>
-  <div class="actions" style="margin:0 0 1rem">
+  <div class="actions" style="margin:0 0 1.25rem">
     <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
     <a class="btn btn-ghost" href={clinic.phoneLink}>Call {clinic.phone}</a>
     <a class="btn btn-ghost" href={`mailto:${clinic.email}`}>Email us</a>
   </div>
   <Content />
-  <div class="contact-grid">
-    <div class="card">
-      <h2 style="font-size:1.15rem">Address</h2>
-      <p>{a.unit} {a.building}<br>{a.street}<br>{a.city} {a.postalCode}</p>
-      <p><a href={mapUrl}>Open in Google Maps</a></p>
-    </div>
-    <div class="card">
-      <h2 style="font-size:1.15rem">Opening hours</h2>
-      <dl>{clinic.hours.map((h) => <><dt>{h.days}</dt><dd>{h.label}</dd></>)}</dl>
-    </div>
-    <div class="card">
-      <h2 style="font-size:1.15rem">Phone and email</h2>
-      <dl><dt>Phone</dt><dd><a href={clinic.phoneLink}>{clinic.phone}</a></dd><dt>Email</dt><dd><a href={`mailto:${clinic.email}`}>{clinic.email}</a></dd></dl>
-    </div>
-    <div class="card emergency">
-      <h2 style="font-size:1.15rem">In an emergency</h2>
-      <p>Please call <a href={clinic.emergency.phoneLink}>{clinic.emergency.phone}</a> ({clinic.emergency.note}).</p>
-    </div>
-  </div>
+  <dl class="contact-list">
+    <div><dt>Address</dt><dd>{a.unit} {a.building}<br>{a.street}<br>{a.city} {a.postalCode}<br><a href={mapUrl}>Open in Google Maps</a></dd></div>
+    <div><dt>Opening hours</dt><dd>{clinic.hours.map((h) => <div>{h.days}: {h.label}</div>)}</dd></div>
+    <div><dt>Phone</dt><dd><a href={clinic.phoneLink}>{clinic.phone}</a></dd></div>
+    <div><dt>Email</dt><dd><a href={`mailto:${clinic.email}`}>{clinic.email}</a></dd></div>
+    <div class="em"><dt>In an emergency</dt><dd>Please call <a href={clinic.emergency.phoneLink}>{clinic.emergency.phone}</a> ({clinic.emergency.note}).</dd></div>
+  </dl>
 </PageLayout>

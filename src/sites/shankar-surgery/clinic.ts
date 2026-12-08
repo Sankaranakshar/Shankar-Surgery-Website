@@ -14,6 +14,7 @@ export interface Doctor {
   title: string | null; // specialist title exactly as on the SMC register, or null
   titleConfirmed: boolean; // false: the title is NOT shown on the website yet
   photo?: string; // file name inside this site's assets folder
+  focus?: string; // where the face is in the photo, for cropping (CSS object-position), for example '70% 40%'
   sameAs?: string[]; // the doctor's own public profiles
   bio: string[]; // short biography, one string per paragraph (becomes a Markdown profile page in Phase B)
 }
@@ -71,6 +72,7 @@ export const clinic = {
       title: 'Cardiothoracic Surgeon',
       titleConfirmed: true,
       photo: 'dr-sriram-shankar.jpg',
+      focus: '72% 38%',
       bio: [
         'Dr Sriram trained in general, hepato-biliary and vascular surgery, then chose to train in cardiothoracic surgery. After training in adult cardiothoracic surgery he also trained in heart surgery for children.',
         'Over the last 10 years he has developed less invasive surgical procedures for a number of conditions in both adults and children. He has worked as a Senior Consultant at Singapore General Hospital. In 1997 he helped establish heart surgery for children at KK Women\u2019s and Children\u2019s Hospital.',
@@ -89,6 +91,7 @@ export const clinic = {
       title: null,
       titleConfirmed: false,
       photo: 'dr-bhavani-sriram.jpg',
+      focus: '28% 40%',
       bio: [
         'Dr Bhavani trained in paediatrics and neonatology. In addition to her neonatal duties she established a clinic for people with Down\u2019s syndrome at KK Women\u2019s and Children\u2019s Hospital, and she has established a clinic at MINDS Singapore for persons with intellectual disability.',
       ],
@@ -102,6 +105,7 @@ export const clinic = {
       title: null,
       titleConfirmed: false,
       photo: 'dr-darren-lee.jpg',
+      focus: '35% 50%',
       bio: [
         'Dr Lee was Clinical Lead Surgeon and Programme Director for the Endoscopic Harvest of Long Saphenous Vein (EVH) programme, as part of the departmental approach to minimally invasive cardiac surgery. He also expanded the programme to include endoscopic harvest of radial artery and of sural nerve, and established the expanded programme as a clinical service, with ongoing surveillance, training and standards.',
       ],
@@ -112,6 +116,7 @@ export const clinic = {
       name: 'Ms Manjit Kaur',
       role: 'Clinic Manager and Head Nurse',
       photo: 'ms-manjit-kaur.jpg',
+      focus: '75% 55%',
       bio: [
         'Ms Kaur graduated in nursing in Singapore and has cared for patients with cardiovascular diseases for over 28 years, including children with heart disease. She offers nursing and financial counselling to patients, speaks several languages and supports patients both in and out of hospital.',
       ],
