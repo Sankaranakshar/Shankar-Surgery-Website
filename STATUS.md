@@ -1,0 +1,112 @@
+# Shankar Surgery website: status
+
+## 8 December 2026
+
+### What changed (preview only: shankarsurgery.webflow.io)
+The live site, shankarsurgery.com, was NOT changed. Checked after publishing: its homepage title is still "Shankar Surgery".
+
+- Page titles and descriptions: "Pediatric" changed to "Paediatric" on Home, Services, Contact and Patient Education. The homepage title now starts with "Dr Sriram Shankar".
+- Article pages: the title is now the article's own title plus "| Shankar Surgery Singapore". The description is the article's Post Summary. The one published article (2021) has no summary, so its description is empty.
+- Structured data (the hidden information for Google):
+  - All addresses now use https://shankarsurgery.com.
+  - The logo points to the real logo file. The two broken links (/logo.png, /og-image.jpg) are gone.
+  - The full clinic address (#02-03 Gleneagles Medical Centre, 6 Napier Road, Singapore 258499) and phone number are now in the data.
+  - Doctors' full names are used.
+  - The 5 patient review entries were removed from the About page data. The SMC ethics code bans testimonials on sites the doctor controls.
+- Headings: the "We are here to help you!" block is now an H2 on Home, Services and About. "Clinic Manager & Head Nurse" on About is now H2. The article title in the Patient Education list is now H2. Visual size is unchanged (checked in the browser).
+- Footer: "© 2021" changed to "© 2026".
+- The Elfsight widget code moved from the page header to the end of the page. The Google Analytics tag and the security setting now load correctly in the header. (Later the same day Elfsight was removed entirely, see below.)
+
+### Already in place (no change needed)
+- /blog redirects (301) to /patient-education on the PREVIEW only. Corrected later the same day: on the live site the Patient Education page is still at /blog (200) and /patient-education returns 404. Go-live will move it and the redirect will start working.
+
+### Done later the same day (in Webflow, via Claude in Chrome)
+- Canonical tags: removed the per-page overrides on Home, Services, Contact and Patient Education. All of them pointed to www.shankarsurgery.com, and Services pointed to the homepage. Every page now falls back to the site-wide setting, which was already https://shankarsurgery.com. Checked on the preview: all 6 pages, including the article, now point to https://shankarsurgery.com plus their own path.
+- Webflow subdomain indexing is now OFF (Site settings > SEO). The preview's robots.txt now says "Disallow: /". The live robots.txt is unchanged and still allows everything.
+
+### Removed on Akshar's instruction (preview only)
+- Patient testimonials: removed the "What our Patients Say" section (5 testimonials) and the 3 pop-up boxes holding the full letters from the About page. Reason: the SMC Ethical Code (section G2) bans testimonials on websites the doctor controls. No other page had testimonials.
+- Weglot (translation tool): removed from the site header code and from the Home and Contact page code. It was already broken on the live site, with the error "project has been deleted".
+- Elfsight widget: removed from the site footer code. It was already empty on the live site and showed nothing.
+- Google Analytics and the security setting were kept.
+- Tested: no page on the preview contains Weglot, Elfsight or testimonial text. Google Analytics is still on every page. The About page looks clean on desktop and mobile, with no console errors. The live About page still has the testimonials, because live is unchanged.
+
+### Degree and main headings (preview only)
+- Dr Sriram's degree corrected to "MBBS, FRCS(Eng), FAMS(Singapore)" on the Home page (was "MB.") and the About page (was "BS"), and in the About page Google data. Source: his Gleneagles Hospital profile, which lists MBBS (Chennai, India), FRCS (England), FAMS (Singapore).
+- Main headings (H1) added:
+  - Services: new visible heading "Cardiothoracic, Paediatric and Vascular Surgery", above the intro text. This is new wording on the page.
+  - Contact: "LET'S TALK" is now the H1. Same text and look as before.
+  - Patient Education: "Patient Education" is now the H1. Same text and look as before.
+- Tested: every page on the preview now has exactly one H1. Visual check of Services, Contact and Patient Education looks right. The live site still shows "MB." on the homepage (live unchanged).
+
+### Not done
+- The Services page tab button still says "Pediatric" (US spelling) in visible text. Adding one changes the visible design, so the wording needs approval.
+
+### Found during testing
+- Dr Sriram's degree was written "MB." on the homepage and "BS" on the About page. Corrected on the preview, see "Degree and main headings".
+- The homepage line "we are available 24x7 for you help!" had a grammar error and an unconfirmed claim. Replaced on the preview after Dr Sriram's answer, see "24x7 line replaced".
+
+### How it was tested
+- Downloaded every page on the preview and checked the title, canonical tag, headings, footer year and code placement.
+- Checked that each page's structured data is valid.
+- Visual check of the homepage in the browser.
+- Confirmed the live site is unchanged.
+
+### Go-live sign-off document
+- Written for Dr Sriram in Claude Docs: "Shankar Surgery website: go-live sign-off" (https://claude.ai/artifact/Pt39BSBF152djrCRXavQgw). It is private to Akshar until he shares it.
+- It lists the visible changes page by page, the search fixes, a 6-item checklist (degree, Services heading, testimonial removal, the 24x7 line, the "Pediatric" button, approval to publish), the go-live steps and the rollback.
+- Next step: Dr Sriram reviews and ticks the checklist. Then make any wording changes on the preview, recheck, and publish to live only with Akshar's explicit yes.
+
+### 24x7 line replaced (preview only)
+- Dr Sriram answered: available on the clinic phone during working hours, and by email or WhatsApp after hours.
+- On Home, Services and About, "we are available 24x7 for you help! You can also chat with us through whatsapp." is now "To ask a question or book an appointment, call the clinic on +65 6479 7718 during opening hours. After hours, email us at healthyheart@shankarsurgery.com."
+- WhatsApp not added: the site has no WhatsApp number or link anywhere. Akshar decided on 8 Dec 2026 to leave WhatsApp off the website.
+- Tested: published to webflow.io only. "24x7" no longer appears on any of the three preview pages. Visual check of the homepage block in the browser looks right. Live site still shows the old 24x7 line (unchanged).
+
+### Google Search Console findings (read only, nothing changed)
+Checked on 8 Dec 2026 with the clinic's Google account (signed in by Akshar in the FettleMed Chrome profile). Last 12 months, all versions of shankarsurgery.com together:
+- 530 clicks, 16,300 times shown in Google, average position 11.9.
+- Google splits the homepage in two: https://shankarsurgery.com/ (position 12.7) and https://www.shankarsurgery.com/ (position 5.3). Cause: the live pages tell Google the www version is the main one, but www redirects to the non-www one. The preview fix (canonicals) ends this once live.
+- Searches for Dr Sriram's name: "dr sriram shankar" shown 2,093 times at position 13.9, "sriram shankar" 1,577 times at 13.3 (page 2). "shankar surgery" ranks 1.9.
+- Specialist searches rank very low: "best aorta surgeon singapore" 222 times at 58.9, "aorta surgeon singapore" 194 at 60.4, "heart surgeon singapore" 113 at 67.7, "cardiothoracic surgeon singapore" 53 at 58.3. Chinese-language heart specialist searches also appear (positions 24 to 72).
+- "dr shankar cardiologist" is searched (332 times) though Dr Sriram is a surgeon.
+- Indexing: 6 pages indexed. Only index.html excluded (normal). Sitemap last read by Google on 6 Sep 2025, 6 pages. /patient-education is unknown to Google (expected, it is not live yet).
+- Speed (Core Web Vitals): not enough visitors for Google to report.
+- drshankarsurgery.com and www both redirect (301) to shankarsurgery.com correctly.
+- Small issue: the preview sitemap lists /search (Webflow's site search page), which should not be in Google.
+
+### How to roll back
+Only the preview changed. To undo, restore a Webflow backup from before 8 December 2026, 06:30 UTC (Site settings > Backups). Then publish to the webflow.io address only.
+
+---
+
+## 8 December 2026 (later): local copy of the website for Cloudflare Pages
+
+### What changed
+- New project in `Desktop/SHANKAR SURGERY/Website`, on the git branch `astro-rebuild` (nothing on main). Built with Astro, a tool that turns page files into a plain website.
+- The six pages (Home, Services, About, Contact, Patient Education, Sriram's first blog) and Webflow's "Page Not Found" page are copied from the PREVIEW (shankarsurgery.webflow.io), last published 10:18 UTC on 8 Dec 2026, copied at about 15:53 Singapore time.
+- Copied exactly: page titles, descriptions, social tags, canonical addresses, headings, structured data (JSON-LD), page custom code (for example the Services tab fix), the Google Analytics tag G-LYXCDC2595, the "© 2026" footer and all "Appointment" links to Plato Medical.
+- All 42 images and the stylesheet now come from this project, not from Webflow. Images are compressed when the site is built: 20.4 MB down to 4.4 MB.
+- Webflow's JavaScript is gone. Two small pieces of our own replace it: the mobile menu and the Services tabs (also usable with a keyboard).
+- Added: `robots.txt`, `sitemap.xml` (the six pages, no /search) and `_redirects` (/blog goes to /patient-education with a permanent 301 redirect).
+- The Services video now uses Vimeo's own player address instead of Webflow's embed service (the video is the same).
+- Contact form: NOT rebuilt. A red dashed box marked "PLACEHOLDER" stands where it was, with Call and Email buttons. Waiting for Akshar's decision (see below).
+
+### How it was tested
+- Automatic check (`npm run check`) against the live preview, all pages: titles, descriptions, social tags, canonicals, H1/H2 order, structured data, page custom code, Analytics, footer, appointment links, every image present, robots/sitemap/redirect files. All passed.
+- Full-page screenshots of both sites at desktop (1440 wide), tablet (768) and mobile (375), compared pixel by pixel. Home, Services, Patient Education and the article: identical (Services on mobile: tiny JPEG speckles only). About: identical except tiny compression speckles in two photos, not visible. Contact: differs only where the form placeholder is.
+- In the browser: mobile menu opens and closes the same way as the preview; Services tabs switch correctly and open on "Adult"; map and video load; no console errors; no files load from Webflow.
+- Not tested locally: the /blog redirect (the local preview server ignores `_redirects`; it only works on Cloudflare). The file itself was checked.
+
+### Open questions for Akshar
+1. Contact form (messages may contain health data): A) a form that emails each message to the clinic and stores nothing, or B) no form, only Call and Email buttons.
+2. Patient Education has a search box that uses Webflow's search page (/search). On the new site that page does not exist, so searching shows "Page Not Found". Options: remove the box (there is only one article), or point it at a Google search of the site.
+3. The structured data still names the logo by its Webflow address. Before the Webflow plan is cancelled, it must point at our own copy, otherwise Google sees a broken logo.
+
+### How to work on it (for the next session)
+- `npm run import` re-copies everything from the preview (run it again after any Webflow edit; the preview is still being changed today).
+- `npm run build`, then `npm run check` compares the result with the preview.
+- `npm run preview` shows the built site at http://localhost:4321.
+
+### How to roll back
+Nothing was deployed, no accounts were created and no DNS was touched. To undo, delete the branch `astro-rebuild` or the `Website` folder. The Webflow site is unaffected.
