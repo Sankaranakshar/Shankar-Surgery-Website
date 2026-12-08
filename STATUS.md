@@ -114,3 +114,25 @@ Only the preview changed. To undo, restore a Webflow backup from before 8 Decemb
 
 ### How to roll back
 Nothing was deployed, no accounts were created and no DNS was touched. To undo, delete the branch `astro-rebuild` or the `Website` folder. The Webflow site is unaffected.
+
+---
+
+## 8 December 2026 (evening): search and AI-search audit
+
+### What was done
+- Wrote SEO-AUDIT.md: a full audit of how the clinic shows up on Google, Bing and AI tools, with a page plan, a 4-phase plan and the Singapore advertising rules. Nothing on any website was changed.
+
+### How it was checked
+- Speed and search checks (Lighthouse, simulated phone) on the local copy, the preview and the live site. Local home page: speed score 94, main image in 2.9 s. Live: 68 and 7.8 s.
+- Word counts, headings, image descriptions and links counted on every page of the local copy.
+- Competitor research on Bing (Singapore setting), because Google blocked automated searches; Google Maps for business profiles.
+- Rules read from the primary texts: Healthcare Services (Advertisement) Regulations 2021, MOH advertising FAQ (Oct 2023, banned-words list), SMC Ethical Code 2016 and the edition that starts 1 Jan 2027 (advertising section unchanged).
+
+### Main findings
+- Outside profiles (Gleneagles, Thomson, Practo, healthfinder, sgih) outrank the site for his name; several are wrong (cardiologist, wrong phone, old roles) and most do not link to the site. Google Business Profile says "Floor 4" instead of #02-03.
+- The site has no separate pages per condition; competitors rank with them. The aorta searches are led by thin or vascular-surgeon sites, so they are winnable.
+- Wording that breaches MOH's banned list is still on the preview: "extensive experience" (Services), "innovative centre" (About). Fix before go-live.
+- Doctor titles to check on the SMC register: "Paediatric Practitioner" (Dr Bhavani), "Adult Cardiothoracic Surgeon" (Dr Darren Lee).
+
+### Next
+- Akshar decides which phase to start; Dr Sriram answers the questions in section 7 of SEO-AUDIT.md.
