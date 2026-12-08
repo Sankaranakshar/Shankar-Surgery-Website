@@ -1,0 +1,8 @@
+---
+import WebflowPage from '../layouts/WebflowPage.astro';
+import ContactFormPlaceholder from '../components/ContactFormPlaceholder.astro';
+import page from '../webflow/contact.json';
+---
+<WebflowPage page={page}>
+  <ContactFormPlaceholder slot="contact-form" />
+</WebflowPage>

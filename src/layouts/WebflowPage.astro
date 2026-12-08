@@ -1,0 +1,53 @@
+---
+// One layout for every page copied from the Webflow preview.
+// `page` is a file from src/webflow/ written by scripts/import-webflow.mjs (npm run import).
+// Head tags are printed exactly as Webflow published them.
+interface Props {
+  page: {
+    lang: string; title: string; metaTags: string[]; canonical: string; jsonld: string[];
+    favicon: string; touchIcon: string; bodyClass: string; body: string;
+    customHead?: string; customBody?: string;
+  };
+}
+const { page } = Astro.props;
+// Same font families and weights the Webflow site loads (through Google's webfont.js there).
+const fonts = 'https://fonts.googleapis.com/css?family=Varela+Round:400%7CMontserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CAntic+Didone:300,400,500,600,700%7CAubrey:300,400,500,600,700%7CMontserrat+Alternates:300,400,500,600,700%7CPoppins:300,400,500,600,700%7CRaleway:300,400,500,600,700&display=swap';
+// The contact page shows a placeholder where the form was (see src/pages/contact.astro).
+const [before, after] = page.body.split('<!--CONTACT_FORM_PLACEHOLDER-->');
+---
+<!DOCTYPE html>
+<html lang={page.lang}>
+<head>
+  <meta charset="utf-8">
+  <title set:html={page.title} />
+  <Fragment set:html={page.metaTags.join('')} />
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <link href="/css/webflow.css" rel="stylesheet" type="text/css">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
+  <link href={fonts} rel="stylesheet">
+  <script is:inline>!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
+  <link href={page.favicon} rel="shortcut icon" type="image/x-icon">
+  <link href={page.touchIcon} rel="apple-touch-icon">
+  <link href={page.canonical} rel="canonical">
+  {page.jsonld.map((json) => <script type="application/ld+json" set:html={json} />)}
+  <!-- Google tag (gtag.js) -->
+  <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-LYXCDC2595"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-LYXCDC2595');
+  </script>
+  {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data:;">}
+  {page.customHead && <Fragment set:html={page.customHead} />}
+</head>
+<body class={page.bodyClass || undefined}>
+  <Fragment set:html={before} />
+  {after !== undefined && <slot name="contact-form" />}
+  {after !== undefined && <Fragment set:html={after} />}
+  <script src="../scripts/site.js"></script>
+  {page.customBody && <Fragment set:html={page.customBody} />}
+</body>
+</html>
