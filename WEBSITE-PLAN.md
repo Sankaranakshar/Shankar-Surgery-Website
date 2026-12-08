@@ -1,6 +1,6 @@
 # Shankar Surgery website: revamp plan
 
-Date: 8 December 2026. Status: **draft for Akshar's approval.** Nothing is built yet.
+Date: 8 December 2026. Status: **decisions 1 to 9 answered by Akshar on 8 Dec 2026 (see section 3). Phase A started.**
 
 From now on Webflow is no longer the source. The new site is built in this project only. The live site (Webflow, with today's wording fixes) stays as it is until the new site is ready, tested and approved.
 
@@ -36,19 +36,23 @@ Rankings are not guaranteed; these are targets to steer by.
 
 ---
 
-## 3. Decisions needed from Akshar
+## 3. Decisions (answered by Akshar, 8 Dec 2026)
 
-| # | Decision | Options and what they mean | Recommendation |
-|---|---|---|---|
-| 1 | **Design** | A) Refresh: same logo and colours, new cleaner layout. B) Completely new look. | **A.** Patients and referring doctors already know the brand; a cleaner layout fixes the real problems. I will build 2 home page designs locally for you to pick from before building the rest. |
-| 2 | **Photos** | A) Professional photo session of the doctors and clinic (one-off cost, likely a few hundred dollars; not quoted). B) Use existing photos. | **A.** Real, unedited photos of the doctors are allowed and build trust; the current stock photos (for example "people discussing data charts") do not. Until then, existing photos. |
-| 3 | **Who edits content after launch** | A) Claude edits the text files on request (free). B) Add a simple editing screen (free tools exist, but more to set up and secure). | **A** for now. Revisit if the clinic wants to edit itself. |
-| 4 | **Launch timing** | A) Launch when the core pages plus aortic surgery and children's heart surgery are ready, then add one service page every 1 to 2 weeks. B) Wait until all service pages are written. | **A.** Gets the speed and structure gains live sooner; each new page is a small, separate release. |
-| 5 | **Sister company** | A) One shared codebase, two sites (shared design and code, separate text, logo, colours, domain). B) Copy the project later. | **A.** Building the first site this way costs little extra now and makes the second site much faster. Fixes then apply to both sites. |
-| 6 | **Visitor statistics** | A) Keep Google Analytics. B) Switch to Cloudflare Web Analytics (free, no cookies, simpler). C) Both. | **C** for the first 3 months, then decide. Google Analytics keeps the history; Cloudflare's needs no cookie notice. |
-| 7 | **AI tools reading the site** | A) Allow all AI crawlers. B) Allow AI search (ChatGPT search, Perplexity), block AI training. | **A.** The goal is to be known by AI tools; the content is public information about the clinic. Can be changed in one line at any time. |
-| 8 | **Patient Education search box** | A) Remove it until there are 10 or more articles. B) Add a search later. | **A.** One article does not need search; the old box only works on Webflow. |
-| 9 | **Chinese pages** | A) Later phase, with a qualified Chinese-reading reviewer. B) Not at all. | **A**, after the English service pages are live. |
+Answers are in the last column. Where Akshar's answer differs from the recommendation, it is marked **changed**.
+
+| # | Decision | Options and what they mean | Recommendation | Akshar's answer |
+|---|---|---|---|---|
+| 1 | **Design** | A) Refresh: same logo and colours, new cleaner layout. B) Completely new look. | **A.** Patients and referring doctors already know the brand; a cleaner layout fixes the real problems. I will build 2 home page designs locally for you to pick from before building the rest. | **1A. Refresh.** Same logo and colours, cleaner layout. Two home page designs built first for him to pick from. |
+| 2 | **Photos** | A) Professional photo session of the doctors and clinic (one-off cost, likely a few hundred dollars; not quoted). B) Use existing photos. | **A.** Real, unedited photos of the doctors are allowed and build trust; the current stock photos (for example "people discussing data charts") do not. Until then, existing photos. | **2A.** Existing photos for now; professional photo session later (cost only with his approval). |
+| 3 | **Who edits content after launch** | A) Claude edits the text files on request (free). B) Add a simple editing screen (free tools exist, but more to set up and secure). | **A** for now. Revisit if the clinic wants to edit itself. | **3A.** Claude edits the text files on request. |
+| 4 | **Launch timing** | A) Launch when the core pages plus aortic surgery and children's heart surgery are ready, then add one service page every 1 to 2 weeks. B) Wait until all service pages are written. | **A.** Gets the speed and structure gains live sooner; each new page is a small, separate release. | **4B, changed.** Launch only when all service pages are written. |
+| 5 | **Sister company** | A) One shared codebase, two sites (shared design and code, separate text, logo, colours, domain). B) Copy the project later. | **A.** Building the first site this way costs little extra now and makes the second site much faster. Fixes then apply to both sites. | **5B, changed.** Copy the project later for the sister company and edit the copy. (The build still keeps clinic facts and text in their own folder, away from shared design and code, because that is cheap and makes the later copy easy.) |
+| 6 | **Visitor statistics** | A) Keep Google Analytics. B) Switch to Cloudflare Web Analytics (free, no cookies, simpler). C) Both. | **C** for the first 3 months, then decide. Google Analytics keeps the history; Cloudflare's needs no cookie notice. | **6C.** Keep Google Analytics and add Cloudflare Web Analytics for the first 3 months, then decide. |
+| 7 | **AI tools reading the site** | A) Allow all AI crawlers. B) Allow AI search (ChatGPT search, Perplexity), block AI training. | **A.** The goal is to be known by AI tools; the content is public information about the clinic. Can be changed in one line at any time. | **7A.** Allow all AI crawlers. |
+| 8 | **Patient Education search box** | A) Remove it until there are 10 or more articles. B) Add a search later. | **A.** One article does not need search; the old box only works on Webflow. | **8B, changed.** Add a search later. His wording was "Add search"; read as: no search box on the first release, search is built later (to confirm, see note below). |
+| 9 | **Chinese pages** | A) Later phase, with a qualified Chinese-reading reviewer. B) Not at all. | **A**, after the English service pages are live. | **9A, widened.** Translations later, into **Chinese and Bahasa Melayu**, each checked by a qualified reader of that language. The build keeps the address structure ready for /zh and /ms. |
+
+Note on decision 8: if Akshar meant a search box on the first release, say so and it will be added (a simple search of the site's own pages is free but is extra work and extra code to maintain).
 
 ---
 
