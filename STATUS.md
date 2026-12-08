@@ -172,3 +172,17 @@ Nothing was deployed, no accounts were created and no DNS was touched. To undo, 
 
 ### Next
 - Akshar decides which phase to start; Dr Sriram answers the questions in section 7 of SEO-AUDIT.md.
+
+---
+
+## 8 December 2026 (evening): wording fixed for advertising rules, local copy updated
+
+### What changed
+- On the Webflow preview (done in another session, published to webflow.io only, 11:24 UTC): every phrase flagged in SEO-AUDIT.md section 6 was rewritten, including the hidden page descriptions and page data. Examples: "extensive experience" became "We perform surgery for patients with complex heart defects"; "innovative centre" removed; "expert" and "clinical excellence" removed from search descriptions; typing errors "Trachomalacia" and "a your" fixed.
+- Kept on purpose until checked on the SMC register: "Paediatric Practitioner" (Dr Bhavani Sriram) and "Adult Cardiothoracic Surgeon" (Dr Darren Lee).
+- Local copy re-imported from the preview. It also brought in the other session's formatting code: the phone and tablet menu layout, the 404 page styling, and the Services tabs fix.
+
+### How it was tested
+- `npm run check`: all pages match the preview (titles, descriptions, headings, page data, custom code, Analytics, footer, appointment links, images). Passed.
+- Searched every built page, including hidden descriptions and page data, for the 16 flagged phrases: none left. All 7 new phrases found.
+- Screenshot comparison at desktop, tablet and phone sizes: Home, Services, Patient Education and the article match. Contact differs only where the call and email buttons replace the form. About matched once the screenshot tool's glitch on long pages was ruled out (checked screen by screen and in a real browser window: identical apart from compression specks).

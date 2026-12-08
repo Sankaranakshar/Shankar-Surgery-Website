@@ -1,4 +1,4 @@
-/* Copied from https://cdn.prod.website-files.com/68b176b40aa9b644f03e01f9/css/shankarsurgery.webflow.shared.9d8f21fd2.css by scripts/import-webflow.mjs */
+/* Copied from https://cdn.prod.website-files.com/68b176b40aa9b644f03e01f9/css/shankarsurgery.webflow.shared.7ad9de0fc.css by scripts/import-webflow.mjs */
 html {
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
@@ -2606,7 +2606,8 @@ textarea.w-input, textarea.w-select {
   border-radius: 14px;
   flex-direction: column;
   width: 22vw;
-  height: 85%;
+  height: auto;
+  min-height: 340px;
   padding: 15px;
   display: block;
 }
@@ -2616,7 +2617,8 @@ textarea.w-input, textarea.w-select {
   background-color: #fff;
   border-radius: 14px;
   width: 22vw;
-  height: 85%;
+  height: auto;
+  min-height: 340px;
   padding: 15px;
 }
 
@@ -3012,6 +3014,21 @@ textarea.w-input, textarea.w-select {
   font-family: Montserrat, sans-serif;
 }
 
+.button-8.contact-outline {
+  color: #003049;
+  text-align: center;
+  background-color: #0000;
+  border: 2px solid #003049;
+  min-width: 187px;
+  margin-top: 12px;
+  padding: 7px 13px;
+}
+
+.button-8.contact-outline:hover {
+  color: #fff;
+  background-color: #003049;
+}
+
 .image-13 {
   text-align: right;
   margin-top: 399px;
@@ -3052,6 +3069,8 @@ textarea.w-input, textarea.w-select {
 
 .link-2 {
   color: #fff;
+  padding-top: 8px;
+  padding-bottom: 8px;
   font-family: Montserrat, sans-serif;
   font-weight: 500;
   text-decoration: none;
@@ -3061,11 +3080,14 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   margin-left: 25px;
   margin-right: -25px;
+  padding-top: 8px;
 }
 
 .link-3 {
   color: #fff;
   margin-left: 50px;
+  padding-top: 8px;
+  padding-bottom: 8px;
   font-family: Montserrat, sans-serif;
   font-weight: 500;
   text-decoration: none;
@@ -3075,11 +3097,14 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   margin-left: 25px;
   margin-right: -25px;
+  padding-top: 8px;
 }
 
 .link-4 {
   color: #fff;
   margin-left: 50px;
+  padding-top: 8px;
+  padding-bottom: 8px;
   font-family: Montserrat, sans-serif;
   font-weight: 500;
   text-decoration: none;
@@ -3089,10 +3114,13 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   margin-left: 25px;
   margin-right: 25px;
+  padding-top: 8px;
 }
 
 .link-5 {
   color: #fff;
+  padding-top: 8px;
+  padding-bottom: 8px;
   font-family: Montserrat, sans-serif;
   font-weight: 500;
   text-decoration: none;
@@ -3102,10 +3130,13 @@ textarea.w-input, textarea.w-select {
   color: #fff;
   margin-left: 25px;
   margin-right: 25px;
+  padding-top: 8px;
 }
 
 .link-6 {
   color: #fff;
+  padding-top: 8px;
+  padding-bottom: 8px;
   font-family: Montserrat, sans-serif;
   font-weight: 500;
   text-decoration: none;
@@ -5843,6 +5874,10 @@ textarea.w-input, textarea.w-select {
   .nav-link-6.mobilenav.contact {
     margin-right: 100px;
   }
+
+  .div-block-13, .div-block-14, .div-block-15 {
+    min-height: 305px;
+  }
 }
 
 @media screen and (min-width: 1440px) {
@@ -7449,6 +7484,11 @@ textarea.w-input, textarea.w-select {
     padding-right: 25px;
   }
 
+  .div-block-13, .div-block-14, .div-block-15 {
+    height: 85%;
+    min-height: 0;
+  }
+
   .menu-button {
     justify-content: center;
     align-items: center;
@@ -7512,6 +7552,20 @@ textarea.w-input, textarea.w-select {
     flex-wrap: wrap;
     justify-content: center;
     row-gap: 40px;
+  }
+
+  .div-block-51 {
+    flex-direction: column;
+  }
+
+  .div-block-52 {
+    width: 100%;
+    height: 40vh;
+    margin-bottom: 50px;
+  }
+
+  .div-block-54 {
+    width: 100%;
   }
 
   .paragraph-17 {
@@ -8040,12 +8094,8 @@ textarea.w-input, textarea.w-select {
     font-size: 12px;
   }
 
-  .text-block-14 {
+  .text-block-14, .text-block-14.divfooter {
     font-size: 12px;
-  }
-
-  .text-block-14.divfooter {
-    font-size: 10px;
   }
 
   .div-block-26 {
@@ -8116,7 +8166,7 @@ textarea.w-input, textarea.w-select {
 
   .field-label-3 {
     width: auto;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .form {
@@ -8870,6 +8920,11 @@ textarea.w-input, textarea.w-select {
 
   .dummy {
     height: auto;
+  }
+
+  .paragraph-32 {
+    padding-left: 20px;
+    padding-right: 20px;
   }
 }
 
