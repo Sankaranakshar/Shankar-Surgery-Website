@@ -1,5 +1,36 @@
 # Shankar Surgery website: status
 
+## 8 December 2026 (afternoon): advertising-rules wording
+
+### IMPORTANT: the live site already matches the preview
+- Found at 11:19 UTC: shankarsurgery.com was published at 11:07:42 UTC on 8 Dec 2026. It now matches the preview from that time: testimonials removed, new contact line, /blog redirects to /patient-education, the new headings and degrees.
+- This means the earlier notes below that say "live unchanged" were true only before 11:07. Who or what published to live is not known. The likely cause is the Publish button in the Webflow Designer, which publishes to every domain unless the custom domains are unticked.
+- Live robots.txt still allows Google ("Allow: /"). Checked.
+- The live site still has the old praise wording listed below, because this afternoon's publish went to webflow.io only (live still shows "Last Published 11:07:42").
+- Decision needed from Akshar: whether to release this wording to live (needs his explicit yes and a rollback note).
+
+### What changed (preview only: shankarsurgery.webflow.io, published 11:22 UTC)
+Reason: Singapore's Healthcare Services (Advertisement) Regulations 2021, MOH's advertising FAQ (Annex A banned praise words) and SMC Ethical Code G2. Wording only, no layout or style changes.
+- Home: intro paragraph now "Shankar Surgery provides surgical care for adults and children with heart, lung and blood vessel conditions." and "We treat heart, lung and blood vessel conditions using both conventional and less invasive surgery." Google description "expert" changed to "specialist". Social share description and hidden page data: "with expertise in" changed to "including".
+- Services: "experienced specialists", "extensive experience", "wide experience", "We are experienced in" (twice), "We have experience in managing chest wall defects" and "expert opinions" replaced with plain wording ("The doctors at...", "We perform...", "We manage..."). "Trachomalacia" corrected to "tracheomalacia".
+- About: "experienced team" and "innovative centre" sentences replaced; "one stop" sentence replaced (same as Home); "trained extensively" and "extensive training" changed to "trained" and "training"; Google description no longer says "clinical excellence" (social share copies it).
+- Patient Education: footnote typo "a your healthcare provider" corrected.
+
+### Not changed, questions for Dr Sriram
+- Dr Bhavani Sriram's title "Paediatric Practitioner" (Home, About, About hidden data). If she is on the SMC Specialist Register, the title is "Paediatrician".
+- "Adult Cardiothoracic Surgeon" for Dr Darren Hai Liang Lee (About and hidden data, where he is "Dr. Lee"). Is he on the Specialist Register, and what is his registered title?
+- "Specialist" is used on the Home descriptions. Confirm Dr Sriram is on the Specialist Register (cardiothoracic surgery).
+- Left as is, for later: About, Ms Manjit Kaur, "She has been pivotal in managing patients" and "She is well versed in the conditions we treat".
+
+### How it was tested
+- Downloaded every preview page (Home, Services, About, Contact, Patient Education, the article, Search, 404) after publishing: none of the old wording is left, all new wording is present, hidden page data is valid on every page, no em dashes.
+- Compared the page code before and after: the structure is identical on all five main pages, only the words changed.
+- Browser check: Home intro and About "Why Shankar Surgery?" text look right.
+- Live site checked after publishing: still "Last Published 11:07:42", still the old wording, so this publish did not touch it.
+
+### How to roll back (this afternoon's wording)
+Restore the Webflow backup from before 8 Dec 2026 11:21 UTC (Site settings > Backups), then publish to the webflow.io address only.
+
 ## 8 December 2026
 
 ### What changed (preview only: shankarsurgery.webflow.io)
