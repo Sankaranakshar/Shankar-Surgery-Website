@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects. The old blog address moved to Patient Education.
+/blog /patient-education 301
