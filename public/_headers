@@ -10,3 +10,6 @@
 # Test copies on *.pages.dev must not be indexed by Google. The real domain is not affected by this rule.
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
+# The same for test copies on *.workers.dev (the test site now runs as a Cloudflare Worker).
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
