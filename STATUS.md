@@ -1,5 +1,27 @@
 # Shankar Surgery website: status
 
+## 9 December 2026: page-by-page content update, Home first (new site, branch claude/site-v2-895bbe)
+
+### What changed (Home wording only, file src/sites/shankar-surgery/home.ts; not committed, not on the test copy yet)
+- Intro under the main heading now says "Dr Sriram Shankar is a cardiac surgeon at Gleneagles Medical Centre, Singapore. Conventional and less invasive surgery, planned around each patient." (Akshar wanted it to say he is a cardiac surgeon.)
+- The three "What we treat" tiles (heart, blood vessels, lungs) no longer list particular operations or conditions, so they do not limit his scope. They now read "Surgery and care for conditions of the heart / blood vessels / lungs and chest."
+- "Why Shankar Surgery" intro is now "What you can expect when you see us." Third point is now "Less invasive surgery. Used where it suits the patient."
+- Contact band now ends "In an emergency, call +65 6535 8833." (number given by Akshar).
+- Children's heart surgery tile left as it was (still names antenatal counselling and complex defects); Akshar has not said whether it should be broadened.
+
+### Questions to settle
+- "Cardiac surgeon": the rest of the site says "Cardiothoracic Surgeon" (the registered specialty is cardiothoracic surgery, to be confirmed on the SMC register, see the 8 Dec questions below). Dr Sriram should confirm he is happy to be called a "cardiac surgeon" in advertising.
+- The Your visit page still says "In an emergency: call 995 or go to the nearest hospital emergency department". Home now gives +65 6535 8833. For a life-threatening heart emergency the usual advice is 995. Decide whether both pages should say the same, for example "call 995, or +65 6535 8833". Whose number is +65 6535 8833 is not recorded here.
+- The emergency number is plain text, not a tap-to-call link.
+
+### How it was tested
+- Site build: 12 pages, 0 errors, 0 warnings (this includes the banned-words check). No em dashes.
+- Built home page checked in the browser at 1280 and 375 wide: new wording shows, no sideways scroll.
+- Not yet checked on the Cloudflare test copy (not uploaded). Nothing is live.
+
+### How to roll back
+Not committed: discard the change to src/sites/shankar-surgery/home.ts (git restore), or revert the commit once it is committed.
+
 ## 8 December 2026 (afternoon): advertising-rules wording
 
 ### IMPORTANT: the live site already matches the preview
