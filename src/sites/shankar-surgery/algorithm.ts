@@ -32,7 +32,7 @@ export const algorithm = {
     {
       no: '02',
       title: 'Preparing for Surgery',
-      more: [{ slug: 'your-heart-surgery-journey', anchor: 'getting-ready-for-surgery' }, { slug: 'paying-for-surgery-fees-medisave-and-insurance', label: 'Know more: costs' }],
+      more: [{ slug: 'your-heart-surgery-journey', anchor: 'getting-ready-for-surgery' }],
       range: 'Steps 04 to 05',
       steps: [
         {

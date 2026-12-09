@@ -20,6 +20,11 @@
 - Still to set up in Cloudflare (Akshar's account): connect a Pages project to the GitHub repository and allow Cloudflare's GitHub app to read it. The existing project `shankar-surgery-preview` was created by direct upload, so it may need to be replaced by a new Git-connected project. Settings to use: Node 24 (file `.node-version`), command `npm run build`, output folder `dist`. Decided (Akshar): `main` is the production branch of the test project. `main` was created on GitHub on 9 December 2026 from the branch `claude/site-v2-895bbe` (same commit, nothing new written to it) and set as the repository's default branch. From now on work happens on a branch, a pull request is opened, and Akshar merges it into `main`; each merge will redeploy the test address once Cloudflare is connected. Claude never merges.
 - The real domain is not involved. This only changes the test address (which tells Google not to index it).
 
+### One Know more per place (9 December 2026, Akshar)
+- Akshar noticed two Know more buttons in some places. Cause: on Services, three pairs of tiles shared one article (Heart defects from birth and Hole in the heart; Lung and chest and Lung and chest in children; Conventional surgery and Less invasive surgery), and the About page Phase 02 card had two buttons.
+- Now the first tile of each pair keeps the button and the second does not; Phase 02 keeps only "Getting ready for surgery" (the costs button was dropped, matching the earlier request to remove the fees link there). The costs article is still linked from Your visit and Contact.
+- Tested with drafts on: no repeated link on About or Services. Real build: 12 pages, 0 errors.
+
 ### Cloudflare clean-up (9 December 2026, Akshar said yes)
 - Deleted: the broken build trigger (it pointed at a Worker that does not exist), the Pages project `shankar-surgery-site` and the older upload-based Pages project `shankar-surgery-preview` (its earlier uploads, 2859db40 and 8b213dfa, are gone with it).
 - The only test copy now is https://shankar-surgery-website.shankar-surgery.workers.dev, built from GitHub `main` by one trigger. A merge to `main` started a build by itself and it succeeded.
