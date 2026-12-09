@@ -1,0 +1,25 @@
+---
+// "Know more" buttons that lead to patient education articles.
+// A button shows only when its article is published (a file in content/articles without `draft: true`),
+// so no button ever leads to a missing page. In the local preview, drafts count as published so they can be checked.
+import { live } from '../lib/content';
+export interface Item { slug: string; anchor?: string; label?: string }
+interface Props { items: (string | Item)[]; class?: string }
+const { items, class: extra = '' } = Astro.props;
+const published = new Map((await live('articles')).map((e) => [e.id, e]));
+const shown = items
+  .map((i) => (typeof i === 'string' ? { slug: i } as Item : i))
+  .filter((i) => published.has(i.slug));
+---
+{shown.length > 0 && (
+  <div class={`know-more ${extra}`.trim()}>
+    {shown.map((i) => {
+      const a = published.get(i.slug)!;
+      const title = a.data.heading ?? a.data.title;
+      const label = i.label ?? 'Know more';
+      return (
+        <a class="btn btn-ghost" href={`/patient-education/${i.slug}${i.anchor ? `#${i.anchor}` : ''}`} aria-label={`${label}: ${title}`}>{label}</a>
+      );
+    })}
+  </div>
+)}

@@ -1,0 +1,53 @@
+---
+title: Heart conditions from birth, including holes in the heart
+description: What congenital heart conditions are, how holes in the heart (ASD and VSD) are repaired, and how we support children and families before and after surgery.
+heading: Heart conditions from birth, including holes in the heart
+intro: What congenital heart conditions are, and how we care for children and families.
+author: Dr Sriram Shankar
+updated: 2026-12-09
+published: 2026-12-09
+order: 7
+topic: conditions
+draft: true
+---
+
+<!--
+DRAFT for Dr Sriram to check (not part of the website text). Delete this note when he has reviewed the page.
+1. From the old Services page: antenatal counselling, individualised algorithms of care, surgery for complex defects, less invasive surgery especially for repeat operations, ASD and VSD found later in childhood, long term follow-up, health education for parents. The "since 1987" line is NOT used until he confirms it.
+2. The explanations of ASD and VSD (upper and lower chambers) are general plain-language text and are new. Please check each one.
+3. Age range: newborns to teenagers, and adults with congenital defects? The old page does not say.
+4. Where does antenatal counselling happen, and is a referral needed?
+5. No risks, success rates or recovery times are given. Dr Bhavani is not mentioned until her title is confirmed.
+To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
+-->
+
+## What a congenital heart condition is
+
+Congenital means present from birth. A congenital heart condition is a difference in the structure of the heart or its blood vessels that a baby is born with. Some are simple. Others are complex, with several differences at once.
+
+## Before the baby is born
+
+Some conditions are seen on scans during pregnancy. We offer antenatal counselling, which means meeting the parents before the baby is born. We explain the condition, what it means and what the plan could be. We also create an individualised plan of care for the family.
+
+## Holes in the heart
+
+The heart has upper chambers (the atria) and lower chambers (the ventricles). Blood is not supposed to pass directly between the left and right sides. A hole in the wall between the two upper chambers is called an atrial septal defect (ASD). A hole in the wall between the two lower chambers is a ventricular septal defect (VSD).
+
+Sometimes a hole in the heart is diagnosed later in a child's life. We repair these holes in children, and we use a less invasive approach where it suits the child.
+
+## Complex defects
+
+We perform surgery for children with complex heart defects. We use a less invasive approach where we can, especially in children who need a repeat (redo) operation.
+
+## Follow-up and health education
+
+Many children need care for years after an operation. We provide long term follow-up for patients with congenital defects. We also spend time on health education that helps parents and patients understand the condition and the way forward.
+
+## Questions to ask your surgeon
+
+- What is my child's condition, in plain words?
+- Does it need an operation, and when?
+- What will follow-up look like as my child grows up?
+- What should we watch for at home?
+
+See [Your visit](/your-visit) to book a consultation.

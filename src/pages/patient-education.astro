@@ -1,25 +1,39 @@
 ---
+// Patient education. Heading and intro come from content/pages/patient-education.md; the groups are in
+// src/sites/<site>/patient-education.ts; each article says which group it belongs to. Only published articles show.
 import { getEntry } from 'astro:content';
 import { live } from '../lib/content';
 import PageLayout from '../layouts/PageLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
+import ArticleCards from '../components/ArticleCards.astro';
+import { topics, startHere } from '../sites/shankar-surgery/patient-education';
 const entry = (await getEntry('pages', 'patient-education'))!;
 const d = entry.data;
-const articles = (await live('articles')).sort((a, b) => +b.data.published - +a.data.published);
-const fmt = (x: Date) => x.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const articles = (await live('articles')).sort((a, b) => (a.data.order - b.data.order) || (+b.data.published - +a.data.published));
+const start = articles.find((a) => a.id === startHere);
+const groups = topics.map((t) => ({ ...t, items: articles.filter((a) => a.data.topic === t.id) })).filter((g) => g.items.length > 0);
+const jump = groups.map((g) => ({ depth: 2, slug: g.id, text: g.heading }));
 ---
-<PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
+<PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide headings={jump} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
   <SearchBox />
-  <ul class="article-list">
-    {articles.map((a) => (
-      <li>
-        <a href={`/patient-education/${a.id}`}>
-          <time datetime={a.data.published.toISOString().slice(0, 10)}>{fmt(a.data.published)}</time>
-          <h2>{a.data.heading ?? a.data.title}</h2>
-          <p>{a.data.description}</p>
-        </a>
-      </li>
-    ))}
-  </ul>
+  {start && (
+    <section class="pe-start" aria-labelledby="pe-start-h">
+      <div>
+        <p class="pe-kicker">Start here</p>
+        <h2 id="pe-start-h">New to all this?</h2>
+        <p>See how your care works, from the first consultation to going home, one step at a time.</p>
+      </div>
+      <a class="btn btn-light" href={`/patient-education/${start.id}`}>Read the journey</a>
+    </section>
+  )}
+  {groups.map((g) => (
+    <section class="pe-group" aria-labelledby={g.id}>
+      <div class="pe-head">
+        <h2 id={g.id}>{g.heading}</h2>
+        <p>{g.blurb}</p>
+      </div>
+      <ArticleCards articles={g.items} />
+    </section>
+  ))}
   <p class="notice">This information is for education only. It is not a substitute for professional medical advice. Always seek the guidance of your healthcare provider for any medical concern.</p>
 </PageLayout>

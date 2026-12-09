@@ -51,7 +51,8 @@ const services = defineCollection({
 // Patient education articles.
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: base('articles') }),
-  schema: z.object({ ...medicalFields, published: day }).refine(reviewed, reviewedMessage),
+  // topic: which group the article sits in on the Patient education page (see src/sites/<site>/patient-education.ts).
+  schema: z.object({ ...medicalFields, published: day, topic: z.enum(['journey', 'approach', 'conditions', 'clinic']).default('clinic') }).refine(reviewed, reviewedMessage),
 });
 
 export const collections = { pages, services, articles };

@@ -1,0 +1,51 @@
+---
+title: "Paying for surgery: fees, MediSave and insurance"
+description: How to find out the cost of heart surgery before you decide, how MediSave and insurance can help, and who at Shankar Surgery offers financial counselling.
+heading: "Paying for surgery: fees, MediSave and insurance"
+intro: How to find out what surgery will cost, and what can help you pay.
+author: Dr Sriram Shankar
+updated: 2026-12-09
+published: 2026-12-09
+order: 9
+topic: journey
+draft: true
+---
+
+<!--
+DRAFT for Dr Sriram and the clinic to check (not part of the website text). Delete this note when reviewed.
+1. NO AMOUNTS, NO MEDISAVE LIMITS and NO INSURER NAMES are given, because the clinic has not supplied them. Anything added must come from the clinic.
+2. Confirmed from the website: please call or email us before your visit; Ms Manjit Kaur (Clinic Manager and Head Nurse) offers financial counselling.
+3. The general explanations of MediSave, MediShield Life and private insurance are standard Singapore descriptions and must be checked by the clinic. Limits change, so none are quoted.
+4. Does the clinic give a written estimate? Which hospitals does it use? Does it bill insurers directly? These are asked as questions for the reader, but the answers should be added.
+To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
+-->
+
+## Ask about cost early
+
+It is reasonable to ask about cost before you decide on surgery. Please call or email us before your visit. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers financial counselling. See [Your visit](/your-visit#fees-medisave-and-insurance).
+
+## What makes up the cost
+
+The total usually has several parts. These can include the doctor's fees, the hospital charges for the operating theatre, the ward and intensive care, and the cost of tests, medicines and follow-up visits. The cost depends on your operation, how long you stay in hospital and the type of ward you choose.
+
+## MediSave
+
+MediSave is a national savings account for healthcare, held within your CPF. It can be used to pay for some approved operations and hospital stays, up to limits set by the government. Ask us or the hospital what MediSave may cover in your case.
+
+## Insurance
+
+Many people have MediShield Life, and some also have a private Integrated Shield Plan or other insurance. What is covered, and how much, depends on your plan. Before you decide on surgery:
+
+- Check your policy, or call your insurer, to find out what it covers.
+- Ask whether your insurer needs to approve the operation first.
+- Ask for the claim forms you will need.
+
+## Questions to ask us
+
+- Can I have a written estimate of the cost?
+- What is included and what is not?
+- Which ward types are available, and what do they cost?
+- How do MediSave and my insurance apply?
+- What happens if my stay is longer than planned?
+
+To speak to someone, see [Contact](/contact).

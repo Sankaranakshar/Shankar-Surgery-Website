@@ -1,0 +1,21 @@
+---
+// A grid of article cards. Used on the Patient education page and at the foot of each article ("Keep reading").
+// Reading time is worked out from the article's length (about 200 words a minute).
+import type { CollectionEntry } from 'astro:content';
+interface Props { articles: CollectionEntry<'articles'>[]; level?: 2 | 3 }
+const { articles } = Astro.props;
+const fmt = (x: Date) => x.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const minutes = (body?: string) => Math.max(1, Math.round((body ?? '').replace(/<!--[\s\S]*?-->/g, '').split(/\s+/).filter(Boolean).length / 200));
+---
+<ul class="pe-grid">
+  {articles.map((a) => (
+    <li>
+      <a href={`/patient-education/${a.id}`}>
+        <p class="pe-meta">{minutes(a.body)} min read<span aria-hidden="true"> · </span><time datetime={a.data.published.toISOString().slice(0, 10)}>{fmt(a.data.published)}</time></p>
+        <h3>{a.data.heading ?? a.data.title}</h3>
+        <p class="pe-desc">{a.data.description}</p>
+        <span class="go">Read article</span>
+      </a>
+    </li>
+  ))}
+</ul>
