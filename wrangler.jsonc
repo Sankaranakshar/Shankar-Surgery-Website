@@ -3,7 +3,6 @@
 // Settings > Builds). `public/_headers` and `public/_redirects` are picked up from `dist`.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "shankar-surgery-website",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
