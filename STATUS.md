@@ -9,6 +9,12 @@
 - Contact band now ends "In an emergency, call +65 6535 8833." (number given by Akshar).
 - Children's heart surgery tile left as it was (still names antenatal counselling and complex defects); Akshar has not said whether it should be broadened.
 
+### About page: "Our Algorithm of Care" seven steps added (not committed yet)
+- On the live site (shankarsurgery.com/about) the seven steps are a picture (an SVG graphic), so the words cannot be read by search engines or screen readers. On the new site they are real text, in numbered tiles. Files: src/sites/shankar-surgery/content/pages/about.md and src/styles/global.css (.steps).
+- The steps are the live wording: 1 Thorough consultation, 2 Clinical diagnosis, 3 Care and surgical options, 4 Pre-surgery arrangements (including financial counselling), 5 Meet the team, 6 Post-surgery updates, 7 Post-operative rehabilitation.
+- Small wording differences from the live picture: sentence case for titles ("Care and surgical options" instead of "Care & Surgical Options"); "relevent" spelling corrected; step 6 "Post Surgery, we will..." now "After surgery, we will..."; step 7 "predischarge advise" now "advice before you leave" and "options for your post operative rehabilitation" now "options for your rehabilitation after the operation". The meaning is unchanged. The sentence "It has seven steps." was added to the intro.
+- Tested: build 12 pages, 0 errors, 0 warnings; About page checked at 1280 and 375 wide, no sideways scroll, 7 tiles show.
+
 ### Questions to settle
 - "Cardiac surgeon": the rest of the site says "Cardiothoracic Surgeon" (the registered specialty is cardiothoracic surgery, to be confirmed on the SMC register, see the 8 Dec questions below). Dr Sriram should confirm he is happy to be called a "cardiac surgeon" in advertising.
 - The Your visit page still says "In an emergency: call 995 or go to the nearest hospital emergency department". Home now gives +65 6535 8833. For a life-threatening heart emergency the usual advice is 995. Decide whether both pages should say the same, for example "call 995, or +65 6535 8833". Whose number is +65 6535 8833 is not recorded here.

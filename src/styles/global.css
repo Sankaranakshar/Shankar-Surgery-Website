@@ -172,7 +172,12 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .prose h3 { margin-top: 1.7em; }
 .prose ul, .prose ol { padding-left: 1.3rem; margin: 0 0 1em; }
 .prose li { margin-bottom: .4em; }
-.prose .rows, .prose .article-list, .prose .jump { padding-left: 0; }
+.prose .rows, .prose .article-list, .prose .jump, .prose .steps { padding-left: 0; }
+/* Numbered care steps (About: Our Algorithm of Care): soft tiles with a number, like the tiles elsewhere */
+.steps { list-style: none; counter-reset: step; margin: 1.5rem 0 2rem; display: grid; gap: .75rem; }
+.prose .steps li { counter-increment: step; display: grid; grid-template-columns: 2.5rem 1fr; gap: 0 1rem; background: var(--tint); border-radius: var(--radius); padding: 1.1rem 1.4rem; margin: 0; }
+.steps li::before { content: counter(step, decimal-leading-zero); font-weight: 600; color: var(--accent); padding-top: .05rem; }
+.steps strong { display: block; color: var(--navy); font-weight: 600; font-size: 1.1rem; line-height: 1.3; margin-bottom: .25rem; }
 .prose .rows li, .prose .article-list li { margin-bottom: 0; }
 .svc-group { margin: 0 0 2.5rem; }
 .svc-group h2 { margin-bottom: .75rem; }
