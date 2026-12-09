@@ -345,3 +345,29 @@ In the built site (what would be deployed), /services is now just the short list
 - Build: 12 pages, 0 errors, 0 warnings; no draft page in the build, sitemap or overview.
 - Looked at the overview, a condition page and the less invasive page in the local preview.
 - Review questions for Dr Sriram are in `src/sites/shankar-surgery/content/DRAFT-NOTES.md`.
+
+---
+
+## 9 December 2026: private test copy on Cloudflare Pages (staging)
+
+### Why
+Release gate: the redirects and page headers can only be tested on Cloudflare itself. This is a test copy, not the launch. The real domain and DNS were not touched.
+
+### What was done
+- Cloudflare account "Shankar Surgery" (created by Akshar). Pages project `shankar-surgery-preview`, test address https://shankar-surgery-preview.pages.dev. Files uploaded directly from this branch (`dist` folder); it is not linked to GitHub, so it only changes when someone uploads again.
+- `public/_headers`: added a rule so Google does not index `*.pages.dev` addresses (the real domain is not affected).
+- Google Analytics now loads only on shankarsurgery.com (and www), so test visits and local previews are not counted. **Not yet verified on the real domain**; check in Google Analytics after launch that visits appear.
+- Tools installed on Akshar's Mac: Cloudflare plugin for Claude Code (needs `/reload-plugins`), the `cf` command-line tool, and the wrangler upload tool was used through npx (not installed). Wrangler was signed out after the upload. `cf` is still signed in (end it with `cf auth logout`).
+- A Cloudflare API token was pasted into the chat earlier. It must be deleted in the Cloudflare dashboard (My Profile, API Tokens) by Akshar. Not confirmed done.
+
+### Tested live on the test copy
+- All 11 pages and the sitemap, robots.txt and search files load (200). The draft aortic page returns 404 as intended, and an unknown address shows the 404 page.
+- `/blog` and `/posts/srirams-first-blog` redirect permanently (301) to the new addresses. `/about/` redirects (308) to `/about`.
+- Security headers present; `x-robots-tag: noindex` present on the test address; fonts cached for a year.
+- Search works in a browser ("aortic" found a result). Phone width (375): no sideways scroll. No browser console errors.
+- Build: 12 pages, 0 errors. Lighthouse (simulated phone): 99 to 100 on every score; first load now 50 to 224 KB because Google Analytics no longer loads in the test run.
+
+### Not done / open
+- Real domain not connected (needs the domain on Cloudflare and DNS changes, with Akshar's approval and a rollback note).
+- Cloudflare Web Analytics token not set up yet (the privacy notice mentions it).
+- Plan check: I expect the free Pages plan, but did not confirm it on the account's billing page.

@@ -7,3 +7,6 @@
   Cache-Control: public, max-age=31536000, immutable
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+# Test copies on *.pages.dev must not be indexed by Google. The real domain is not affected by this rule.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
