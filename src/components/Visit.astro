@@ -5,7 +5,8 @@ const { heading = 'We are here to help you', text = 'To ask a question or book a
 const a = clinic.address;
 ---
 <section class="visit" aria-labelledby="visit">
-  <div class="wrap grid">
+  <div class="wrap">
+  <div class="panel grid">
     <div>
       <h2 id="visit">{heading}</h2>
       <p>{text}</p>
@@ -19,5 +20,6 @@ const a = clinic.address;
       <div><dt>Address</dt><dd>{a.unit} {a.building}<br>{a.street}<br>{a.city} {a.postalCode}</dd></div>
       <div><dt>Opening hours</dt><dd>{clinic.hours.map((h) => <div>{h.days}: {h.label}</div>)}</dd></div>
     </dl>
+  </div>
   </div>
 </section>

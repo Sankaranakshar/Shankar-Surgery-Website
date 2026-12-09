@@ -371,3 +371,22 @@ Release gate: the redirects and page headers can only be tested on Cloudflare it
 - Real domain not connected (needs the domain on Cloudflare and DNS changes, with Akshar's approval and a rollback note).
 - Cloudflare Web Analytics token not set up yet (the privacy notice mentions it).
 - Plan check: I expect the free Pages plan, but did not confirm it on the account's billing page.
+
+---
+
+## 9 December 2026 (later): look redesigned from Akshar's reference
+
+### Why
+Akshar asked for a complete redesign of the look, based on a Pinterest reference (a clinic site called "Synora") and the FettleMed site, using only Shankar Surgery's colours.
+
+### What changed (look only; no wording, facts, addresses or checks changed)
+- **Overall:** softer and photo-led. Rounded panels and tiles, pill-shaped buttons, a floating pill menu, rounded footer top. Navy and tints of navy only; the heart's red and orange remain only in the logo (orange also in the keyboard focus ring).
+- **Home:** a large navy hero card with Dr Sriram's photo on the right (fading into the navy) and a caption chip; address, hours and contact as three soft tiles; "What we treat" as a grid of tiles; "Why Shankar Surgery" in a soft panel; the team as photo cards with names on the photos (scroll sideways on a phone); the contact band is an inset rounded navy panel.
+- **Inner pages:** a soft heading panel, section jump links as small pills, Services as tiles (wide layout), Contact, team, article list, folded detail sections and notices as soft tiles.
+- **Not copied from the reference, on purpose:** statistics and ratings (banned), the stock photo of a woman in a white coat (we use the clinic's own photos only), "find a doctor" and "locations", and the small icons.
+- **Photos:** still the existing snapshots. The hero photo is a portrait source shown at about half the card width so it stays sharp. A professional photo session would lift this design the most; it costs money and is Akshar's decision.
+
+### How it was tested
+- Build: 12 pages, 0 errors, 0 warnings.
+- Lighthouse (simulated phone): 99 to 100 on every score for every page (the hidden search page is not scored on SEO). Home first load 287 KB.
+- Looked at home, About, Services, Contact, Dr Sriram's profile and Patient education on desktop, and the home page on a phone-sized screen (no sideways scrolling), in the local preview.

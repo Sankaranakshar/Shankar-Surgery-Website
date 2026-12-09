@@ -48,7 +48,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
   <section>
     <div class={wide ? 'wrap' : 'wrap'}>
       <slot name="before" />
-      <div class="prose" data-pagefind-body><slot /></div>
+      <div class={wide ? "prose wide" : "prose"} data-pagefind-body><slot /></div>
       <slot name="after" />
       {medical && medical.reviewer && medical.reviewed && (
         <p class="byline prose">

@@ -26,20 +26,22 @@ const people = [
 ---
 <Base title={home.title} description={home.description} path="/" nodes={nodes}>
   <section class="hero">
-    <div class="wrap grid">
-      <div>
-        <p class="small">{home.eyebrow}</p>
-        <h1>{home.headingMain} <em class="accent">{home.headingAccent}</em></h1>
-        <p class="intro">{home.lead}</p>
-        <div class="actions">
-          <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
-          <a class="link-arrow" href={clinic.phoneLink}>Call {clinic.phone}</a>
+    <div class="wrap">
+      <div class="hero-card">
+        <div class="hero-text">
+          <p class="small">{home.eyebrow}</p>
+          <h1>{home.headingMain} <em class="accent">{home.headingAccent}</em></h1>
+          <p class="intro">{home.lead}</p>
+          <div class="actions">
+            <a class="btn btn-light" href={clinic.appointmentUrl}>Book an appointment</a>
+            <a class="btn btn-line-light" href={clinic.phoneLink}>Call {clinic.phone}</a>
+          </div>
         </div>
+        <figure class="hero-photo">
+          <Image src={sriramPhoto} alt={home.heroAlt} widths={[480, 720, 960]} sizes="(min-width: 48rem) 45vw, 100vw" loading="eager" fetchpriority="high" format="webp" style={`object-position:${sriram.focus}`} />
+          <figcaption>{home.heroCaption}</figcaption>
+        </figure>
       </div>
-      <figure>
-        <Image src={sriramPhoto} alt={home.heroAlt} widths={[480, 720, 960]} sizes="(min-width: 48rem) 38vw, 100vw" loading="eager" fetchpriority="high" format="webp" style={`object-position:${sriram.focus}`} />
-        <figcaption>{home.heroCaption}</figcaption>
-      </figure>
     </div>
   </section>
 
@@ -71,7 +73,7 @@ const people = [
   </section>
 
   <section class="tint" aria-labelledby="why">
-    <div class="wrap approach">
+    <div class="wrap"><div class="approach-panel approach">
       <div>
         <h2 id="why">{home.approachHeading}</h2>
         <p>{home.approachIntro}</p>
@@ -81,6 +83,7 @@ const people = [
         {home.approach.map((x) => <li><span><strong>{x.lead}</strong> {x.text}</span></li>)}
       </ol>
     </div>
+    </div>
   </section>
 
   <section aria-labelledby="doctors">
@@ -89,10 +92,12 @@ const people = [
       <div class="people-strip">
         {people.map((m) => (
           <a class="pcard" href={m.id === 'dr-sriram-shankar' ? '/dr-sriram-shankar' : `/about#${m.id}`}>
-            <Image src={m.photo} alt={m.name} width={320} format="webp" style={`object-position:${m.focus ?? '50% 35%'}`} />
-            <h3>{m.name}</h3>
-            {m.role && <p class="role">{m.role}</p>}
-            {m.line && <p>{m.line}</p>}
+            <Image src={m.photo} alt={m.name} width={480} format="webp" style={`object-position:${m.focus ?? '50% 35%'}`} />
+            <div class="cap">
+              <h3>{m.name}</h3>
+              {m.role && <p class="role">{m.role}</p>}
+              {m.line && <p>{m.line}</p>}
+            </div>
           </a>
         ))}
       </div>

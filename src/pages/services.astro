@@ -9,7 +9,7 @@ const entry = (await getEntry('pages', 'services'))!;
 const d = entry.data;
 const published = new Set((await live('services')).map((e) => e.id));
 ---
-<PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} trail={[{ name: 'Services', path: '/services' }]}>
+<PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide trail={[{ name: 'Services', path: '/services' }]}>
   {serviceGroups.map((g) => (
     <section class="svc-group" aria-labelledby={g.id}>
       <h2 id={g.id}>{g.heading}</h2>
