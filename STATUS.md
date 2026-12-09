@@ -390,3 +390,6 @@ Akshar asked for a complete redesign of the look, based on a Pinterest reference
 - Build: 12 pages, 0 errors, 0 warnings.
 - Lighthouse (simulated phone): 99 to 100 on every score for every page (the hidden search page is not scored on SEO). Home first load 287 KB.
 - Looked at home, About, Services, Contact, Dr Sriram's profile and Patient education on desktop, and the home page on a phone-sized screen (no sideways scrolling), in the local preview.
+
+### Test copy updated (9 December 2026)
+The redesigned site was uploaded to https://shankar-surgery-preview.pages.dev. Checked live: home, About, Services, Contact and the doctor profile load (200); the draft aortic page is still 404 (correct); `/blog` still redirects (301). Wrangler was signed out after the upload.
