@@ -6,6 +6,8 @@ import { Image, getImage } from 'astro:assets';
 import { live } from '../lib/content';
 import PageLayout from '../layouts/PageLayout.astro';
 import Team from '../components/Team.astro';
+import CareSteps from '../components/CareSteps.astro';
+import KnowMore from '../components/KnowMore.astro';
 import { clinic, shownTitle } from '../site';
 import { doctorNode, ids } from '../lib/schema';
 
@@ -23,11 +25,19 @@ const photos = import.meta.glob<{ default: ImageMetadata }>('../sites/shankar-su
 const photo = doctor?.photo ? photos[`../sites/shankar-surgery/assets/${doctor.photo}`]?.default : undefined;
 const photoUrl = photo ? new URL((await getImage({ src: photo, width: 640, format: 'jpg' })).src, clinic.url).toString() : undefined;
 const role = doctor ? shownTitle(doctor) : null;
+// About: pills under the heading that jump to the approach and to each person (people are drawn by the Team component).
+const aboutJump = [
+  { depth: 2, slug: 'our-algorithm-of-care', text: 'Our Algorithm of Care' },
+  ...clinic.doctors.map((d) => ({ depth: 2, slug: d.slug, text: d.name.replace(/^Dr (\w+).*/, 'Dr $1') })),
+  { depth: 2, slug: 'ms-manjit-kaur', text: 'Ms Manjit' },
+];
+// Doctor profile pages are short, so they get no row of jump links.
+const jumpHeadings = entry.id === 'about' ? aboutJump : doctor ? [] : headings;
 ---
 <PageLayout
   title={d.title} description={d.description} path={`/${entry.id}`}
-  heading={d.heading ?? d.title} intro={d.intro} updated={d.updated}
-  trail={[{ name: d.title, path: `/${entry.id}` }]} headings={headings}
+  heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} draft={d.draft}
+  trail={[{ name: d.title, path: `/${entry.id}` }]} headings={jumpHeadings}
   pageType={doctor ? 'ProfilePage' : undefined} extraNodes={doctor ? [doctorNode(doctor, photoUrl)] : []} mainEntity={doctor ? ids.doctor(doctor) : undefined}
 >
   {doctor && (
@@ -37,7 +47,7 @@ const role = doctor ? shownTitle(doctor) : null;
         <p class="quals">{doctor.qualifications}</p>
         {role && <p class="role">{role}</p>}
         {doctor.sameAs && doctor.sameAs.length > 0 && (
-          <ul class="plain-links" aria-label="Dr Sriram elsewhere online">
+          <ul class="plain-links" aria-label={`${doctor.name} elsewhere online`}>
             {doctor.sameAs.map((u) => <li><a href={u} rel="noopener">{new URL(u).hostname.replace('www.', '').replace('sg.', '')}</a></li>)}
           </ul>
         )}
@@ -45,5 +55,14 @@ const role = doctor ? shownTitle(doctor) : null;
     </div>
   )}
   <Content />
+  {entry.id === 'about' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'conventional-and-less-invasive-surgery' }]} /></div>}
+  {entry.id === 'about' && <CareSteps slot="after" />}
+  {doctor && doctor.slug === 'dr-sriram-shankar' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'your-heart-surgery-journey', label: 'Know more: your surgery journey' }, { slug: 'conventional-and-less-invasive-surgery', label: 'Know more: conventional and less invasive surgery' }]} /></div>}
   {entry.id === 'about' && <Team slot="after" />}
+  {entry.id === 'about' && (
+    <div slot="after" class="prose" style="margin-top:3.5rem">
+      <h2 id="patient-education">Patient education</h2>
+      <p>We give guidance that helps you keep good health. Read our <a href="/patient-education">patient education articles</a>.</p>
+    </div>
+  )}
 </PageLayout>

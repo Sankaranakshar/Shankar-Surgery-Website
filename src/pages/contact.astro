@@ -1,25 +1,62 @@
 ---
+// Contact: the intro and the short note are in content/pages/contact.md. Every number, address and hour comes from the
+// clinic facts file (clinic.ts), and the emergency wording is shared with "Your visit" (visit.ts), so they cannot disagree.
 import { getEntry, render } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
 import { clinic } from '../site';
+import { visit } from '../sites/shankar-surgery/visit';
+import KnowMore from '../components/KnowMore.astro';
 const entry = (await getEntry('pages', 'contact'))!;
 const { Content } = await render(entry);
 const d = entry.data;
 const a = clinic.address;
-const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${clinic.address.building} ${clinic.address.street} Singapore ${clinic.address.postalCode}`)}`;
+const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.building} ${a.street} Singapore ${a.postalCode}`)}`;
 ---
-<PageLayout title={d.title} description={d.description} path="/contact" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} hideVisit trail={[{ name: 'Contact', path: '/contact' }]}>
-  <div class="actions" style="margin:0 0 1.25rem">
-    <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
-    <a class="btn btn-ghost" href={clinic.phoneLink}>Call {clinic.phone}</a>
-    <a class="btn btn-ghost" href={`mailto:${clinic.email}`}>Email us</a>
+<PageLayout title={d.title} description={d.description} path="/contact" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} hideVisit wide trail={[{ name: 'Contact', path: '/contact' }]}>
+  <div class="phases visit-steps">
+    <section class="phase" aria-labelledby="c-call">
+      <p class="phase-eyebrow">During opening hours</p>
+      <h2 id="c-call">Call us</h2>
+      <p class="contact-big"><a href={clinic.phoneLink}>{clinic.phone}</a></p>
+      <p class="visit-text">To ask a question or book an appointment.</p>
+    </section>
+    <section class="phase" aria-labelledby="c-email">
+      <p class="phase-eyebrow">After hours</p>
+      <h2 id="c-email">Email us</h2>
+      <p class="contact-big contact-mail"><a href={`mailto:${clinic.email}`}>{clinic.email}</a></p>
+      <p class="visit-text">For questions outside opening hours.</p>
+    </section>
+    <section class="phase" aria-labelledby="c-book">
+      <p class="phase-eyebrow">Online</p>
+      <h2 id="c-book">Book online</h2>
+      <div class="visit-actions"><a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a></div>
+      <p class="visit-text" style="margin-top:1.1rem">Choose a time that suits you.</p>
+    </section>
   </div>
-  <Content />
-  <dl class="contact-list">
-    <div><dt>Address</dt><dd>{a.unit} {a.building}<br>{a.street}<br>{a.city} {a.postalCode}<br><a href={mapUrl}>Open in Google Maps</a></dd></div>
-    <div><dt>Opening hours</dt><dd>{clinic.hours.map((h) => <div>{h.days}: {h.label}</div>)}</dd></div>
-    <div><dt>Phone</dt><dd><a href={clinic.phoneLink}>{clinic.phone}</a></dd></div>
-    <div><dt>Email</dt><dd><a href={`mailto:${clinic.email}`}>{clinic.email}</a></dd></div>
-    <div class="em"><dt>In an emergency</dt><dd>Please call <a href={clinic.emergency.phoneLink}>{clinic.emergency.phone}</a> ({clinic.emergency.note}).</dd></div>
-  </dl>
+
+  <div class="visit-info">
+    <section class="info-card" aria-labelledby="c-where">
+      <h2 id="c-where">Find us</h2>
+      <dl>
+        <div><dt>Address</dt><dd>{a.unit} {a.building}<br>{a.street}<br>{a.city} {a.postalCode}<br><a href={mapUrl}>Open in Google Maps</a></dd></div>
+      </dl>
+    </section>
+    <section class="info-card" aria-labelledby="c-hours">
+      <h2 id="c-hours">Opening hours</h2>
+      <dl>
+        <div><dd>{clinic.hours.map((h) => <div class="hours-row"><span>{h.days}</span><span>{h.label}</span></div>)}</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <div class="notice"><Content /></div>
+  <KnowMore items={[{ slug: 'before-your-visit-using-ai-and-the-internet', label: 'Know more: getting ready for your visit' }, { slug: 'paying-for-surgery-fees-medisave-and-insurance', label: 'Know more: paying for surgery' }]} />
+
+  <section class="emergency" aria-labelledby="c-emergency">
+    <div>
+      <h2 id="c-emergency">{visit.emergency.title}</h2>
+      <p>{visit.emergency.text}</p>
+    </div>
+    <p class="emergency-no"><a href={clinic.emergency.phoneLink}>{clinic.emergency.phone}</a><span>{clinic.emergency.note}</span></p>
+  </section>
 </PageLayout>

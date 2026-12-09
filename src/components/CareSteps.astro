@@ -1,0 +1,32 @@
+---
+// Our Algorithm of Care: three phase cards side by side on a wide screen, stacked on a phone.
+// Plain HTML and CSS, no script. Wording is in src/sites/<site>/algorithm.ts.
+import { algorithm } from '../sites/shankar-surgery/algorithm';
+import KnowMore from './KnowMore.astro';
+---
+<div class="prose care-intro">
+  <h2 id="our-algorithm-of-care">{algorithm.heading}</h2>
+  <p>{algorithm.intro}</p>
+</div>
+<div class="phases">
+  {algorithm.phases.map((p) => (
+    <article class="phase" aria-labelledby={`phase-${p.no}`}>
+      <p class="phase-eyebrow">Phase {p.no}</p>
+      <h3 id={`phase-${p.no}`}>{p.title}</h3>
+      <p class="phase-range">{p.range}</p>
+      <ol role="list" start={Number(p.steps[0].n)}>
+        {p.steps.map((s) => (
+          <li>
+            <span class="n" aria-hidden="true">{s.n}</span>
+            <div>
+              <h4>{s.title}</h4>
+              <p>{s.text}</p>
+              {s.link && <a class="link-arrow" href={s.link.href}>{s.link.label}</a>}
+            </div>
+          </li>
+        ))}
+      </ol>
+      <KnowMore items={p.more} />
+    </article>
+  ))}
+</div>

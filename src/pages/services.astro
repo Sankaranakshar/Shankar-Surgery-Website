@@ -4,26 +4,47 @@
 import { getEntry } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
 import { live } from '../lib/content';
+import KnowMore from '../components/KnowMore.astro';
 import { serviceGroups } from '../sites/shankar-surgery/services-overview';
 const entry = (await getEntry('pages', 'services'))!;
 const d = entry.data;
 const published = new Set((await live('services')).map((e) => e.id));
+const articles = new Set((await live('articles')).map((e) => e.id)); // Know more buttons show only for published articles
+// Only invite people to open a condition once at least one condition page is published.
+const intro = published.size ? `${d.intro} Choose a condition to read more.` : d.intro;
+const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.replace(/^For /, '').replace(/^./, (c) => c.toUpperCase()) }));
 ---
-<PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide trail={[{ name: 'Services', path: '/services' }]}>
+<PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={intro} updated={d.updated} wide headings={jump} trail={[{ name: 'Services', path: '/services' }]}>
   {serviceGroups.map((g) => (
     <section class="svc-group" aria-labelledby={g.id}>
-      <h2 id={g.id}>{g.heading}</h2>
+      <div class="svc-head">
+        <p class="svc-kicker">{g.kicker}</p>
+        <h2 id={g.id}>{g.heading}</h2>
+        <p class="svc-blurb">{g.blurb}</p>
+      </div>
       <ul class="rows">
         {g.lines.map((l) => (
           <li>
-            {published.has(l.slug) ? (
-              <a class="row" href={`/services/${l.slug}`}><h3>{l.title}</h3><p>{l.text}</p><span class="go">Read more</span></a>
-            ) : (
-              <div class="row"><h3>{l.title}</h3><p>{l.text}</p></div>
-            )}
+            <div class="row">
+              <h3>{l.title}</h3>
+              <p>{l.text}</p>
+              {(published.has(l.slug) || (l.article && articles.has(l.article))) && (
+                <div class="row-links">
+                  {published.has(l.slug) && <a class="link-arrow" href={`/services/${l.slug}`}>Read more</a>}
+                  {l.article && <KnowMore items={[l.article]} />}
+                </div>
+              )}
+            </div>
           </li>
         ))}
       </ul>
     </section>
   ))}
+  <aside class="svc-plan" aria-labelledby="svc-plan-h">
+    <div>
+      <h2 id="svc-plan-h">How we plan your care</h2>
+      <p>Every patient gets a clear plan: observation, medical treatment or surgery. It runs in three phases, from the first consultation to recovery.</p>
+    </div>
+    <a class="btn btn-primary" href="/about#our-algorithm-of-care">See our Algorithm of Care</a>
+  </aside>
 </PageLayout>
