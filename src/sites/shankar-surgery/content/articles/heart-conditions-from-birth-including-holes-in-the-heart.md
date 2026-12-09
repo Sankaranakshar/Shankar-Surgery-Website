@@ -1,5 +1,5 @@
 ---
-title: Heart conditions from birth, including holes in the heart
+title: Heart conditions from birth and holes in the heart
 description: What congenital heart conditions are, how holes in the heart (ASD and VSD) are repaired, and how we support children and families before and after surgery.
 heading: Heart conditions from birth, including holes in the heart
 intro: What congenital heart conditions are, and how we care for children and families.

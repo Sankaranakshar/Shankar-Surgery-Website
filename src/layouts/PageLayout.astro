@@ -32,7 +32,7 @@ const nodes = [
 const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title={title} description={description} path={path} trail={trail} nodes={nodes}>
-  {draft && <p class="draft-banner" role="note"><strong>DRAFT.</strong> Not published. This page is visible only in the local preview until the doctor concerned has reviewed it. It is not in the built website, the sitemap or search.</p>}
+  {draft && <p class="draft-banner" role="note"><strong>DRAFT.</strong> Not published. This page is shown only for review, on the private test site and in the local preview, until the doctor concerned has reviewed it. It will not appear on the real website until it is published.</p>}
   <div class="page-head">
     <div class="wrap">
       <Breadcrumbs trail={[{ name: 'Home', path: '/' }, ...trail]} />
