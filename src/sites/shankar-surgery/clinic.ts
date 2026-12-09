@@ -74,8 +74,7 @@ export const clinic = {
       photo: 'dr-sriram-shankar.jpg',
       focus: '72% 38%',
       bio: [
-        'Dr Sriram trained in general, hepato-biliary and vascular surgery, then chose to train in cardiothoracic surgery. After training in adult cardiothoracic surgery he also trained in heart surgery for children.',
-        'Over the last 10 years he has developed less invasive surgical procedures for a number of conditions in both adults and children. He has worked as a Senior Consultant at Singapore General Hospital. In 1997 he helped establish heart surgery for children at KK Women\u2019s and Children\u2019s Hospital.',
+        'Dr Sriram trained in adult cardiothoracic surgery and in heart surgery for children. In 1997 he helped establish heart surgery for children at KK Women\u2019s and Children\u2019s Hospital.',
       ],
       sameAs: [
         'https://www.gleneagles.com.sg/patient-services/specialists/profile/sriram-shankar',
@@ -93,7 +92,7 @@ export const clinic = {
       photo: 'dr-bhavani-sriram.jpg',
       focus: '28% 40%',
       bio: [
-        'Dr Bhavani trained in paediatrics and neonatology. In addition to her neonatal duties she established a clinic for people with Down\u2019s syndrome at KK Women\u2019s and Children\u2019s Hospital, and she has established a clinic at MINDS Singapore for persons with intellectual disability.',
+        'Dr Bhavani trained in paediatrics and neonatology. She established a clinic for people with Down\u2019s syndrome at KK Women\u2019s and Children\u2019s Hospital.',
       ],
     },
     {

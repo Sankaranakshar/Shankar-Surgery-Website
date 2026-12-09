@@ -4,6 +4,7 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Visit from '../components/Visit.astro';
 import { clinic, shownTitle } from '../site';
+import { live } from '../lib/content';
 import { home } from '../sites/shankar-surgery/home';
 import { webPageNode, doctorNode } from '../lib/schema';
 import sriramPhoto from '../sites/shankar-surgery/assets/dr-sriram-shankar.jpg';
@@ -11,6 +12,8 @@ import bhavaniPhoto from '../sites/shankar-surgery/assets/dr-bhavani-sriram.jpg'
 import darrenPhoto from '../sites/shankar-surgery/assets/dr-darren-lee.jpg';
 import manjitPhoto from '../sites/shankar-surgery/assets/ms-manjit-kaur.jpg';
 
+// A doctor's card links to their own profile page once it is published (not a draft); otherwise to their place on About.
+const profiles = new Set((await live('pages')).map((p) => p.id));
 const [sriram, bhavani, darren] = clinic.doctors;
 const a = clinic.address;
 const nodes = [
@@ -91,7 +94,7 @@ const people = [
       <div class="sec-head"><h2 id="doctors">{home.doctorsHeading}</h2></div>
       <div class="people-strip">
         {people.map((m) => (
-          <a class="pcard" href={m.id === 'dr-sriram-shankar' ? '/dr-sriram-shankar' : `/about#${m.id}`}>
+          <a class="pcard" href={profiles.has(m.id) ? `/${m.id}` : `/about#${m.id}`}>
             <Image src={m.photo} alt={m.name} width={480} format="webp" style={`object-position:${m.focus ?? '50% 35%'}`} />
             <div class="cap">
               <h3>{m.name}</h3>

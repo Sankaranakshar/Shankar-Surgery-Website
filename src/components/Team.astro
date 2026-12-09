@@ -3,6 +3,9 @@
 // A doctor's specialist title appears only once it is confirmed on the SMC register (see clinic.ts).
 import { Image } from 'astro:assets';
 import { clinic, shownTitle } from '../site';
+import { live } from '../lib/content';
+// A "Read profile" link appears only for people whose profile page is published (not a draft).
+const profiles = new Set((await live('pages')).map((p) => p.id));
 const photos = import.meta.glob<{ default: ImageMetadata }>('../sites/shankar-surgery/assets/*.{jpg,png}', { eager: true });
 const photo = (file?: string) => (file ? photos[`../sites/shankar-surgery/assets/${file}`]?.default : undefined);
 const people = [
@@ -22,7 +25,7 @@ const people = [
             {p.quals && <p class="quals">{p.quals}</p>}
             {p.role && <p class="role">{p.role}</p>}
             {p.bio.map((para) => <p>{para}</p>)}
-            {p.id === 'dr-sriram-shankar' && <p><a class="link-arrow" href="/dr-sriram-shankar">Read Dr Sriram's profile</a></p>}
+            {profiles.has(p.id) && <p><a class="link-arrow" href={`/${p.id}`}>Read {p.name.split(' ').slice(0, 2).join(' ')}'s profile</a></p>}
           </div>
         </article>
       ))}
