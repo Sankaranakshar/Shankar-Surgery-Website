@@ -97,7 +97,8 @@ export async function runChecks({ dist, clinic: clinicArg, log = console }) {
     }
   }
   for (const f of pages) {
-    if (/class="draft-banner"/.test(await readFile(f, 'utf8'))) err(urlOf(f), 'a draft page was built (it shows the DRAFT banner)');
+    // On the private review site (PUBLIC_SHOW_DRAFTS=true) drafts are built on purpose, so this is only a warning there.
+    if (/class="draft-banner"/.test(await readFile(f, 'utf8'))) (process.env.PUBLIC_SHOW_DRAFTS === 'true' ? warn : err)(urlOf(f), 'a draft page was built (it shows the DRAFT banner)');
   }
 
   // ---- read every page once ----
