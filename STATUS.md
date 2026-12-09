@@ -20,6 +20,11 @@
 - Still to set up in Cloudflare (Akshar's account): connect a Pages project to the GitHub repository and allow Cloudflare's GitHub app to read it. The existing project `shankar-surgery-preview` was created by direct upload, so it may need to be replaced by a new Git-connected project. Settings to use: Node 24 (file `.node-version`), command `npm run build`, output folder `dist`. Decided (Akshar): `main` is the production branch of the test project. `main` was created on GitHub on 9 December 2026 from the branch `claude/site-v2-895bbe` (same commit, nothing new written to it) and set as the repository's default branch. From now on work happens on a branch, a pull request is opened, and Akshar merges it into `main`; each merge will redeploy the test address once Cloudflare is connected. Claude never merges.
 - The real domain is not involved. This only changes the test address (which tells Google not to index it).
 
+### Cloudflare clean-up (9 December 2026, Akshar said yes)
+- Deleted: the broken build trigger (it pointed at a Worker that does not exist), the Pages project `shankar-surgery-site` and the older upload-based Pages project `shankar-surgery-preview` (its earlier uploads, 2859db40 and 8b213dfa, are gone with it).
+- The only test copy now is https://shankar-surgery-website.shankar-surgery.workers.dev, built from GitHub `main` by one trigger. A merge to `main` started a build by itself and it succeeded.
+- GitHub has only the `main` branch (Akshar's request). Work now goes on a short-lived branch, a pull request, Akshar merges, then the branch is deleted.
+
 ### Test site for Dr Sriram: workers.dev address, drafts visible (9 December 2026)
 - Akshar's test address to share with Dr Sriram is https://shankar-surgery-website.shankar-surgery.workers.dev (a Cloudflare Worker, built from GitHub `main`).
 - Why it was not updating: Cloudflare had two build triggers. One pointed at a Worker ID that does not exist (so every deploy was refused) and the real one still watched the old branch name. Fixed in Cloudflare: the real trigger now watches `main` and deploys with `npx wrangler deploy`. The broken trigger can be deleted.
