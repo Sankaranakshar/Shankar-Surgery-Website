@@ -1,6 +1,23 @@
 # Shankar Surgery website: status
 
-## 10 December 2026: insurer panel wording (branch claude/insurance-panel-wording, pull request for Akshar to merge)
+## 10 December 2026: more profile links for search engines only (now combined into pull request 7, branch claude/insurance-panel-wording)
+
+### What changed
+- Dr Sriram's hidden search data (the "sameAs" list that Google and AI tools read) now also points to his AIA, Mount Alvernia, Thomson Medical and Raffles pages. Akshar's instruction: these must NOT be shown to visitors. The visible "elsewhere online" list on his profile page is unchanged (Gleneagles, YouTube, LinkedIn). Files: src/sites/shankar-surgery/clinic.ts (new field searchOnlySameAs), src/lib/schema.ts, scripts/site-checks.mjs.
+- Also added, at Akshar's request ("all of them, search data only, no content changes"): Thomson Medical and Raffles Health Insurance. Thomson's address contains the word "expert", which the banned-words check rejected. The check (scripts/site-checks.mjs) now skips web addresses inside the hidden search data only; every other word there, and all visible text, is still checked. Tested both ways: the build passes with the Thomson link, and an injected "expert" in the search-data wording still fails the build.
+- Raffles: I could not open it (its site showed a bot check, which I did not get past), so it is added from Akshar's list without my confirming it shows him.
+- Not added: SGIH (a page listing several surgeons, not a page about him, so it would give search engines wrong information) and Prudential (its list has no page of its own for him).
+- Pages found to show different details from this site (not changed here, for the clinic to ask the hospitals): Mount Alvernia lists phone 8943 0368, "Heart & Lung Centre @ Alvernia Pte Ltd" and the old web address drshankarsurgery.com; Thomson Medical lists a clinic at Thomson Medical Centre, phone +65 6350 8817. Whether Dr Sriram consults there needs his confirmation before the site says so.
+
+### How it was tested
+- Build: 12 pages, 0 errors, 0 warnings. Drafts build (test site): 32 pages, 0 errors.
+- Built Dr Sriram page: the visible list still shows only the 3 earlier links; the 4 new addresses appear only in the hidden data and nowhere in the page text. No em dashes added.
+- Not looked at in a browser; not on the test site until the pull request is merged. Nothing is live.
+
+### How to roll back
+Revert the pull request on GitHub.
+
+## 10 December 2026: insurer panel wording (pull request 7, branch claude/insurance-panel-wording; this pull request now also holds the profile links entry above)
 
 ### What changed
 - Fees card on Your visit (file src/sites/shankar-surgery/visit.ts) now ends: "Dr Sriram Shankar is on the panel of AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer."
