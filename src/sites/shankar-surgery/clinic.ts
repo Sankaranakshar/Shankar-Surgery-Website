@@ -16,6 +16,7 @@ export interface Doctor {
   photo?: string; // file name inside this site's assets folder
   focus?: string; // where the face is in the photo, for cropping (CSS object-position), for example '70% 40%'
   sameAs?: string[]; // the doctor's own public profiles
+  searchOnlySameAs?: string[]; // more public profiles, given to search engines in the hidden data only, NEVER shown to visitors
   bio: string[]; // short biography, one string per paragraph (becomes a Markdown profile page in Phase B)
 }
 
@@ -80,6 +81,11 @@ export const clinic = {
         'https://www.gleneagles.com.sg/patient-services/specialists/profile/sriram-shankar',
         'https://www.youtube.com/user/rudram121',
         'https://sg.linkedin.com/in/drsriramshankar',
+      ],
+      // Hidden data only (Akshar, 10 Dec 2026: not to be shown to visitors). Each page was opened and shows him. Thomson Medical's profile is left out: its web address contains "expert", which the banned-words check rejects.
+      searchOnlySameAs: [
+        'https://healthcare.aia.com.sg/aiaplus/specialist-detail/M05282E',
+        'https://mtalvernia.sg/doctors/dr-sriram-shankar/',
       ],
     },
     {

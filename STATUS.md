@@ -1,5 +1,20 @@
 # Shankar Surgery website: status
 
+## 10 December 2026: more profile links for search engines only (branch claude/hidden-profile-links, pull request for Akshar to merge)
+
+### What changed
+- Dr Sriram's hidden search data (the "sameAs" list that Google and AI tools read) now also points to his AIA specialist page and his Mount Alvernia Hospital page. Akshar's instruction: these must NOT be shown to visitors. The visible "elsewhere online" list on his profile page is unchanged (Gleneagles, YouTube, LinkedIn). Files: src/sites/shankar-surgery/clinic.ts (new field searchOnlySameAs), src/lib/schema.ts.
+- Left out: Thomson Medical (its address contains the word "expert", which the banned-words check rejects, so the build fails; loosening that check is a decision for Akshar), Raffles Health Insurance (its site showed a bot check, so I could not confirm the page shows him), SGIH (a list of several surgeons, not his own profile), Prudential (the list has no page of its own for him).
+- Pages found to show different details from this site (not changed here, for the clinic to ask the hospitals): Mount Alvernia lists phone 8943 0368, "Heart & Lung Centre @ Alvernia Pte Ltd" and the old web address drshankarsurgery.com; Thomson Medical lists a clinic at Thomson Medical Centre, phone +65 6350 8817. Whether Dr Sriram consults there needs his confirmation before the site says so.
+
+### How it was tested
+- Build: 12 pages, 0 errors, 0 warnings. Drafts build (test site): 32 pages, 0 errors.
+- Built Dr Sriram page: the visible list still shows only the 3 earlier links; the 2 new addresses appear only in the hidden data and nowhere in the page text. No em dashes added.
+- Not looked at in a browser; not on the test site until the pull request is merged. Nothing is live.
+
+### How to roll back
+Revert the pull request on GitHub.
+
 ## 9 December 2026: page-by-page content update, Home first (new site, branch claude/site-v2-895bbe)
 
 ### What changed (Home wording only, file src/sites/shankar-surgery/home.ts; not committed, not on the test copy yet)

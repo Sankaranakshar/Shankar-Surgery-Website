@@ -43,13 +43,15 @@ export function clinicNode(logoUrl: string) {
 
 export function doctorNode(d: Doctor, photoUrl?: string) {
   const title = shownTitle(d);
+  // Visible profile links plus the search-only ones (never shown on the page).
+  const sameAsAll = [...(d.sameAs ?? []), ...(d.searchOnlySameAs ?? [])];
   return {
     '@type': ['Physician', 'Person'],
     '@id': ids.doctor(d),
     name: d.name,
     ...(title ? { jobTitle: title } : {}),
     ...(photoUrl ? { image: photoUrl } : {}),
-    ...(d.sameAs?.length ? { sameAs: d.sameAs } : {}),
+    ...(sameAsAll.length ? { sameAs: sameAsAll } : {}),
     parentOrganization: { '@id': ids.clinic },
     worksFor: { '@id': ids.clinic },
   };
