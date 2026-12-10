@@ -16,6 +16,12 @@ Akshar chose "safe structure first" from a list of content ideas. This step adds
 - Effect to know about: once a service page is published, the Services page no longer links straight to it for cards that have an article. Visitors reach it from the article's "Next step" block instead.
 - Tested: local dev server (10 cards, none with "Read more"); normal build 12 pages 0 errors; drafts build 32 pages 0 errors.
 
+### Questions list for Dr Sriram written (Akshar's request, 10 December)
+- New file QUESTIONS-FOR-DR-SRIRAM.md at the top of the project: 63 numbered questions with an "Answer:" line each, in plain language, six parts: about Dr Sriram (title, dates, hospitals, languages, publications, videos), his colleagues (Dr Bhavani, Dr Darren Lee, Ms Kaur), the clinical pages, what is deliberately not written yet, fees and insurance (for Ms Manjit), and a short list for Akshar and the clinic. Questions needed before the first pages can go live are marked with a star.
+- It gathers every open question from: SEO-AUDIT.md section 7, DRAFT-NOTES.md, the hidden draft note at the top of each article, clinic.ts and the earlier STATUS entries. Those sources are unchanged and still valid. Nothing was invented: each question traces to a note or a rule already in the project.
+- Not verified: I did not check the answers to any question (the SMC register, hospital listings, insurer panels). One question (the Ms Kaur praise lines) refers to wording that is only on the old live Webflow site, not the new site.
+- Plain markdown, so Dr Sriram cannot open it comfortably as it is; a Word version is the sensible way to send it. Committed locally on the same branch as pull request 10; not pushed.
+
 ### Two missing articles added, every Services card now has one (Akshar's request, 10 December)
 - New draft articles in the "Conditions we treat" group: **Hole in the heart: ASD and VSD** (file hole-in-the-heart-asd-and-vsd.md) and **Lung and chest conditions in children** (file lung-and-chest-conditions-in-children.md). They fill the two cards that had no article ("Hole in the heart", "Lung and chest in children"; the second had no link at all).
 - Wording comes only from the old Services page, the service page drafts, the existing articles and the two lists of operations on the old less invasive page. No new medical claims. Left unwritten on purpose, because the old site says nothing: symptoms, when a hole needs closing, how common they are, risks, recovery time and hospital stay. Each article's draft note lists these as questions for Dr Sriram.
