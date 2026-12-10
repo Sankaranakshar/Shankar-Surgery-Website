@@ -16,6 +16,10 @@ Akshar chose "safe structure first" from a list of content ideas. This step adds
 - Effect to know about: once a service page is published, the Services page no longer links straight to it for cards that have an article. Visitors reach it from the article's "Next step" block instead.
 - Tested: local dev server (10 cards, none with "Read more"); normal build 12 pages 0 errors; drafts build 32 pages 0 errors.
 
+### Services page: Know more button fixed at the card bottom, a little smaller (Akshar's request, 10 December)
+- The button now always sits at the bottom of its card (22 px above the edge), so buttons line up across a row whatever the text length. Button height 48 px down to 41 px, text slightly smaller. Only the Services page cards are affected (rule scoped to `.svc-group`). File: src/styles/global.css.
+- Tested: every card's button measured at the same distance from the bottom on desktop; phone width 375 px, no sideways scroll; normal build 12 pages 0 errors.
+
 ### Service page content moved into the articles (Akshar's request, 10 December)
 Because the Services page no longer links to the "Read more" service pages, I compared each service page with its article and moved over what the article lacked. Old site wording, no new medical claims. Each article's draft note (the comment at the top of its file) lists what was moved, for Dr Sriram to confirm.
 - **Conventional and less invasive surgery:** new section "How less invasive surgery is done" with the two collapsible detail sections (adults, children: access, procedure, assessment, lists of operations), word for word from the Less invasive heart surgery page. They are technical; Dr Sriram may want a plain-language version.

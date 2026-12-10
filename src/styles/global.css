@@ -113,6 +113,10 @@ section { padding: 3rem 0; }
 .rows .row-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; margin-top: .6rem; }
 .rows .row-links .know-more { margin: 0; }
 .rows .row-links .btn { background: #fff; }
+/* Services cards: the Know more button always sits at the bottom of its card, so buttons line up across a row, and is a little smaller. */
+.svc-group .rows .row { grid-template-rows: auto 1fr auto; }
+.svc-group .rows .row-links { margin-top: .9rem; align-self: end; }
+.svc-group .rows .row-links .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
 
 /* Why Shankar Surgery: a soft panel with a numbered list */
 .approach-panel { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; }
