@@ -16,6 +16,8 @@ takeaways:
 nextSteps:
   - label: "Thoracic surgery"
     href: "/services/thoracic-surgery"
+  - label: "Lung and chest conditions in children"
+    href: "/patient-education/lung-and-chest-conditions-in-children"
   - label: "Your visit: how to book and what to bring"
     href: "/your-visit"
 draft: true

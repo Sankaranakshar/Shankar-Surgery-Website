@@ -25,8 +25,8 @@ export const serviceGroups: ServiceGroup[] = [
     blurb: 'Care for the child and for the family, with long term follow-up.',
     lines: [
       { title: 'Heart defects from birth', text: 'Antenatal counselling, complex defects and long term follow-up.', slug: 'childrens-heart-surgery', article: 'heart-conditions-from-birth-including-holes-in-the-heart' },
-      { title: 'Hole in the heart', text: 'ASD and VSD repair, including defects found later in childhood.', slug: 'hole-in-the-heart' },
-      { title: 'Lung and chest in children', text: 'Chest wall defects, windpipe problems and lung conditions present from birth.', slug: 'childrens-lung-and-chest' },
+      { title: 'Hole in the heart', text: 'ASD and VSD repair, including defects found later in childhood.', slug: 'hole-in-the-heart', article: 'hole-in-the-heart-asd-and-vsd' },
+      { title: 'Lung and chest in children', text: 'Chest wall defects, windpipe problems and lung conditions present from birth.', slug: 'childrens-lung-and-chest', article: 'lung-and-chest-conditions-in-children' },
     ],
   },
   {

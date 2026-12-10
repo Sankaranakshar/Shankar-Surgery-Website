@@ -16,7 +16,9 @@ takeaways:
 nextSteps:
   - label: "Children's heart surgery"
     href: "/services/childrens-heart-surgery"
-  - label: "Hole in the heart"
+  - label: "Hole in the heart: ASD and VSD"
+    href: "/patient-education/hole-in-the-heart-asd-and-vsd"
+  - label: "Hole in the heart (service page)"
     href: "/services/hole-in-the-heart"
   - label: "Your visit: how to book and what to bring"
     href: "/your-visit"

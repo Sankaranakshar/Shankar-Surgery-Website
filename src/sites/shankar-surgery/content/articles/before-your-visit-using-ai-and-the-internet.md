@@ -6,7 +6,7 @@ intro: How to prepare, and how to use search and AI tools to get more from your 
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 13
+order: 15
 topic: journey
 takeaways:
   - "Write down your symptoms, other conditions, medicines, allergies and family history before you come."
