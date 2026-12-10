@@ -1,5 +1,22 @@
 # Shankar Surgery website: status
 
+## 10 December 2026: insurer panel wording (branch claude/insurance-panel-wording, pull request for Akshar to merge)
+
+### What changed
+- Fees card on Your visit (file src/sites/shankar-surgery/visit.ts) now ends: "Dr Sriram Shankar is on the panel of AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer."
+- Draft article "Paying for surgery" (Insurance section) lists the same panel. It stays a draft until Dr Sriram reviews it.
+- The national basic hospital insurance scheme is no longer mentioned anywhere on the site, as Akshar instructed. The draft article's old sentence about it was removed.
+- Source of the list: Akshar's message, not checked with each insurer. One more name Akshar gave ("Ixchange Parway/Healthcare") was left out because the exact name is unconfirmed. The clinic must confirm the list and keep it current.
+- Not checked by me: Akshar's statement about which public hospital insurance applies to private practice. Nothing about it is on the site.
+
+### How it was tested
+- Build: 12 pages, 0 errors, 0 warnings (the banned-words check passes). With the drafts switch (test site only): 32 pages, 0 errors.
+- Built Your visit page contains the new sentence; built article contains the panel line; no mention of the removed scheme anywhere in the build. No em dashes added.
+- Not yet looked at in a browser, not on the Cloudflare test site until the pull request is merged. Nothing is live.
+
+### How to roll back
+Revert the pull request on GitHub. The live Webflow site is untouched.
+
 ## 9 December 2026: page-by-page content update, Home first (new site, branch claude/site-v2-895bbe)
 
 ### What changed (Home wording only, file src/sites/shankar-surgery/home.ts; not committed, not on the test copy yet)
