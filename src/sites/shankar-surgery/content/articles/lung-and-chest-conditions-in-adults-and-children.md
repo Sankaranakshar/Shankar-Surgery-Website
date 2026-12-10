@@ -6,7 +6,7 @@ intro: Conditions of the lungs and chest, and how we care for them in adults and
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 6
+order: 8
 topic: conditions
 takeaways:
   - "In adults we manage lung disease, including cancer, tumours in the middle of the chest (the mediastinum) and chest wall defects."

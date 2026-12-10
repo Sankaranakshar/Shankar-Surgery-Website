@@ -6,7 +6,7 @@ intro: What a second opinion is, and how to prepare for one.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 8
+order: 10
 topic: journey
 takeaways:
   - "A second opinion is an independent review of your condition and treatment plan by another doctor. It does not mean you do not trust your own doctor."

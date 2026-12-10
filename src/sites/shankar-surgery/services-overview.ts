@@ -35,8 +35,8 @@ export const serviceGroups: ServiceGroup[] = [
     heading: 'How we operate, and second opinions',
     blurb: 'Whether you are choosing a surgeon or checking a plan you already have.',
     lines: [
-      { title: 'Conventional surgery', text: 'Open heart surgery in the conventional way, including surgery on a beating heart.', slug: 'conventional-heart-surgery', article: 'conventional-and-less-invasive-surgery' },
-      { title: 'Less invasive surgery', text: 'Smaller, carefully planned incisions, in adults and children.', slug: 'minimally-invasive-heart-surgery' },
+      { title: 'Conventional surgery', text: 'Open heart surgery in the conventional way, including surgery on a beating heart.', slug: 'conventional-heart-surgery', article: 'conventional-heart-surgery' },
+      { title: 'Less invasive surgery', text: 'Smaller, carefully planned incisions, in adults and children.', slug: 'minimally-invasive-heart-surgery', article: 'less-invasive-heart-surgery' },
       { title: 'Second opinions', text: 'An independent review of your reports and scans, and opinions for medico-legal cases.', slug: 'second-opinion', article: 'second-opinions-and-what-to-bring' },
     ],
   },

@@ -6,7 +6,7 @@ intro: What the valves do, and how a damaged valve is repaired or replaced.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 4
+order: 6
 topic: conditions
 takeaways:
   - "The heart has four valves. A valve can become narrowed, leaky or both."

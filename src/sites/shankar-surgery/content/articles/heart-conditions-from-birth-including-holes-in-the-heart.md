@@ -6,7 +6,7 @@ intro: What congenital heart conditions are, and how we care for children and fa
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 7
+order: 9
 topic: conditions
 takeaways:
   - "Congenital means present from birth. Some conditions are seen on scans during pregnancy, and we offer antenatal counselling to parents before the baby is born."

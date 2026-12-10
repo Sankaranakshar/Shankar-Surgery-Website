@@ -6,7 +6,7 @@ intro: What an aneurysm is, how it is found, and when surgery is considered.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 5
+order: 7
 topic: conditions
 takeaways:
   - "An aneurysm is a weak, swollen part of the aorta, the body's main blood vessel. It can tear or burst, which is an emergency."

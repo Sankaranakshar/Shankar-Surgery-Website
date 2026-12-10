@@ -55,9 +55,9 @@ const jumpHeadings = entry.id === 'about' ? aboutJump : doctor ? [] : headings;
     </div>
   )}
   <Content />
-  {entry.id === 'about' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'conventional-and-less-invasive-surgery' }]} /></div>}
+  {entry.id === 'about' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'choosing-conventional-or-less-invasive-surgery' }]} /></div>}
   {entry.id === 'about' && <CareSteps slot="after" />}
-  {doctor && doctor.slug === 'dr-sriram-shankar' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'your-heart-surgery-journey', label: 'Know more: your surgery journey' }, { slug: 'conventional-and-less-invasive-surgery', label: 'Know more: conventional and less invasive surgery' }]} /></div>}
+  {doctor && doctor.slug === 'dr-sriram-shankar' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'your-heart-surgery-journey', label: 'Know more: your surgery journey' }, { slug: 'choosing-conventional-or-less-invasive-surgery', label: 'Know more: choosing between conventional and less invasive surgery' }]} /></div>}
   {entry.id === 'about' && <Team slot="after" />}
   {entry.id === 'about' && (
     <div slot="after" class="prose" style="margin-top:3.5rem">

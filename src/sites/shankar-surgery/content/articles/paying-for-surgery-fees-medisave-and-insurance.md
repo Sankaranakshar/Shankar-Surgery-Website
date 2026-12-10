@@ -6,7 +6,7 @@ intro: How to find out what surgery will cost, and what can help you pay.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 9
+order: 11
 topic: journey
 takeaways:
   - "It is reasonable to ask about cost before you decide on surgery. Please call or email us before your visit."

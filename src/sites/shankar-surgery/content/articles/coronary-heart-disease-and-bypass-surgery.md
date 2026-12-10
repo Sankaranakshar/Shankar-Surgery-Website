@@ -6,7 +6,7 @@ intro: What blocked heart arteries are, and how bypass surgery works.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 3
+order: 5
 topic: conditions
 takeaways:
   - "In coronary heart disease the arteries that supply the heart muscle become narrowed or blocked."
