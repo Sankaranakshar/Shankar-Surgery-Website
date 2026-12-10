@@ -11,6 +11,11 @@ Akshar chose "safe structure first" from a list of content ideas. This step adds
 - **Word check widened** (scripts/banned-words.json). Added as build-stopping: "unparalleled, unsurpassed, unmatched, unrivalled, peerless, second to none" and "world, market, industry, regional, global leader". Added as warnings only: outcome numbers and rates (percentages, "success rate"), "cure", "complication-free / no risk / low risk", "one-stop", "award-winning / sought-after / trusted by / internationally recognised", and "from $" prices. These come from the clinic's own rules in SEO-AUDIT.md section 6, NOT from MOH.
 - Not changed: how cards and search use summaries. Every service, article and page description is already unique and between 119 and 155 characters (limit 155), so nothing needed fixing.
 
+### Services page: one "Know more" per card (Akshar's request, 10 December)
+- Each condition card on /services showed both "Read more" (service page) and "Know more" (article). Now only "Know more". It opens the article when there is a published one, otherwise the service page, so a card with no article (Hole in the heart, Less invasive surgery) still has a way in. File: src/pages/services.astro.
+- Effect to know about: once a service page is published, the Services page no longer links straight to it for cards that have an article. Visitors reach it from the article's "Next step" block instead.
+- Tested: local dev server (10 cards, none with "Read more"); normal build 12 pages 0 errors; drafts build 32 pages 0 errors.
+
 ### Still not verified
 - **MOH's official banned-word list (Annex A) is still unchecked.** On 10 December the Singapore Statutes Online page refused automated access (HTTP 403) and a web search did not find the Annex A document. The list in the file is still our own compilation. Someone should open the official document in a normal browser and compare.
 - The one new warning on the drafts build is a false alarm: the "AI and the internet" article says "be wary of any page that promises a cure", which is advice to readers.
