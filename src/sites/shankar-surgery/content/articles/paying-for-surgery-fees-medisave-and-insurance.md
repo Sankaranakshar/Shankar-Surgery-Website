@@ -13,9 +13,9 @@ draft: true
 
 <!--
 DRAFT for Dr Sriram and the clinic to check (not part of the website text). Delete this note when reviewed.
-1. NO AMOUNTS, NO MEDISAVE LIMITS and NO INSURER NAMES are given, because the clinic has not supplied them. Anything added must come from the clinic.
+1. NO AMOUNTS and NO MEDISAVE LIMITS are given, because the clinic has not supplied them. The insurer panel list (AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife) was given by Akshar on 10 Dec 2026 and has NOT been checked against each insurer: the clinic must confirm it and keep it up to date. One more name (iXchange, exact name unconfirmed) was left out until confirmed. The national basic hospital insurance scheme is deliberately not mentioned (Akshar's instruction, 10 Dec 2026).
 2. Confirmed from the website: please call or email us before your visit; Ms Manjit Kaur (Clinic Manager and Head Nurse) offers financial counselling.
-3. The general explanations of MediSave, MediShield Life and private insurance are standard Singapore descriptions and must be checked by the clinic. Limits change, so none are quoted.
+3. The general explanations of MediSave and private insurance are standard Singapore descriptions and must be checked by the clinic. Limits change, so none are quoted.
 4. Does the clinic give a written estimate? Which hospitals does it use? Does it bill insurers directly? These are asked as questions for the reader, but the answers should be added.
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
 -->
@@ -34,7 +34,9 @@ MediSave is a national savings account for healthcare, held within your CPF. It 
 
 ## Insurance
 
-Many people have MediShield Life, and some also have a private Integrated Shield Plan or other insurance. What is covered, and how much, depends on your plan. Before you decide on surgery:
+Many people have a private Integrated Shield Plan or other insurance. What is covered, and how much, depends on your plan.
+
+Dr Sriram Shankar is on the panel of these insurers and administrators: AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer before surgery. Before you decide on surgery:
 
 - Check your policy, or call your insurer, to find out what it covers.
 - Ask whether your insurer needs to approve the operation first.
