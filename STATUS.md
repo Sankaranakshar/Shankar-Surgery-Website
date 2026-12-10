@@ -6,6 +6,7 @@
 - Fees card on Your visit (file src/sites/shankar-surgery/visit.ts) now ends: "Dr Sriram Shankar is on the panel of AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer."
 - Draft article "Paying for surgery" (Insurance section) lists the same panel. It stays a draft until Dr Sriram reviews it.
 - The national basic hospital insurance scheme is no longer mentioned anywhere on the site, as Akshar instructed. The draft article's old sentence about it was removed.
+- Insurance section of the draft article rewritten (10 Dec 2026, Akshar asked for it to be more accurate and said to keep Prudential): states Dr Sriram is in private practice so public ward subsidies do not apply; cover depends on plan, hospital and ward; some plans leave a deductible or co-payment; panel arrangements can differ by insurer, plan and hospital. These are general statements written by Claude, not confirmed by the clinic. Prudential stays in the list although Prudential's own page lists him for Mount Alvernia only; the new sentence about arrangements differing by hospital is the only caveat.
 - Source of the list: Akshar's message, not checked with each insurer. One more name Akshar gave ("Ixchange Parway/Healthcare") was left out because the exact name is unconfirmed. The clinic must confirm the list and keep it current.
 - Not checked by me: Akshar's statement about which public hospital insurance applies to private practice. Nothing about it is on the site.
 
