@@ -6,8 +6,18 @@ intro: How to prepare, and how to use search and AI tools to get more from your 
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 11
+order: 15
 topic: journey
+takeaways:
+  - "Write down your symptoms, other conditions, medicines, allergies and family history before you come."
+  - "Bring your reports, scans and any treatment plan, especially for a second opinion."
+  - "AI chat tools can explain a word or help you list questions. They cannot examine you or see your scans, and their answers can be wrong."
+  - "Do not stop or change a medicine because of what a tool says. Check anything important with your doctor."
+nextSteps:
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
+  - label: "Second opinions and what to bring"
+    href: "/patient-education/second-opinions-and-what-to-bring"
 draft: true
 ---
 

@@ -6,8 +6,18 @@ intro: What an aneurysm is, how it is found, and when surgery is considered.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 5
+order: 7
 topic: conditions
+takeaways:
+  - "An aneurysm is a weak, swollen part of the aorta, the body's main blood vessel. It can tear or burst, which is an emergency."
+  - "Many aneurysms cause no symptoms and are found on a scan done for another reason. Sudden severe pain in the chest, back or abdomen needs emergency care."
+  - "A small aneurysm may only need regular scans and care for your blood pressure. Surgery is considered when an aneurysm has grown large, is growing quickly or is causing symptoms."
+  - "When the aortic valve itself is healthy, the swollen root can be replaced and your own valve kept (valve sparing aortic root repair)."
+nextSteps:
+  - label: "Aortic surgery"
+    href: "/services/aortic-surgery"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 
@@ -16,7 +26,8 @@ DRAFT for Dr Sriram to check (not part of the website text). Delete this note wh
 1. From the old Services page: aneurysm of the aorta in the chest and abdomen, valve sparing aortic root repair, redo aortic surgery. "Adults" only (the aortic draft page asks whether older children are also treated).
 2. The explanations of what an aneurysm is, how it is found and when surgery is advised are general plain-language text and are new. Please check each one, especially the size at which surgery is advised: NO size is given here on purpose.
 3. Open surgery or stent (endovascular): the old site says nothing, so this page says nothing.
-4. No risks, success rates or recovery times are given.
+4. The "Less invasive access" section was moved here on 10 Dec 2026 from the Aortic surgery service page (old site wording). Confirm.
+5. No risks, success rates or recovery times are given.
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
 -->
 
@@ -47,6 +58,10 @@ The aortic root is the part of the aorta joined to the heart, where the aortic v
 ## Redo surgery
 
 A redo operation is a repeat operation on a part of the body that has been operated on before. We perform redo aortic surgery.
+
+## Less invasive access
+
+Surgery is planned for each patient. Less invasive access is offered for aortic valve repair or replacement and for valve sparing root repair.
 
 ## Questions to ask your surgeon
 

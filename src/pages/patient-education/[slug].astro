@@ -3,6 +3,8 @@ import { render } from 'astro:content';
 import { live } from '../../lib/content';
 import PageLayout from '../../layouts/PageLayout.astro';
 import ArticleCards from '../../components/ArticleCards.astro';
+import KeyTakeaways from '../../components/KeyTakeaways.astro';
+import NextStep from '../../components/NextStep.astro';
 export async function getStaticPaths() {
   return (await live('articles')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
@@ -17,11 +19,15 @@ const more = (await live('articles')).filter((a) => a.id !== entry.id).sort((a, 
   medical={{ author: d.author, reviewer: d.reviewer, reviewed: d.reviewed }} draft={d.draft} headings={headings}
   trail={[{ name: 'Patient education', path: '/patient-education' }, { name: d.title, path }]}
 >
+  <KeyTakeaways slot="before" points={d.takeaways} />
   <Content />
-  {more.length > 0 && (
-    <section class="pe-more" slot="after" aria-labelledby="keep-reading">
-      <h2 id="keep-reading">Keep reading</h2>
-      <ArticleCards articles={more} />
-    </section>
-  )}
+  <Fragment slot="after">
+    {d.takeaways && <NextStep steps={d.nextSteps} />}
+    {more.length > 0 && (
+      <section class="pe-more" aria-labelledby="keep-reading">
+        <h2 id="keep-reading">Keep reading</h2>
+        <ArticleCards articles={more} />
+      </section>
+    )}
+  </Fragment>
 </PageLayout>

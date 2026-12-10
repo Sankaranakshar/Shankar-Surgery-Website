@@ -6,8 +6,18 @@ intro: What a second opinion is, and how to prepare for one.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 8
+order: 12
 topic: journey
+takeaways:
+  - "A second opinion is an independent review of your condition and treatment plan by another doctor. It does not mean you do not trust your own doctor."
+  - "We review your reports, scans and treatment plan, then give you an opinion in plain language and answer your questions."
+  - "Bring all your reports and scans (including the images), your treatment plan and letters, a list of your medicines and your written questions."
+  - "We also provide medical opinions for healthcare disputes and medico-legal cases."
+nextSteps:
+  - label: "Second opinions and medico-legal reports"
+    href: "/services/second-opinion"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 

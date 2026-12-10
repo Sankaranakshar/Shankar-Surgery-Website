@@ -6,8 +6,18 @@ intro: From intensive care to going home, and the signs that mean you should cal
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 10
+order: 14
 topic: journey
+takeaways:
+  - "After the operation most patients go to the intensive care unit, then to a ward. Nurses and physiotherapists help you sit, walk and do breathing exercises."
+  - "Before you go home you get advice, a detailed discharge summary and options for rehabilitation. Show the summary to any doctor you see."
+  - "At home, follow your surgeon's advice, take your medicines as prescribed and keep your follow-up appointments."
+  - "Contact us soon for a fever, wound changes, worse breathlessness or a racing heartbeat. Chest pain that does not settle, fainting or not being able to breathe need emergency care."
+nextSteps:
+  - label: "Your heart surgery journey, step by step"
+    href: "/patient-education/your-heart-surgery-journey"
+  - label: "Contact us"
+    href: "/contact"
 draft: true
 ---
 

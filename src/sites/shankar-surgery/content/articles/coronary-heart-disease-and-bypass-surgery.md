@@ -6,8 +6,18 @@ intro: What blocked heart arteries are, and how bypass surgery works.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 3
+order: 5
 topic: conditions
+takeaways:
+  - "In coronary heart disease the arteries that supply the heart muscle become narrowed or blocked."
+  - "Treatment can include medicines and daily habits, a stent, or bypass surgery. The right choice depends on your arteries, how well your heart pumps and your general health."
+  - "We do coronary bypass surgery on a beating heart, and we prefer to use arteries as the grafts."
+  - "Chest pain that does not settle is an emergency."
+nextSteps:
+  - label: "Coronary bypass surgery"
+    href: "/services/coronary-bypass"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 
@@ -16,7 +26,8 @@ DRAFT for Dr Sriram to check (not part of the website text). Delete this note wh
 1. From the old Services page: all coronary procedures on a beating heart, arterial grafts preferred, adults and children. The "technique we started in 1997" line is NOT used here until he confirms it.
 2. The explanations of coronary disease, symptoms and when surgery is advised are general plain-language text and are new. Please check each one.
 3. Confirm "children" is right for coronary bypass (the old page says both children and adults).
-4. No risks, success rates or recovery times are given. Tell us if he wants a risks paragraph.
+4. "Bypass surgery for a single blocked vessel can be done through a less invasive incision" was moved here on 10 Dec 2026 from the Coronary bypass service page (old site wording: single vessel bypass grafting). Confirm.
+5. No risks, success rates or recovery times are given. Tell us if he wants a risks paragraph.
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
 -->
 
@@ -43,6 +54,8 @@ In bypass surgery the surgeon uses a healthy blood vessel from elsewhere in the 
 ## How we do it
 
 We do coronary bypass surgery on a beating heart, which means the heart is not stopped during the operation. We prefer to use arteries as the grafts. Arterial grafts are blood vessels that already carry blood under high pressure, such as one from the chest wall.
+
+Bypass surgery for a single blocked vessel can be done through a less invasive incision.
 
 ## Adults and children
 

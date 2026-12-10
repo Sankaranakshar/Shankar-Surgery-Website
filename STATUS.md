@@ -1,5 +1,65 @@
 # Shankar Surgery website: status
 
+## 10 December 2026: article "Key takeaways" and "Next step" blocks, wider word check (branch claude/article-structure-and-word-audit, for Akshar to review)
+
+### Why
+Akshar chose "safe structure first" from a list of content ideas. This step adds no new medical claims and publishes nothing: all 11 articles are still drafts.
+
+### What changed
+- **Key takeaways box** at the top, and a **Next step** block at the end, of the 11 draft articles (not the 2021 blog post). The takeaways are written in each article's file and only restate what that article already says; Dr Sriram's review of each article covers them too. Files: the 11 files in src/sites/shankar-surgery/content/articles, src/content.config.ts (new optional fields `takeaways` and `nextSteps`, with length limits), new src/components/KeyTakeaways.astro and NextStep.astro, src/pages/patient-education/[slug].astro, src/styles/global.css.
+- **Next step links hide themselves while their target is a draft.** Tested: with one article temporarily published, its link to the still-draft aortic service page was left out and "Your visit" remained. "Your visit" is always offered. A service page's link appears by itself when that page is published, with no further edit.
+- **Word check widened** (scripts/banned-words.json). Added as build-stopping: "unparalleled, unsurpassed, unmatched, unrivalled, peerless, second to none" and "world, market, industry, regional, global leader". Added as warnings only: outcome numbers and rates (percentages, "success rate"), "cure", "complication-free / no risk / low risk", "one-stop", "award-winning / sought-after / trusted by / internationally recognised", and "from $" prices. These come from the clinic's own rules in SEO-AUDIT.md section 6, NOT from MOH.
+- Not changed: how cards and search use summaries. Every service, article and page description is already unique and between 119 and 155 characters (limit 155), so nothing needed fixing.
+
+### Services page: one "Know more" per card (Akshar's request, 10 December)
+- Each condition card on /services showed both "Read more" (service page) and "Know more" (article). Now only "Know more". It opens the article when there is a published one, otherwise the service page, so a card with no article (Hole in the heart, Less invasive surgery) still has a way in. File: src/pages/services.astro.
+- Effect to know about: once a service page is published, the Services page no longer links straight to it for cards that have an article. Visitors reach it from the article's "Next step" block instead.
+- Tested: local dev server (10 cards, none with "Read more"); normal build 12 pages 0 errors; drafts build 32 pages 0 errors.
+
+### Two missing articles added, every Services card now has one (Akshar's request, 10 December)
+- New draft articles in the "Conditions we treat" group: **Hole in the heart: ASD and VSD** (file hole-in-the-heart-asd-and-vsd.md) and **Lung and chest conditions in children** (file lung-and-chest-conditions-in-children.md). They fill the two cards that had no article ("Hole in the heart", "Lung and chest in children"; the second had no link at all).
+- Wording comes only from the old Services page, the service page drafts, the existing articles and the two lists of operations on the old less invasive page. No new medical claims. Left unwritten on purpose, because the old site says nothing: symptoms, when a hole needs closing, how common they are, risks, recovery time and hospital stay. Each article's draft note lists these as questions for Dr Sriram.
+- Cross-links added (Next step): the "Heart conditions from birth" article now points to the hole-in-the-heart article, and the adult "Lung and chest" article to the children's one. Order numbers of the later articles moved down by 2. Files: the two new articles, services-overview.ts, two existing articles.
+- Note: the adult "Lung and chest conditions in adults and children" article still has its own children section, so the children's article repeats it in more detail. If Dr Sriram prefers, the adult article can later be trimmed to adults only.
+- Tested: normal build 12 pages 0 errors; drafts build 36 pages 0 errors (27 warnings: 24 "draft built" and the same 3 review items); in the local browser all 10 Services cards link to an article, and the new articles' takeaways and next-step links resolve.
+
+### Conventional and less invasive surgery split into three articles (Akshar's request, 10 December)
+- The one combined article is now three draft articles, group "How we operate" on Patient education: **Conventional (open heart) surgery**, **Less invasive heart surgery** (holds the two detailed adult and children sections moved earlier today), and **Choosing between conventional and less invasive surgery** (what we look at, who decides, questions to ask). All wording comes from the old combined article, the old Services page and the About page; no new medical claims, and nothing on recovery, pain, scars or risks of either approach because we have no evidence from Dr Sriram. Each has a draft note for him at the top of its file, plus Key takeaways and Next step blocks.
+- The old file was not deleted: its text was split into the three new files (git's history shows the old file as becoming the Less invasive article, which kept the most text). The old address /patient-education/conventional-and-less-invasive-surgery no longer exists; it was never published, so no redirect is needed.
+- Links changed: Services page card "Conventional surgery" opens the conventional article; card "Less invasive surgery" opens the less invasive article (it used to fall back to the service page); the About page and Dr Sriram's profile "Know more" now open the Choosing article. Files: services-overview.ts, src/pages/[slug].astro.
+- Article order numbers for the other articles were moved down by 2 to make room (same relative order).
+- Tested: normal build 12 pages 0 errors; drafts build 34 pages 0 errors (25 warnings: 22 "draft built" plus the same 3 review items as before); in the local browser every card, About and profile link, takeaway and next-step link resolves, the old address returns 404, and the Patient education list shows the three in order. A first attempt failed the build because an unquoted colon in a description broke the file header; fixed by quoting.
+
+### Services page: Know more button fixed at the card bottom, a little smaller (Akshar's request, 10 December)
+- The button now always sits at the bottom of its card (22 px above the edge), so buttons line up across a row whatever the text length. Button height 48 px down to 41 px, text slightly smaller. Only the Services page cards are affected (rule scoped to `.svc-group`). File: src/styles/global.css.
+- Tested: every card's button measured at the same distance from the bottom on desktop; phone width 375 px, no sideways scroll; normal build 12 pages 0 errors.
+
+### Service page content moved into the articles (Akshar's request, 10 December)
+Because the Services page no longer links to the "Read more" service pages, I compared each service page with its article and moved over what the article lacked. Old site wording, no new medical claims. Each article's draft note (the comment at the top of its file) lists what was moved, for Dr Sriram to confirm.
+- **Conventional and less invasive surgery:** new section "How less invasive surgery is done" with the two collapsible detail sections (adults, children: access, procedure, assessment, lists of operations), word for word from the Less invasive heart surgery page. They are technical; Dr Sriram may want a plain-language version.
+- **Heart valve disease:** new "Valves we treat" list (mitral, tricuspid, pulmonary, aortic and root repair); the rhythm sentence now uses the old site's term "electrophysiological resetting"; one more key takeaway.
+- **Coronary heart disease:** one sentence that bypass for a single blocked vessel can be done through a less invasive incision.
+- **Aortic aneurysm:** new "Less invasive access" section (aortic valve repair or replacement, valve sparing root repair).
+- **Heart conditions from birth:** new "Chest and airway conditions" and "How a plan is made" sections, the echocardiography line, and "some are found only later in life".
+- **Nothing to move:** Lung and chest (thoracic) and Second opinions were already fully covered by their articles.
+- **Left out on purpose:** "a technique we started in 1997" (coronary), "in 2015" (valve) and "since 1987" (children's). Earlier notes keep these out until Dr Sriram confirms them. They remain in the service page drafts only.
+- The service pages themselves are unchanged (still drafts).
+- Tested: normal build 12 pages 0 errors; drafts build 32 pages 0 errors (same 23 warnings as before); local browser check of the new sections.
+
+### Still not verified
+- **MOH's official banned-word list (Annex A) is still unchecked.** On 10 December the Singapore Statutes Online page refused automated access (HTTP 403) and a web search did not find the Annex A document. The list in the file is still our own compilation. Someone should open the official document in a normal browser and compare.
+- The one new warning on the drafts build is a false alarm: the "AI and the internet" article says "be wary of any page that promises a cure", which is advice to readers.
+- `npm run speed` (Lighthouse) was not run; the change adds a few lines of HTML to article pages only.
+
+### How it was tested
+- Normal build (drafts hidden): 12 pages, 0 errors, 0 warnings, same as before the change.
+- Build with drafts shown (the Dr Sriram test copy setting): 32 pages, 0 errors, 23 warnings (20 are the expected "draft page was built"; 3 are review-list items: the "cure" false alarm above, and "a technique we started in 1997 / 2015" in the coronary bypass and heart valve service drafts, which were already flagged before this change). All 11 articles show both blocks, the blog post shows neither.
+- Browser, local dev server: aortic article at 1280 px wide and the congenital article at 375 px wide (no sideways scroll, box fits). Server stopped afterwards.
+- The word list was run against 39 sample phrases before and after the change.
+
+### How to roll back
+Nothing is live. To undo, do not merge the pull request, or revert it on GitHub. The public site is unaffected either way because every article is a draft.
+
 ## 10 December 2026: Book buttons open in a new tab (branch claude/book-opens-new-tab, pull request for Akshar to merge)
 
 ### What changed

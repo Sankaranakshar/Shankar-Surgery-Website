@@ -113,6 +113,10 @@ section { padding: 3rem 0; }
 .rows .row-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; margin-top: .6rem; }
 .rows .row-links .know-more { margin: 0; }
 .rows .row-links .btn { background: #fff; }
+/* Services cards: the Know more button always sits at the bottom of its card, so buttons line up across a row, and is a little smaller. */
+.svc-group .rows .row { grid-template-rows: auto 1fr auto; }
+.svc-group .rows .row-links { margin-top: .9rem; align-self: end; }
+.svc-group .rows .row-links .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
 
 /* Why Shankar Surgery: a soft panel with a numbered list */
 .approach-panel { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; }
@@ -273,6 +277,14 @@ details.more > :not(summary) { max-width: 44rem; }
 .pe-grid .pe-meta { font-size: .85rem; }
 .pe-grid .go { font-weight: 600; color: var(--navy); font-size: .9rem; margin-top: .4rem; }
 .pe-grid .go::after { content: ' \2192'; }
+/* Key takeaways (top of an article) and Next step (end of an article) */
+.takeaways { background: var(--tint); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 0 0 2rem; }
+.takeaways h2 { margin: 0 0 .6rem; font-size: 1.2rem; }
+.takeaways ul { margin: 0; padding-left: 1.2rem; }
+.takeaways li:last-child { margin-bottom: 0; }
+.next-step { margin: 2.5rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.next-step h2 { margin: 0 0 .6rem; font-size: 1.4rem; }
+.next-step ul { margin: 0; padding-left: 1.2rem; }
 .pe-more { margin: 2.5rem 0 0; padding: 0; }
 .pe-more h2 { margin: 0 0 1rem; font-size: 1.4rem; }
 

@@ -1,0 +1,25 @@
+---
+// "Next step" block at the end of an article: links to the related service page and to Your visit.
+// A link to a service page or article that is still a draft is left out until that page is published
+// (same idea as KnowMore.astro), so no link ever leads to a missing page. Your visit is always offered.
+import { live } from '../lib/content';
+interface Props { steps?: { label: string; href: string }[] }
+const { steps = [] } = Astro.props;
+
+const [services, articles] = await Promise.all([live('services'), live('articles')]);
+const published: Record<string, Set<string>> = {
+  '/services/': new Set(services.map((e) => e.id)),
+  '/patient-education/': new Set(articles.map((e) => e.id)),
+};
+const isPublished = (href: string) => {
+  const path = href.split('#')[0].replace(/\/$/, '');
+  for (const [prefix, ids] of Object.entries(published)) if (path.startsWith(prefix)) return ids.has(path.slice(prefix.length));
+  return true; // any other page (Your visit, Contact, About) is always published
+};
+const shown = steps.filter((s) => isPublished(s.href));
+if (!shown.some((s) => s.href.split('#')[0] === '/your-visit')) shown.push({ label: 'Your visit: how to book and what to bring', href: '/your-visit' });
+---
+<section class="next-step prose" aria-labelledby="next-step">
+  <h2 id="next-step">Next step</h2>
+  <ul>{shown.map((s) => <li><a href={s.href}>{s.label}</a></li>)}</ul>
+</section>

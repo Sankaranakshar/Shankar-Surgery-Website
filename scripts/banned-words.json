@@ -1,5 +1,5 @@
 {
-  "_about": "Words and phrases that must never appear on the website. Based on MOH's Healthcare Services (Advertisement) Regulations 2021 FAQ (Annex A, praise words), SMC Ethical Code G2 and the rules in SEO-AUDIT.md section 6. IMPORTANT: this list was compiled from the rules summarised in SEO-AUDIT.md and MOH's published examples; the official Annex A PDF could not be downloaded on 8 Dec 2026, so check this list against it and add any missing word. Each entry is a regular expression (case-insensitive). 'banned' stops the build. 'review' only prints a warning for a human to look at.",
+  "_about": "Words and phrases that must never appear on the website. Based on MOH's Healthcare Services (Advertisement) Regulations 2021 FAQ (Annex A, praise words), SMC Ethical Code G2 and the rules in SEO-AUDIT.md section 6. IMPORTANT: this list was compiled from the rules summarised in SEO-AUDIT.md and MOH's published examples; the official Annex A PDF could not be downloaded on 8 Dec 2026, so check this list against it and add any missing word. On 10 Dec 2026 a second attempt also failed: the Singapore Statutes Online page for the Regulations refused automated access (HTTP 403) and a web search did not find the Annex A document, so the official list is STILL UNVERIFIED. Entries marked 'added 10 Dec 2026' come from the clinic's own rules in SEO-AUDIT.md section 6, not from MOH. Each entry is a regular expression (case-insensitive). 'banned' stops the build. 'review' only prints a warning for a human to look at.",
   "banned": [
     { "word": "best", "pattern": "\\bbest\\b" },
     { "word": "leading (praise)", "pattern": "\\bleading\\b(?! to\\b| up to\\b| cause\\b| causes\\b| edge\\b)" },
@@ -32,12 +32,20 @@
     { "word": "discount / promotion / free offer", "pattern": "\\b(discount(s|ed)?|promotion(al|s)?|special offer|free (consultation|screening|check|gift)|complimentary|package deal)\\b" },
     { "word": "testimonial / patient review / rating", "pattern": "\\b(testimonials?|patient reviews?|star rating|5[- ]star|five[- ]star|rated \\d)\\b" },
     { "word": "WhatsApp", "pattern": "\\bwhats ?app\\b" },
-    { "word": "before and after photos", "pattern": "\\bbefore[- ]and[- ]after (photos?|pictures?|images?|results?|gallery)\\b" }
+    { "word": "before and after photos", "pattern": "\\bbefore[- ]and[- ]after (photos?|pictures?|images?|results?|gallery)\\b" },
+    { "word": "unparalleled / second to none (added 10 Dec 2026, plain superlatives)", "pattern": "\\b(unparalleled|unsurpassed|unmatched|unrivalled|unrivaled|peerless|second to none|without equal)\\b" },
+    { "word": "world / market leader (added 10 Dec 2026)", "pattern": "\\b(world|market|industry|regional|global)[- ]leaders?\\b" }
   ],
   "review": [
     { "word": "experienced (grey area, prefer years or training)", "pattern": "\\bexperienced\\b" },
     { "word": "specialise / specialist (title rules, Medical Registration Act)", "pattern": "\\bspeciali[sz]e[ds]?\\b|\\bspecialists?\\b" },
     { "word": "all (a claim to check)", "pattern": "\\bfor all (cardio|heart|lung|conditions|disorders)" },
-    { "word": "we started / since year (claim to confirm)", "pattern": "\\b(a technique we started|since 19\\d\\d)\\b" }
+    { "word": "we started / since year (claim to confirm)", "pattern": "\\b(a technique we started|since 19\\d\\d)\\b" },
+    { "word": "outcome number or rate (needs a published reference; SEO-AUDIT.md section 6) (added 10 Dec 2026)", "pattern": "\\b(success|survival|complication|mortality|cure) rates?\\b|\\b\\d+(\\.\\d+)? ?%" },
+    { "word": "cure (outcome promise) (added 10 Dec 2026)", "pattern": "\\bcur(e|es|ed|ing)\\b" },
+    { "word": "risk or complication reassurance (added 10 Dec 2026)", "pattern": "\\b(complication[- ]free|no complications|without complications|zero risk|no risk|minimal risk|low risk|very safe|completely safe)\\b" },
+    { "word": "one-stop / all-in-one (a claim; SEO-AUDIT.md section 6) (added 10 Dec 2026)", "pattern": "\\b(one[- ]stop|all[- ]in[- ]one)\\b" },
+    { "word": "status or recognition claim (added 10 Dec 2026)", "pattern": "\\b(award[- ]winning|internationally (recognised|recognized|acclaimed)|sought[- ]after|highly (regarded|rated|respected|recommended)|trusted by)\\b" },
+    { "word": "price with 'from' (exact prices only; SEO-AUDIT.md section 6) (added 10 Dec 2026)", "pattern": "\\bfrom (S\\$|SGD ?|\\$) ?\\d" }
   ]
 }

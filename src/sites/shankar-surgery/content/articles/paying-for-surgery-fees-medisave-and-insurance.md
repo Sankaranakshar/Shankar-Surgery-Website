@@ -6,8 +6,18 @@ intro: How to find out what surgery will cost, and what can help you pay.
 author: Dr Sriram Shankar
 updated: 2026-12-09
 published: 2026-12-09
-order: 9
+order: 13
 topic: journey
+takeaways:
+  - "It is reasonable to ask about cost before you decide on surgery. Please call or email us before your visit."
+  - "The total usually has several parts, such as the doctor's fees, hospital charges, tests, medicines and follow-up. It depends on your operation, how long you stay and the type of ward."
+  - "MediSave can be used for some approved operations and hospital stays, up to government limits. What insurance covers depends on your plan, the hospital and the ward."
+  - "Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers financial counselling, and we will assist with your insurance questions and claim."
+nextSteps:
+  - label: "Fees, MediSave and insurance at your visit"
+    href: "/your-visit#fees-medisave-and-insurance"
+  - label: "Contact us"
+    href: "/contact"
 draft: true
 ---
 
