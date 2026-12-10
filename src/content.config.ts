@@ -52,7 +52,16 @@ const services = defineCollection({
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: base('articles') }),
   // topic: which group the article sits in on the Patient education page (see src/sites/<site>/patient-education.ts).
-  schema: z.object({ ...medicalFields, published: day, topic: z.enum(['journey', 'approach', 'conditions', 'clinic']).default('clinic') }).refine(reviewed, reviewedMessage),
+  schema: z.object({
+    ...medicalFields,
+    published: day,
+    topic: z.enum(['journey', 'approach', 'conditions', 'clinic']).default('clinic'),
+    // "Key takeaways": 2 to 5 short points shown in a box at the top. They may only repeat what the article says.
+    takeaways: z.array(z.string().min(10).max(200)).min(2).max(5).optional(),
+    // "Next step": links shown at the end. A link to a service page or article that is still a draft is hidden
+    // until that page is published (see src/components/NextStep.astro), so no link ever leads to a missing page.
+    nextSteps: z.array(z.object({ label: z.string().min(3).max(80), href: z.string().startsWith('/') })).max(4).default([]),
+  }).refine(reviewed, reviewedMessage),
 });
 
 export const collections = { pages, services, articles };

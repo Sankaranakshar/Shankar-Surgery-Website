@@ -8,6 +8,18 @@ updated: 2026-12-09
 published: 2026-12-09
 order: 7
 topic: conditions
+takeaways:
+  - "Congenital means present from birth. Some conditions are seen on scans during pregnancy, and we offer antenatal counselling to parents before the baby is born."
+  - "A hole between the upper chambers is an ASD, and between the lower chambers a VSD. We repair these in children, using a less invasive approach where it suits the child."
+  - "We also perform surgery for children with complex heart defects."
+  - "Many children need care for years after an operation. We provide long term follow-up."
+nextSteps:
+  - label: "Children's heart surgery"
+    href: "/services/childrens-heart-surgery"
+  - label: "Hole in the heart"
+    href: "/services/hole-in-the-heart"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 

@@ -273,6 +273,14 @@ details.more > :not(summary) { max-width: 44rem; }
 .pe-grid .pe-meta { font-size: .85rem; }
 .pe-grid .go { font-weight: 600; color: var(--navy); font-size: .9rem; margin-top: .4rem; }
 .pe-grid .go::after { content: ' \2192'; }
+/* Key takeaways (top of an article) and Next step (end of an article) */
+.takeaways { background: var(--tint); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 0 0 2rem; }
+.takeaways h2 { margin: 0 0 .6rem; font-size: 1.2rem; }
+.takeaways ul { margin: 0; padding-left: 1.2rem; }
+.takeaways li:last-child { margin-bottom: 0; }
+.next-step { margin: 2.5rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.next-step h2 { margin: 0 0 .6rem; font-size: 1.4rem; }
+.next-step ul { margin: 0; padding-left: 1.2rem; }
 .pe-more { margin: 2.5rem 0 0; padding: 0; }
 .pe-more h2 { margin: 0 0 1rem; font-size: 1.4rem; }
 

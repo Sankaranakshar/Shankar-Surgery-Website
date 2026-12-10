@@ -8,6 +8,16 @@ updated: 2026-12-09
 published: 2026-12-09
 order: 5
 topic: conditions
+takeaways:
+  - "An aneurysm is a weak, swollen part of the aorta, the body's main blood vessel. It can tear or burst, which is an emergency."
+  - "Many aneurysms cause no symptoms and are found on a scan done for another reason. Sudden severe pain in the chest, back or abdomen needs emergency care."
+  - "A small aneurysm may only need regular scans and care for your blood pressure. Surgery is considered when an aneurysm has grown large, is growing quickly or is causing symptoms."
+  - "When the aortic valve itself is healthy, the swollen root can be replaced and your own valve kept (valve sparing aortic root repair)."
+nextSteps:
+  - label: "Aortic surgery"
+    href: "/services/aortic-surgery"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 

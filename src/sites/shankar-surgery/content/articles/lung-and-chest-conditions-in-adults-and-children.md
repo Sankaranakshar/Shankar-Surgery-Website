@@ -8,6 +8,16 @@ updated: 2026-12-09
 published: 2026-12-09
 order: 6
 topic: conditions
+takeaways:
+  - "In adults we manage lung disease, including cancer, tumours in the middle of the chest (the mediastinum) and chest wall defects."
+  - "ECMO is a machine that adds oxygen to the blood outside the body while the lungs recover. We care for patients with lung failure who need it."
+  - "In children we manage chest wall defects, windpipe problems and lung conditions present from birth."
+  - "Breathing difficulty that is getting worse, or not being able to breathe, is an emergency."
+nextSteps:
+  - label: "Thoracic surgery"
+    href: "/services/thoracic-surgery"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 

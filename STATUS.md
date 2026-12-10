@@ -1,5 +1,30 @@
 # Shankar Surgery website: status
 
+## 10 December 2026: article "Key takeaways" and "Next step" blocks, wider word check (branch claude/article-structure-and-word-audit, for Akshar to review)
+
+### Why
+Akshar chose "safe structure first" from a list of content ideas. This step adds no new medical claims and publishes nothing: all 11 articles are still drafts.
+
+### What changed
+- **Key takeaways box** at the top, and a **Next step** block at the end, of the 11 draft articles (not the 2021 blog post). The takeaways are written in each article's file and only restate what that article already says; Dr Sriram's review of each article covers them too. Files: the 11 files in src/sites/shankar-surgery/content/articles, src/content.config.ts (new optional fields `takeaways` and `nextSteps`, with length limits), new src/components/KeyTakeaways.astro and NextStep.astro, src/pages/patient-education/[slug].astro, src/styles/global.css.
+- **Next step links hide themselves while their target is a draft.** Tested: with one article temporarily published, its link to the still-draft aortic service page was left out and "Your visit" remained. "Your visit" is always offered. A service page's link appears by itself when that page is published, with no further edit.
+- **Word check widened** (scripts/banned-words.json). Added as build-stopping: "unparalleled, unsurpassed, unmatched, unrivalled, peerless, second to none" and "world, market, industry, regional, global leader". Added as warnings only: outcome numbers and rates (percentages, "success rate"), "cure", "complication-free / no risk / low risk", "one-stop", "award-winning / sought-after / trusted by / internationally recognised", and "from $" prices. These come from the clinic's own rules in SEO-AUDIT.md section 6, NOT from MOH.
+- Not changed: how cards and search use summaries. Every service, article and page description is already unique and between 119 and 155 characters (limit 155), so nothing needed fixing.
+
+### Still not verified
+- **MOH's official banned-word list (Annex A) is still unchecked.** On 10 December the Singapore Statutes Online page refused automated access (HTTP 403) and a web search did not find the Annex A document. The list in the file is still our own compilation. Someone should open the official document in a normal browser and compare.
+- The one new warning on the drafts build is a false alarm: the "AI and the internet" article says "be wary of any page that promises a cure", which is advice to readers.
+- `npm run speed` (Lighthouse) was not run; the change adds a few lines of HTML to article pages only.
+
+### How it was tested
+- Normal build (drafts hidden): 12 pages, 0 errors, 0 warnings, same as before the change.
+- Build with drafts shown (the Dr Sriram test copy setting): 32 pages, 0 errors, 23 warnings (20 are the expected "draft page was built"; 3 are review-list items: the "cure" false alarm above, and "a technique we started in 1997 / 2015" in the coronary bypass and heart valve service drafts, which were already flagged before this change). All 11 articles show both blocks, the blog post shows neither.
+- Browser, local dev server: aortic article at 1280 px wide and the congenital article at 375 px wide (no sideways scroll, box fits). Server stopped afterwards.
+- The word list was run against 39 sample phrases before and after the change.
+
+### How to roll back
+Nothing is live. To undo, do not merge the pull request, or revert it on GitHub. The public site is unaffected either way because every article is a draft.
+
 ## 10 December 2026: Book buttons open in a new tab (branch claude/book-opens-new-tab, pull request for Akshar to merge)
 
 ### What changed

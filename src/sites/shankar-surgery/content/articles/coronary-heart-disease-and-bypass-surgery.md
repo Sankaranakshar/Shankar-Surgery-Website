@@ -8,6 +8,16 @@ updated: 2026-12-09
 published: 2026-12-09
 order: 3
 topic: conditions
+takeaways:
+  - "In coronary heart disease the arteries that supply the heart muscle become narrowed or blocked."
+  - "Treatment can include medicines and daily habits, a stent, or bypass surgery. The right choice depends on your arteries, how well your heart pumps and your general health."
+  - "We do coronary bypass surgery on a beating heart, and we prefer to use arteries as the grafts."
+  - "Chest pain that does not settle is an emergency."
+nextSteps:
+  - label: "Coronary bypass surgery"
+    href: "/services/coronary-bypass"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 

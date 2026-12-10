@@ -8,6 +8,16 @@ updated: 2026-12-09
 published: 2026-12-09
 order: 4
 topic: conditions
+takeaways:
+  - "The heart has four valves. A valve can become narrowed, leaky or both."
+  - "An ultrasound scan of the heart (an echocardiogram) is the main test."
+  - "Where possible we repair the valve and keep your own. When a valve cannot be repaired it is replaced with a mechanical or tissue valve, and we explain the choice to you."
+  - "We treat valve problems in all age groups, from children to older adults."
+nextSteps:
+  - label: "Heart valve surgery"
+    href: "/services/heart-valve-surgery"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 

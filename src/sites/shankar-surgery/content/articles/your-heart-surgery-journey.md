@@ -8,6 +8,16 @@ updated: 2026-12-09
 published: 2026-12-09
 order: 1
 topic: journey
+takeaways:
+  - "Every patient gets a clear plan: observation, medicine or surgery. We call this our Algorithm of Care. It has seven steps."
+  - "Steps 1 and 2 are a thorough consultation and a clinical diagnosis. Step 3 is choosing a plan from your care and surgical options."
+  - "Steps 4 and 5 are pre-surgery arrangements, including financial counselling, and meeting your care team."
+  - "Steps 6 and 7 are updates after surgery, then discharge and rehabilitation."
+nextSteps:
+  - label: "Our approach to care"
+    href: "/about#our-algorithm-of-care"
+  - label: "Your visit: how to book and what to bring"
+    href: "/your-visit"
 draft: true
 ---
 

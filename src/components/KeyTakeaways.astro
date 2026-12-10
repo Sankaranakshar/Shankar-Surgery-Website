@@ -1,0 +1,12 @@
+---
+// "Key takeaways" box at the top of an article. The points are written in the article's Markdown file
+// (`takeaways:`) and may only repeat what the article itself says: no new medical statements here.
+interface Props { points?: string[] }
+const { points = [] } = Astro.props;
+---
+{points.length > 0 && (
+  <aside class="takeaways prose" aria-labelledby="key-takeaways">
+    <h2 id="key-takeaways">Key takeaways</h2>
+    <ul>{points.map((p) => <li>{p}</li>)}</ul>
+  </aside>
+)}

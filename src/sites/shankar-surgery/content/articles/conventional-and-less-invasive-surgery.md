@@ -8,6 +8,15 @@ updated: 2026-12-09
 published: 2026-12-09
 order: 2
 topic: approach
+takeaways:
+  - "Conventional and less invasive surgery can treat the same heart condition. The difference is how the surgeon reaches the heart."
+  - "Conventional surgery opens the chest down the middle. In our less invasive approach the surgeon works through a smaller opening at the side of the chest."
+  - "Less invasive surgery is not right for every patient. The choice depends on your condition, the shape of your heart, earlier operations, your general health and what you and your family prefer."
+nextSteps:
+  - label: "Minimally invasive heart surgery"
+    href: "/services/minimally-invasive-heart-surgery"
+  - label: "Our approach to care"
+    href: "/about#our-algorithm-of-care"
 draft: true
 ---
 
