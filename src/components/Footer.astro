@@ -25,7 +25,7 @@ const a = clinic.address;
         <li><a href="/terms">Terms and disclaimer</a></li>
       </ul>
       <ul aria-label="Appointments">
-        <li><a href={clinic.appointmentUrl}>Book an appointment</a></li>
+        <li><a href={clinic.appointmentUrl} target="_blank" rel="noopener">Book an appointment</a></li>
         <li><a href={clinic.phoneLink}>Call the clinic</a></li>
         <li><a href={`mailto:${clinic.email}`}>Email the clinic</a></li>
       </ul>
@@ -34,7 +34,7 @@ const a = clinic.address;
   </div>
 </footer>
 <div class="sticky" role="region" aria-label="Contact the clinic">
-  <a class="btn btn-primary" href={clinic.appointmentUrl}>Book</a>
+  <a class="btn btn-primary" href={clinic.appointmentUrl} target="_blank" rel="noopener">Book</a>
   <a class="btn btn-ghost" href={clinic.phoneLink}>Call</a>
   <a class="btn btn-ghost" href={`mailto:${clinic.email}`}>Email</a>
 </div>

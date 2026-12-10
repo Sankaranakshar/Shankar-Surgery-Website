@@ -22,7 +22,7 @@ const jump = visit.jump.map(([slug, text]) => ({ depth: 2, slug, text }));
         <p class="visit-text">{s.text}</p>
         {s.id === 'booking' && (
           <div class="visit-actions">
-            <a class="btn btn-primary" href={clinic.appointmentUrl}>Book an appointment</a>
+            <a class="btn btn-primary" href={clinic.appointmentUrl} target="_blank" rel="noopener">Book an appointment</a>
             <a class="link-arrow" href={clinic.phoneLink}>Call {clinic.phone}</a>
             <a class="link-arrow" href={`mailto:${clinic.email}`}>Email us</a>
           </div>

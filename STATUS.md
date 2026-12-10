@@ -1,5 +1,20 @@
 # Shankar Surgery website: status
 
+## 10 December 2026: Book buttons open in a new tab (branch claude/book-opens-new-tab, pull request for Akshar to merge)
+
+### What changed
+- Akshar reported that "Book an appointment" still did not open a new tab. Checked on the Cloudflare test site: none of the Book links (menu, mobile bottom bar, footer, Home, Your visit, Contact, About card) had a new-tab setting. The live Webflow site was already correct (3 of 3 Plato links on its home page open a new tab).
+- All 7 places in the code that use the booking address now have target="_blank" and rel="noopener" (files: Header, Footer, Visit components, pages index, your-visit, contact). Patients keep the clinic site open behind the booking page.
+- Not done: no spoken hint that the link opens a new tab (the visible words are unchanged). Booking still happens on Plato's own page; a fully in-site booking needs Plato's API (message drafted for Akshar's WhatsApp group, no reply recorded).
+
+### How it was tested
+- Build: 12 pages, 0 errors, 0 warnings; drafts build 32 pages, 0 errors.
+- Checked the built pages: 47 links to Plato, all 47 have a new-tab setting; none without.
+- Not clicked in a browser, and no real booking made. Not on the test site until the pull request is merged. Nothing is live.
+
+### How to roll back
+Revert the pull request on GitHub.
+
 ## 10 December 2026: more profile links for search engines only (now combined into pull request 7, branch claude/insurance-panel-wording)
 
 ### What changed

@@ -17,7 +17,7 @@ const { current = '' } = Astro.props;
         {nav.map((n) => <li><a href={n.href} aria-current={current === n.href ? 'page' : undefined}>{n.label}</a></li>)}
       </ul>
     </nav>
-    <a class="btn btn-primary head-cta" href={clinic.appointmentUrl}>Book an appointment</a>
+    <a class="btn btn-primary head-cta" href={clinic.appointmentUrl} target="_blank" rel="noopener">Book an appointment</a>
     <details class="menu">
       <summary>Menu</summary>
       <ul>
