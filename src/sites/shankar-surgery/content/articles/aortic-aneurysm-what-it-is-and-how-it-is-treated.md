@@ -26,7 +26,8 @@ DRAFT for Dr Sriram to check (not part of the website text). Delete this note wh
 1. From the old Services page: aneurysm of the aorta in the chest and abdomen, valve sparing aortic root repair, redo aortic surgery. "Adults" only (the aortic draft page asks whether older children are also treated).
 2. The explanations of what an aneurysm is, how it is found and when surgery is advised are general plain-language text and are new. Please check each one, especially the size at which surgery is advised: NO size is given here on purpose.
 3. Open surgery or stent (endovascular): the old site says nothing, so this page says nothing.
-4. No risks, success rates or recovery times are given.
+4. The "Less invasive access" section was moved here on 10 Dec 2026 from the Aortic surgery service page (old site wording). Confirm.
+5. No risks, success rates or recovery times are given.
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
 -->
 
@@ -57,6 +58,10 @@ The aortic root is the part of the aorta joined to the heart, where the aortic v
 ## Redo surgery
 
 A redo operation is a repeat operation on a part of the body that has been operated on before. We perform redo aortic surgery.
+
+## Less invasive access
+
+Surgery is planned for each patient. Less invasive access is offered for aortic valve repair or replacement and for valve sparing root repair.
 
 ## Questions to ask your surgeon
 

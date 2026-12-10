@@ -16,6 +16,18 @@ Akshar chose "safe structure first" from a list of content ideas. This step adds
 - Effect to know about: once a service page is published, the Services page no longer links straight to it for cards that have an article. Visitors reach it from the article's "Next step" block instead.
 - Tested: local dev server (10 cards, none with "Read more"); normal build 12 pages 0 errors; drafts build 32 pages 0 errors.
 
+### Service page content moved into the articles (Akshar's request, 10 December)
+Because the Services page no longer links to the "Read more" service pages, I compared each service page with its article and moved over what the article lacked. Old site wording, no new medical claims. Each article's draft note (the comment at the top of its file) lists what was moved, for Dr Sriram to confirm.
+- **Conventional and less invasive surgery:** new section "How less invasive surgery is done" with the two collapsible detail sections (adults, children: access, procedure, assessment, lists of operations), word for word from the Less invasive heart surgery page. They are technical; Dr Sriram may want a plain-language version.
+- **Heart valve disease:** new "Valves we treat" list (mitral, tricuspid, pulmonary, aortic and root repair); the rhythm sentence now uses the old site's term "electrophysiological resetting"; one more key takeaway.
+- **Coronary heart disease:** one sentence that bypass for a single blocked vessel can be done through a less invasive incision.
+- **Aortic aneurysm:** new "Less invasive access" section (aortic valve repair or replacement, valve sparing root repair).
+- **Heart conditions from birth:** new "Chest and airway conditions" and "How a plan is made" sections, the echocardiography line, and "some are found only later in life".
+- **Nothing to move:** Lung and chest (thoracic) and Second opinions were already fully covered by their articles.
+- **Left out on purpose:** "a technique we started in 1997" (coronary), "in 2015" (valve) and "since 1987" (children's). Earlier notes keep these out until Dr Sriram confirms them. They remain in the service page drafts only.
+- The service pages themselves are unchanged (still drafts).
+- Tested: normal build 12 pages 0 errors; drafts build 32 pages 0 errors (same 23 warnings as before); local browser check of the new sections.
+
 ### Still not verified
 - **MOH's official banned-word list (Annex A) is still unchecked.** On 10 December the Singapore Statutes Online page refused automated access (HTTP 403) and a web search did not find the Annex A document. The list in the file is still our own compilation. Someone should open the official document in a normal browser and compare.
 - The one new warning on the drafts build is a false alarm: the "AI and the internet" article says "be wary of any page that promises a cure", which is advice to readers.
