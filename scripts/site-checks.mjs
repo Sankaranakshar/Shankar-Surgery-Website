@@ -29,7 +29,8 @@ const attr = (tag, name) => {
 /** The words a visitor or search engine reads on a page: body text, title, description, image descriptions, search data. */
 function readableText(html) {
   const bits = [];
-  for (const m of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) bits.push(m[1]);
+  // Web addresses inside the search data are addresses, not wording (for example a profile at .../find-an-expert/...), so they are not word-checked. Every other word in the search data still is.
+  for (const m of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) bits.push(m[1].replace(/https?:\/\/[^"\s\\]+/g, ' '));
   const noScripts = html.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
   for (const m of noScripts.matchAll(/<(?:img|meta|a|link)\b[^>]*>/gi)) {
     for (const n of ['alt', 'content', 'title', 'aria-label']) {

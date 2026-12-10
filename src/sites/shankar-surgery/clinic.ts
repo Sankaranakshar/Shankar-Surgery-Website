@@ -82,10 +82,12 @@ export const clinic = {
         'https://www.youtube.com/user/rudram121',
         'https://sg.linkedin.com/in/drsriramshankar',
       ],
-      // Hidden data only (Akshar, 10 Dec 2026: not to be shown to visitors). Each page was opened and shows him. Thomson Medical's profile is left out: its web address contains "expert", which the banned-words check rejects.
+      // Hidden data only (Akshar, 10 Dec 2026: not to be shown to visitors). Opened and shown to mention him: AIA, Mount Alvernia, Thomson Medical. Raffles could not be opened by me (bot check), so it is from Akshar's list only.
       searchOnlySameAs: [
         'https://healthcare.aia.com.sg/aiaplus/specialist-detail/M05282E',
         'https://mtalvernia.sg/doctors/dr-sriram-shankar/',
+        'https://www.thomsonmedical.com/find-an-expert/dr-sriram-shankar',
+        'https://www.raffleshealthinsurance.com/raffles-shield-specialists/dr-sriram-shankar/',
       ],
     },
     {
