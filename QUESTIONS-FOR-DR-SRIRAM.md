@@ -4,7 +4,7 @@ Prepared 10 December 2026, updated 12 December 2026, for the new Shankar Surgery
 
 ## How to answer
 
-The new site has 8 service pages and 15 articles written as **drafts**, plus a longer draft profile for you built from the CVs your clinic sent. Nothing is public. Short answers are fine: "yes", "change to ...", or "leave it out". **★** = needed before the first pages go live.
+The new site has 8 service pages and 15 articles written as **drafts**, plus a longer draft profile for you built from the CVs your clinic sent. Nothing is public. Short answers are fine: "yes", "change to ...", or "leave it out". No question blocks the first pages going live: where an answer is missing, we leave that item out.
 
 **Please also read each draft on the private test site** and mark anything wrong. Each draft has a note at the top listing what we are unsure of. We do not ask about those points one by one.
 
@@ -14,7 +14,7 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 
 **You**
 - **Title and registration (from the SMC register):** Register of Specialists, Cardiothoracic Surgery, since 9 November 1998. Registration number M05282E, fully registered since 17 September 1990, practising certificate valid to 31 December 2027. So "Cardiothoracic Surgeon" and "specialist" are confirmed for you.
-- **Qualifications:** we show those the register lists: MBBS (University of Madras) 1983 and FRCS (England) 1987. See question 1 for FAMS and the MBBS year.
+- **Qualifications:** we show those the register lists: MBBS (University of Madras) 1983 and FRCS (England) 1987. FAMS and the MBBS year wait for the certificates (Akshar is getting them, see Part 3). FAMS stays on the existing pages for now.
 - **Gleneagles:** Consultant since 2003, full time since 2009.
 - **Singapore General Hospital:** Consultant from 1995, later Senior Consultant, until 2009.
 - **KK Women's and Children's Hospital:** the children's heart service began in 1997 and was fully running by 1998. You were Head from June 1998 to March 2009.
@@ -28,6 +28,9 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 - **Videos:** none added for now.
 - **Fees:** no fee details online.
 - **Dr Bhavani:** the site shows Gleneagles only, and that she is available on Saturdays.
+- **Costs:** Ms Manjit Kaur walks patients through all the costs of surgery in a "counselling" session. Hospital and billing details, and the steps before surgery, are explained there and are not published.
+- **Insurers:** AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife stay on the site (confirmed by Akshar).
+- **Referral letter:** not needed, for a first visit or a second opinion.
 
 **Left out on purpose:** the 60-item procedure list (pages are written by condition instead), "over 1000 off-pump procedures" (no source), the "over the last 10 years" span for less invasive surgery (your CV gives no year), praise words from your biography ("excellent results", "vast experience", "expert"), your date of birth and school record, and awards.
 
@@ -42,28 +45,25 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 
 ## Part 1: You and your practice
 
-1. ★ **FAMS and MBBS year.** The SMC register lists MBBS (Madras) 1983 and FRCS 1987, with no FAMS. The Academy of Medicine's public FAMS directory does not list you either (searched on 12 December: "Shankar" gives three other names, "Sriram" gives only Dr Bhavani). Your CV says MBBS 1981 and FAMS (Singapore) 1995. We show only what can be checked. Can you send your FAMS certificate, or tell us the name the Academy has you under? Please also confirm the MBBS year (your internship ran to February 1983, so 1983 may be when the degree was awarded).
+1. **Three dates from the old site.** None is in your CVs, so we keep them off the new site unless you give proof (a record, paper or hospital letter). Do you want any of them? Bypass "on a beating heart, a technique we started in 1997" (your beating heart papers are dated 2000 to 2002). Valves "less invasive approach, a technique we started in 2015". Antenatal counselling "since 1987".
    Answer:
 
-2. ★ **Three dates from the old site.** None is in your CVs, so we keep them off the new site unless you give proof (a record, paper or hospital letter). Do you want any of them? Bypass "on a beating heart, a technique we started in 1997" (your beating heart papers are dated 2000 to 2002). Valves "less invasive approach, a technique we started in 2015". Antenatal counselling "since 1987".
+2. **Antenatal counselling.** Where does it happen, and is a referral needed?
    Answer:
 
-3. **Antenatal counselling.** Where does it happen, and is a referral needed?
+3. **Valve surgery and heart rhythm.** Which rhythm problem do you treat during a valve operation, and how? One plain sentence.
    Answer:
 
-4. **Valve surgery and heart rhythm.** Which rhythm problem do you treat during a valve operation, and how? One plain sentence.
+4. **Lung cancer.** Which lung cancer or tumour operations do you do, and which only in some cases?
    Answer:
 
-5. **Lung cancer.** Which lung cancer or tumour operations do you do, and which only in some cases?
+5. **Second opinions.** What do you review (reports, scans, plan)? Can it be done from records alone? For medico-legal opinions: reports only, or court appearances too?
    Answer:
 
-6. **Second opinions.** What do you review (reports, scans, plan)? Can it be done from records alone? For medico-legal opinions: reports only, or court appearances too?
-   Answer:
-
-7. **Rehabilitation.** What do you offer after surgery (for example a cardiac rehabilitation programme)?
+6. **Rehabilitation.** What do you offer after surgery (for example a cardiac rehabilitation programme)?
     Answer:
 
-8. **Missing information.** Can you supply symptoms, when surgery is advised, usual hospital stay, recovery times and risks for each condition page? Any outcome figure (survival, complication or success rate) needs a published source.
+7. **Missing information.** Can you supply symptoms, when surgery is advised, usual hospital stay, recovery times and risks for each condition page? Any outcome figure (survival, complication or success rate) needs a published source.
     Answer:
 
 ---
@@ -74,50 +74,31 @@ You may prefer to pass these on.
 
 **Dr Bhavani Sriram** (her page stays hidden until these are settled)
 
-9. Her role at Shankar Surgery, in one line.
+8. Her role at Shankar Surgery, in one line.
     Answer:
 
-10. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
+9. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
     Answer:
 
-11. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
+10. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
     Answer:
 
-12. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
+11. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
     Answer:
 
 **Dr Darren Lee**
 
-13. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
+12. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
     Answer:
 
 **Ms Manjit Kaur**
 
 ---
 
-## Part 3: Fees, insurance and booking
+## Part 3: For Akshar and the clinic (not for Dr Sriram)
 
-Best answered with Ms Manjit Kaur.
-
-14. ★ Does the clinic give a written cost estimate before surgery? When?
-    Answer:
-
-15. Which hospitals does the clinic work with for billing? Does it bill insurers directly, or arrange Letters of Guarantee?
-    Answer:
-
-16. ★ Is each insurer on our draft list correct today? AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife. ("iXchange" was left out because its exact name is unclear.) Who keeps the list up to date?
-    Answer:
-
-17. Is a referral letter needed for a first visit, and for a second opinion? Our draft says it is not needed.
-    Answer:
-
-18. Before surgery, what does the clinic arrange (date, admission, tests)?
-    Answer:
-
----
-
-## Part 4: For Akshar and the clinic (not for Dr Sriram)
-
+- Get copies of Dr Sriram's FAMS and MBBS certificates from the clinic (Akshar can obtain them). They settle whether FAMS can be shown and which MBBS year is right (the SMC register says 1983, his CV says 1981; the Academy's public directory does not list him).
+- Insurer list: confirm the exact name of "iXchange" with Ms Manjit, and decide who keeps the list up to date.
 - Check Dr Bhavani's SMC title (her FAMS is confirmed, see STATUS.md) and Dr Darren Lee (is he a registered specialist, and under which title) on the SMC register, as you did for Dr Sriram. 
 - Ask Mount Alvernia and Thomson to correct their listings (old phone number, the name "Heart & Lung Centre @ Alvernia Pte Ltd", an old web address).
 - Emergency number: whose is +65 6535 8833, and should the site say "call 995, or +65 6535 8833"? Your visit says 995, Home shows the other number.
@@ -161,7 +142,7 @@ We plan to show these 12 on your profile. Matched by title and surname; the co-a
 
 ## What happens next
 
-1. You answer the questions (the ★ ones first).
+1. You answer the questions.
 2. We update the drafts and send them back marked as changed.
 3. You read each page on the private test site and tell us "approved" or what to fix.
 4. We add you as reviewer with the date, and Akshar approves publishing, one page at a time.

@@ -38,7 +38,7 @@ export const algorithm = {
         {
           n: '04',
           title: 'Pre-Surgery Arrangements',
-          text: 'We will assist you in making all the required arrangements for the surgery, including financial counselling.',
+          text: 'We will assist you in making all the required arrangements for the surgery, including counselling on the costs of surgery.',
         },
         {
           n: '05',

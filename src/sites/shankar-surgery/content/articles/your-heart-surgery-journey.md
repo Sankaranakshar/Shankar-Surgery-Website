@@ -11,7 +11,7 @@ topic: journey
 takeaways:
   - "Every patient gets a clear plan: observation, medicine or surgery. We call this our Algorithm of Care. It has seven steps."
   - "Steps 1 and 2 are a thorough consultation and a clinical diagnosis. Step 3 is choosing a plan from your care and surgical options."
-  - "Steps 4 and 5 are pre-surgery arrangements, including financial counselling, and meeting your care team."
+  - "Steps 4 and 5 are pre-surgery arrangements, including counselling on the costs of surgery, and meeting your care team."
   - "Steps 6 and 7 are updates after surgery, then discharge and rehabilitation."
 nextSteps:
   - label: "Our approach to care"
@@ -25,7 +25,7 @@ draft: true
 DRAFT for Dr Sriram to check (not part of the website text). Delete this note when he has reviewed the page.
 1. The seven steps are the wording already on the About page. The explanations of each step are new plain-language text.
 2. "Not every condition needs an operation" and "you may ask for a second opinion at any point": confirm he is happy with both.
-3. Before-surgery arrangements: confirm what the clinic actually arranges (date, admission, tests before the operation) and that Ms Manjit Kaur offers the financial counselling.
+3. Before-surgery arrangements: Akshar, 12 Dec 2026: the details (date, admission, tests, costs) are explained in counselling with Ms Manjit Kaur, so none are listed here.
 4. Discharge summary: confirm the definition below.
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
 -->
@@ -64,7 +64,7 @@ Questions you may like to ask:
 
 **Steps 4 and 5: pre-surgery arrangements, then meeting your care team.**
 
-If you decide on surgery, we help you with all the arrangements, including financial counselling. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers this. Please call or email us before your visit if you have questions about cost. See [Your visit](/your-visit#fees-medisave-and-insurance).
+If you decide on surgery, we help you with all the arrangements, including counselling on the costs of surgery. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers this. Please call or email us before your visit if you have questions about cost. See [Your visit](/your-visit#fees-medisave-and-insurance).
 
 Afterwards we bring you to meet the team who will look after you during and after your surgery. It is a good time to ask what the days around the operation will look like, and how your family can stay in touch.
 

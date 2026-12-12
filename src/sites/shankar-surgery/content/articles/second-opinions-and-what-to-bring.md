@@ -25,7 +25,7 @@ draft: true
 DRAFT for Dr Sriram to check (not part of the website text). Delete this note when he has reviewed the page.
 1. From the old Services page: an independent second opinion on reports, scans and the treatment plan; medico-legal opinions for healthcare disputes and medico-legal cases.
 2. Confirm what a medico-legal opinion covers (reports only? court appearances?). Nothing is said about fees.
-3. "You do not need a letter from your doctor": confirm whether a referral is needed or not. Remove the line if unsure.
+3. "You do not need a letter from your doctor": confirmed by Akshar, 12 Dec 2026 (no referral needed).
 4. Can a second opinion be given without an in-person visit (records only)? This draft assumes a visit.
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
 -->
