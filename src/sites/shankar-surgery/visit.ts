@@ -29,7 +29,7 @@ export const visit = {
   fees: {
     id: 'fees-medisave-and-insurance',
     title: 'Fees, MediSave and insurance',
-    text: 'Please call or email us before your visit. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers counselling, where she walks you through all the costs of your surgery. Dr Sriram Shankar is on the panel of AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer.',
+    text: 'Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers counselling, where she walks you through all the costs of your surgery. Dr Sriram Shankar is on the panel of AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer. If you would like more information, call or email us.',
     more: 'paying-for-surgery-fees-medisave-and-insurance',
   },
   emergency: {

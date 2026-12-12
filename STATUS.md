@@ -34,6 +34,9 @@ Two CVs (December 2018 and July 2024, identical text), a 2026 biography with a l
 ### Questions list tidied (12 December)
 - Removed the empty "Ms Manjit Kaur" heading left after her languages question was answered, and added her languages (English, Malay, Hindi, Punjabi, Bahasa) to the "Already answered" section. Still 12 questions. Not on any page yet.
 
+### Your visit: fees paragraph reworded (Akshar, 12 December)
+- The Fees, MediSave and insurance paragraph on Your visit (visit.ts) no longer opens with "Please call or email us before your visit". It now opens with Ms Manjit Kaur's counselling and ends "If you would like more information, call or email us." Tested: build 12 pages 0 errors 0 warnings; local browser shows the new text, no sideways scroll. Pushed to pull request 11.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 
