@@ -87,8 +87,8 @@ Your doctor will listen to your heart and may arrange:
 
 **Replacement** means the valve is removed and a new one is stitched in its place. There are two kinds.
 
-- A **mechanical valve** is made of durable man-made material. It is built to last a very long time, but you will need a blood-thinning tablet called warfarin for life, with regular blood tests. The newer blood-thinning tablets are not a substitute for warfarin with a mechanical valve. Warfarin can harm an unborn baby, so tell your team before you become pregnant, or if you may be.
-- A **tissue valve** is usually made from animal tissue. Most people with a tissue valve do not need lifelong blood-thinning tablets, although you may need them for the first few months, or for life if you have an irregular heartbeat. The valve can wear out over the years and may need to be replaced again.
+- A **mechanical valve** is made of durable man-made material. It is built to last a very long time, but you will need a blood-thinning tablet called warfarin for life, with regular blood tests. The newer blood-thinning tablets are not a substitute for warfarin with a mechanical valve. Pregnancy with a mechanical valve is higher risk for you and the baby. Warfarin can harm an unborn baby, but stopping it also carries risks, so talk to your team before you try to become pregnant, so that a plan can be made.
+- A **tissue valve** is usually made from animal tissue. Most people with a tissue valve do not need lifelong blood-thinning tablets, although you may need them for the first few months, or for life if you have an irregular heartbeat. Many people are advised a low-dose aspirin. The valve can wear out over the years and may need to be replaced again.
 
 The choice depends on your age, your health, your plans (for example, if you may become pregnant) and what you prefer. Your surgeon will go through this with you before the operation.
 
