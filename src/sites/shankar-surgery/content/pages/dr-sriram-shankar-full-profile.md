@@ -11,6 +11,8 @@ draft: true
 <!--
 DRAFT, written 12 Dec 2026 from the six CV files the clinic sent. Not published. Source: the July 2024 CV (same text as the 2018 one), the 2026 biography, the postings table and the work history. The papers were matched on PubMed on 12 Dec 2026.
 
+Qualifications follow the SMC public register (Akshar's screenshot, 12 Dec 2026): MBBS (University of Madras) 1983, FRCS 1987, full registration 17 Sep 1990, Register of Specialists (Cardiothoracic Surgery) 9 Nov 1998. The register does not list FAMS, and gives the MBBS year as 1983 where his CV says 1981, so FAMS is not shown and the narrative gives no graduation year. See question 1 in QUESTIONS-FOR-DR-SRIRAM.md.
+
 Dates used (12 Dec 2026, decided from the CVs, years only because the files disagree on months): Gleneagles consultant since 2003 and full time since 2009; Singapore General Hospital 1995 to 2009.
 
 Left out on purpose until Dr Sriram answers (see QUESTIONS-FOR-DR-SRIRAM.md, Part 1):
@@ -20,7 +22,7 @@ Left out on purpose until Dr Sriram answers (see QUESTIONS-FOR-DR-SRIRAM.md, Par
 - The 60-item procedure list, praise words from the biography, school record, date of birth, marital status, awards (Akshar, 12 Dec 2026: skip).
 - The name of the surgeon trained in Cambodia (needs that person's consent).
 
-To publish: Dr Sriram confirms the points in the notes, then the useful parts are merged into /dr-sriram-shankar, and this draft file is deleted. The SMC number M05282E was checked on the public SMC register by Akshar on 12 Dec 2026 (the entry reads Medical Practitioner, Specialist). The exact specialty title still needs the register's detail page.
+To publish: Dr Sriram confirms the points in the notes, then the useful parts are merged into /dr-sriram-shankar, and this draft file is deleted. The SMC number, specialty and qualifications were checked on the public SMC register by Akshar on 12 Dec 2026.
 -->
 
 This is the longer account of [Dr Sriram Shankar](/dr-sriram-shankar), Cardiothoracic Surgeon at Shankar Surgery.
@@ -28,13 +30,14 @@ This is the longer account of [Dr Sriram Shankar](/dr-sriram-shankar), Cardiotho
 ## Registration and qualifications
 
 - **Singapore Medical Council registration number:** M05282E
-- **MBBS** (Madras, India), 1981: medical degree.
+- **Fully registered in Singapore** since 17 September 1990.
+- **Register of Specialists:** Cardiothoracic Surgery, since 9 November 1998.
+- **MBBS** (University of Madras, India), 1983: medical degree.
 - **FRCS (England)**, 1987: Fellow of the Royal College of Surgeons of England.
-- **FAMS (Singapore)**, 1995: Fellow of the Academy of Medicine, Singapore.
 
 ## Training
 
-Dr Sriram graduated from Stanley Medical College in Chennai, India, in 1981. He stayed there to train in general and vascular surgery. In 1985 he went to the United Kingdom for further training and passed the FRCS in 1987.
+Dr Sriram studied at Stanley Medical College in Chennai, India, and trained there in general and vascular surgery. In 1985 he went to the United Kingdom for further training and passed the FRCS in 1987.
 
 After some training in general surgery he chose cardiothoracic surgery in August 1987. He trained at the Middlesex Hospital in London, then worked at the Brompton Hospital and Harefield Hospital in London and the John Radcliffe Hospital in Oxford.
 

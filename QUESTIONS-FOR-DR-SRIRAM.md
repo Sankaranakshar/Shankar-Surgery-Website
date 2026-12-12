@@ -13,13 +13,13 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 ## Already answered from your CVs (no reply needed, tell us only if wrong)
 
 **You**
-- **Title:** "Cardiothoracic Surgeon" (your CV says specialty Cardiothoracic Surgery). The SMC register lists you as Medical Practitioner, Specialist, number M05282E. We use "specialist" for you only.
-- **Qualifications:** MBBS (Madras) 1981, FRCS (England) 1987, FAMS (Singapore) 1995.
+- **Title and registration (from the SMC register):** Register of Specialists, Cardiothoracic Surgery, since 9 November 1998. Registration number M05282E, fully registered since 17 September 1990, practising certificate valid to 31 December 2027. So "Cardiothoracic Surgeon" and "specialist" are confirmed for you.
+- **Qualifications:** we show those the register lists: MBBS (University of Madras) 1983 and FRCS (England) 1987. See question 1 for FAMS and the MBBS year.
 - **Gleneagles:** Consultant since 2003, full time since 2009.
 - **Singapore General Hospital:** Consultant from 1995, later Senior Consultant, until 2009.
 - **KK Women's and Children's Hospital:** the children's heart service began in 1997 and was fully running by 1998. You were Head from June 1998 to March 2009.
 - **National University Hospital:** Visiting Senior Consultant from April 2009 to December 2018, where you established the children's cardiothoracic service.
-- **National Heart Centre:** not shown. Your CV says the post ended in 2009 (see question 3).
+- **National Heart Centre:** not shown. Your CV says the post ended in 2009 (see question 4).
 - **Teaching and committees:** National University of Singapore Clinical Teacher and Clinical Senior Lecturer, the Specialist Training Committee, and the Paediatric Subcommittee of the National Cardiac Care Committee.
 - **Cambodia and Vietnam:** one plain paragraph each from your CV, with no hospital name in Cambodia and no name for the surgeon you trained.
 - **Papers:** the 12 found on PubMed are shown (list at the end). The 8 we could not find are left out.
@@ -37,37 +37,40 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 
 ## Part 1: You and your practice
 
-1. ★ **Three dates from the old site.** None is in your CVs, so we keep them off the new site unless you give proof (a record, paper or hospital letter). Do you want any of them? Bypass "on a beating heart, a technique we started in 1997" (your beating heart papers are dated 2000 to 2002). Valves "less invasive approach, a technique we started in 2015". Antenatal counselling "since 1987".
+1. ★ **FAMS and MBBS year.** The SMC register lists MBBS (Madras) 1983 and FRCS 1987, with no FAMS. Your CV says MBBS 1981 and FAMS (Singapore) 1995. We show only what the register lists. Can you send your FAMS certificate, and confirm the MBBS year? (Your internship ran to February 1983, so 1983 may be the year the degree was awarded.)
    Answer:
 
-2. ★ **Hospitals today.** Besides Gleneagles, which do you operate at, and want named: Mount Elizabeth (your 2026 biography), Mount Alvernia, Thomson?
+2. ★ **Three dates from the old site.** None is in your CVs, so we keep them off the new site unless you give proof (a record, paper or hospital letter). Do you want any of them? Bypass "on a beating heart, a technique we started in 1997" (your beating heart papers are dated 2000 to 2002). Valves "less invasive approach, a technique we started in 2015". Antenatal counselling "since 1987".
    Answer:
 
-3. **National Heart Centre.** Your 2026 biography says you are "also a Senior Consultant" there, but your CV says the post ended in 2009. Is it current?
+3. ★ **Hospitals today.** The SMC register lists Shankar Surgery at Gleneagles as your primary place of practice. Besides Gleneagles, which do you operate at, and want named: Mount Elizabeth (your 2026 biography), Mount Alvernia, Thomson?
    Answer:
 
-4. **Languages** you speak with patients.
+4. **National Heart Centre.** Your 2026 biography says you are "also a Senior Consultant" there, but your CV says the post ended in 2009. Is it current?
    Answer:
 
-5. **Videos.** Which YouTube videos suit patients? Flag any showing surgery so we can add a warning.
+5. **Languages** you speak with patients.
    Answer:
 
-6. **Antenatal counselling.** Where does it happen, and is a referral needed?
+6. **Videos.** Which YouTube videos suit patients? Flag any showing surgery so we can add a warning.
    Answer:
 
-7. **Valve surgery and heart rhythm.** Which rhythm problem do you treat during a valve operation, and how? One plain sentence.
+7. **Antenatal counselling.** Where does it happen, and is a referral needed?
    Answer:
 
-8. **Lung cancer.** Which lung cancer or tumour operations do you do, and which only in some cases?
+8. **Valve surgery and heart rhythm.** Which rhythm problem do you treat during a valve operation, and how? One plain sentence.
    Answer:
 
-9. **Second opinions.** What do you review (reports, scans, plan)? Can it be done from records alone? For medico-legal opinions: reports only, or court appearances too?
+9. **Lung cancer.** Which lung cancer or tumour operations do you do, and which only in some cases?
    Answer:
 
-10. **Rehabilitation.** What do you offer after surgery (for example a cardiac rehabilitation programme)?
+10. **Second opinions.** What do you review (reports, scans, plan)? Can it be done from records alone? For medico-legal opinions: reports only, or court appearances too?
+   Answer:
+
+11. **Rehabilitation.** What do you offer after surgery (for example a cardiac rehabilitation programme)?
     Answer:
 
-11. **Missing information.** Can you supply symptoms, when surgery is advised, usual hospital stay, recovery times and risks for each condition page? Any outcome figure (survival, complication or success rate) needs a published source.
+12. **Missing information.** Can you supply symptoms, when surgery is advised, usual hospital stay, recovery times and risks for each condition page? Any outcome figure (survival, complication or success rate) needs a published source.
     Answer:
 
 ---
@@ -78,29 +81,29 @@ You may prefer to pass these on.
 
 **Dr Bhavani Sriram** (her page stays hidden until these are settled)
 
-12. Her role at Shankar Surgery, in one line.
+13. Her role at Shankar Surgery, in one line.
     Answer:
 
-13. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
+14. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
     Answer:
 
-14. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
+15. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
     Answer:
 
-15. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
+16. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
     Answer:
 
-16. We do not show where she works now. Still her wish?
+17. We do not show where she works now. Still her wish?
     Answer:
 
 **Dr Darren Lee**
 
-17. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
+18. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
     Answer:
 
 **Ms Manjit Kaur**
 
-18. Languages she speaks.
+19. Languages she speaks.
     Answer:
 
 ---
@@ -109,29 +112,29 @@ You may prefer to pass these on.
 
 Best answered with Ms Manjit Kaur.
 
-19. ★ Does the clinic give a written cost estimate before surgery? When?
+20. ★ Does the clinic give a written cost estimate before surgery? When?
     Answer:
 
-20. Which hospitals does the clinic work with for billing? Does it bill insurers directly, or arrange Letters of Guarantee?
+21. Which hospitals does the clinic work with for billing? Does it bill insurers directly, or arrange Letters of Guarantee?
     Answer:
 
-21. ★ Is each insurer on our draft list correct today? AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife. ("iXchange" was left out because its exact name is unclear.) Who keeps the list up to date?
+22. ★ Is each insurer on our draft list correct today? AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife. ("iXchange" was left out because its exact name is unclear.) Who keeps the list up to date?
     Answer:
 
-22. Is a referral letter needed for a first visit, and for a second opinion? Our draft says it is not needed.
+23. Is a referral letter needed for a first visit, and for a second opinion? Our draft says it is not needed.
     Answer:
 
-23. Before surgery, what does the clinic arrange (date, admission, tests)?
+24. Before surgery, what does the clinic arrange (date, admission, tests)?
     Answer:
 
-24. Do you want any fee published, such as the consultation fee? We show exact prices only, never "from".
+25. Do you want any fee published, such as the consultation fee? We show exact prices only, never "from".
     Answer:
 
 ---
 
 ## Part 4: For Akshar and the clinic (not for Dr Sriram)
 
-- Check the SMC register's "View more details" page for Dr Sriram (his exact specialty), Dr Bhavani (title, FAMS) and Dr Darren Lee (is he a registered specialist, and under which title).
+- Check Dr Bhavani (title, FAMS) and Dr Darren Lee (is he a registered specialist, and under which title) on the SMC register, as you did for Dr Sriram. The new site shows FAMS(Singapore) for Dr Bhavani too.
 - Ask Mount Alvernia and Thomson to correct their listings (old phone number, the name "Heart & Lung Centre @ Alvernia Pte Ltd", an old web address).
 - Emergency number: whose is +65 6535 8833, and should the site say "call 995, or +65 6535 8833"? Your visit says 995, Home shows the other number.
 - Privacy page: who is the named contact for personal data questions, and should the Cloudflare analytics line stay?
