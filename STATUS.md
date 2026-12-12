@@ -57,6 +57,13 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Questions list: new question 8 (tick-list "Your operations", at the end of the file). Questions are now **13** (Part 2 renumbered 9 to 13).
 - Nothing changed on the live Services page. Tested: normal build 13 pages 0 errors 2 warnings (unchanged); drafts build 37 pages 0 errors 29 warnings (unchanged); local browser shows the new sections on the three drafts, no sideways scroll.
 
+### Services page is now a public lookup (12 December, Akshar: "dont keep it hidden")
+- Akshar's purpose for the page: patients look up the procedure they may be having and understand the problem and what is done. So the page is rebuilt for that: a "Find your condition or operation" search box (works as you type; hidden when JavaScript is off, then everything stays visible), then each condition with its operations as small open-and-close entries. Each entry says "What it is" and "What is done" in plain words.
+- 53 entries live on the Services page itself: adults (bypass, 8 valve operations, 5 aorta, 4 lung and chest), children (29 heart-defect operations, 4 lung and chest) and hole in the heart (ASD, VSD). Held back still: the 3 catheter procedures and the 8 unclear items (see the entry above).
+- The page is built from `services-entries.ts` (the entries) and `services-overview.ts` (the groups). The explanations are Claude's plain-language writing from general medical knowledge. They are NOT reviewed by Dr Sriram. The detail pages under Services stay hidden drafts: they carry a "reviewed by" line that we cannot honestly fill in yet, so the lookup lives on the overview page, which has no such line. The Know more buttons still lead to the patient education articles once those are published.
+- Before the real site goes live, Dr Sriram must read the 53 entries. Question 8 already asks him to confirm the operations.
+- Tested: normal build 13 pages 0 errors 2 warnings (same two as before); drafts build 0 errors. Local browser on desktop and phone width: search finds "valve", "hole in the heart", "aneurysm", "blue baby", "fontan", "tetralogy"; nothing found shows a message with the phone number; no sideways scroll.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 
