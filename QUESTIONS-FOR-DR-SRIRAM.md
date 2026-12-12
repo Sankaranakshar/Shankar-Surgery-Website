@@ -37,7 +37,7 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 
 ## Part 1: You and your practice
 
-1. ★ **FAMS and MBBS year.** The SMC register lists MBBS (Madras) 1983 and FRCS 1987, with no FAMS. Your CV says MBBS 1981 and FAMS (Singapore) 1995. We show only what the register lists. Can you send your FAMS certificate, and confirm the MBBS year? (Your internship ran to February 1983, so 1983 may be the year the degree was awarded.)
+1. ★ **FAMS and MBBS year.** The SMC register lists MBBS (Madras) 1983 and FRCS 1987, with no FAMS. The Academy of Medicine's public FAMS directory does not list you either (searched on 12 December: "Shankar" gives three other names, "Sriram" gives only Dr Bhavani). Your CV says MBBS 1981 and FAMS (Singapore) 1995. We show only what can be checked. Can you send your FAMS certificate, or tell us the name the Academy has you under? Please also confirm the MBBS year (your internship ran to February 1983, so 1983 may be when the degree was awarded).
    Answer:
 
 2. ★ **Three dates from the old site.** None is in your CVs, so we keep them off the new site unless you give proof (a record, paper or hospital letter). Do you want any of them? Bypass "on a beating heart, a technique we started in 1997" (your beating heart papers are dated 2000 to 2002). Valves "less invasive approach, a technique we started in 2015". Antenatal counselling "since 1987".
@@ -134,7 +134,7 @@ Best answered with Ms Manjit Kaur.
 
 ## Part 4: For Akshar and the clinic (not for Dr Sriram)
 
-- Check Dr Bhavani (title, FAMS) and Dr Darren Lee (is he a registered specialist, and under which title) on the SMC register, as you did for Dr Sriram. The new site shows FAMS(Singapore) for Dr Bhavani too.
+- Check Dr Bhavani's SMC title (her FAMS is confirmed, see STATUS.md) and Dr Darren Lee (is he a registered specialist, and under which title) on the SMC register, as you did for Dr Sriram. 
 - Ask Mount Alvernia and Thomson to correct their listings (old phone number, the name "Heart & Lung Centre @ Alvernia Pte Ltd", an old web address).
 - Emergency number: whose is +65 6535 8833, and should the site say "call 995, or +65 6535 8833"? Your visit says 995, Home shows the other number.
 - Privacy page: who is the named contact for personal data questions, and should the Cloudflare analytics line stay?

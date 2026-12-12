@@ -15,6 +15,11 @@ Two CVs (December 2018 and July 2024, identical text), a 2026 biography with a l
 - Deliberately left out of the page: the National Heart Centre (the files disagree); Mount Elizabeth and the National Heart Centre as current posts (2026 biography only; the 2024 CV lists him there only as a visiting consultant until 2009); the 1997, 2015 and "over 1000" claims; the procedure list; praise wording ("excellent results", "vast experience", "expert") which the advertising rules do not allow.
 - Not changed: Dr Sriram's existing profile page (dr-sriram-shankar.md) and clinic.ts. They would be edited only after he answers.
 
+### Academy of Medicine FAMS directory (Akshar's screenshot and my own search, 12 December)
+- Dr Bhavani **is** listed: "Sriram Bhavani", College of Paediatrics and Child Health, Chapter of Neonatologists, registered specialty Paediatric Medicine, Neonatology, practice address Shankar Surgery, Gleneagles Medical Centre. So her FAMS(Singapore) is confirmed by a public source. Her SMC specialist title is still unchecked. Note this is the Academy's specialty, not the SMC register's.
+- Dr Sriram is **not** listed. Akshar says he is FAMS registered; his CV says FAMS 1995. I searched the directory by name: "Shankar" returned 3 records (Asokkumar Ravishankar, Diddapur Ravishankar Krishnamurthy, Shankar E Uma), none him, and "Sriram" returned only Dr Bhavani. An address search failed with a server error, so it was not completed. The directory has 3,847 records and may not include every fellow. Not verified either way. His FAMS stays on the existing pages (Akshar, 12 December) until he confirms; it is not on the hidden draft. Question 1 now also asks for the certificate or the name the Academy has him under.
+- Dr Bhavani's draft note (dr-bhavani-sriram.md) now says her FAMS is confirmed.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 

@@ -11,7 +11,7 @@ draft: true
 <!--
 DRAFT. Delete `draft: true` above only when all of these are confirmed with Dr Bhavani:
 1. Her title on the SMC register (the site shows no title until then; see clinic.ts).
-2. That she still holds FAMS(Singapore). The KK Women's and Children's Hospital (KKH) page lists only MBBS and MRCP(UK)(Paed).
+2. FAMS(Singapore): CONFIRMED 12 Dec 2026. The Academy of Medicine's public FAMS directory lists "Sriram Bhavani" (College of Paediatrics and Child Health, Chapter of Neonatologists, registered specialty Paediatric Medicine, Neonatology, practice address Shankar Surgery). The KKH page lists only MBBS and MRCP(UK)(Paed), which is why it was queried.
 3. Her current position is not shown on purpose. She is no longer a Visiting Consultant at KKH (Akshar, 9 Dec 2026), so that line and the KKH profile link were removed. Do not add her employment back without her say-so.
 4. The Down's syndrome clinic wording (the clinic's own earlier text; not confirmed elsewhere).
 5. The MINDS wording: "one of the founders" comes from a 2018 Straits Times article (reprinted on the NTU blog); "leads the clinic" comes from a MINDS Instagram post of 19 Dec 2025. Confirm how she wants it worded.
