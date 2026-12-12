@@ -18,7 +18,7 @@ Left out on purpose until Dr Sriram answers (see QUESTIONS-FOR-DR-SRIRAM.md, Par
 - The 60-item procedure list, praise words from the biography, school record, date of birth, marital status, awards (Akshar, 12 Dec 2026: skip).
 - The name of the surgeon trained in Cambodia (needs that person's consent).
 
-To publish: Dr Sriram confirms the points in the notes, then the useful parts are merged into /dr-sriram-shankar, and this draft file is deleted. Check the SMC number on the SMC register first.
+To publish: Dr Sriram confirms the points in the notes, then the useful parts are merged into /dr-sriram-shankar, and this draft file is deleted. The SMC number M05282E was checked on the public SMC register by Akshar on 12 Dec 2026 (the entry reads Medical Practitioner, Specialist). The exact specialty title still needs the register's detail page.
 -->
 
 This is the longer account of [Dr Sriram Shankar](/dr-sriram-shankar), Cardiothoracic Surgeon at Shankar Surgery.

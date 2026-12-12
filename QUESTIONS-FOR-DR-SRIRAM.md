@@ -18,13 +18,13 @@ To publish a page we need you to confirm the facts and be named as reviewer. Sho
 
 **What we took from your CVs.** Your clinic sent six files: two CVs (December 2018 and July 2024, same text), a 2026 biography, a postings table, a work history and a draft letter to the Malaysian Medical Council. We used them only for these facts: your qualifications and their years, your training posts, KK Women's and Children's Hospital (KKH), National University Hospital (NUH), your teaching posts and committees, your Cambodia and Vietnam work, and your papers. We left out your date of birth, marital status and school record. We did not copy praise wording ("excellent results", "vast experience", "expert") because the advertising rules do not allow it. A longer draft profile page is ready for you to read. Where the CVs disagree with each other, we ask below.
 
-1. ★ **Your title.** Are you on the SMC Specialist Register in cardiothoracic surgery? Please give the title exactly as the register shows it. The site says "Cardiothoracic Surgeon". The home page intro also says "cardiac surgeon". Are you happy with both?
+1. ★ **Your title.** The SMC public register lists you as "Medical Practitioner, Specialist" (checked 12 December 2026). Please tell us the specialty and title exactly as the register's detail page shows them. The site says "Cardiothoracic Surgeon". The home page intro also says "cardiac surgeon". Are you happy with both?
    Answer:
 
 2. ★ **The word "specialist".** May we use it in descriptions of you and the clinic?
    Answer:
 
-3. ★ **Your SMC registration number.** We plan to show it on your profile page as **M05282E**. Your work history says "MCR 05282 E". Is that right?
+3. **Your SMC registration number.** The SMC public register shows "Sriram Shankar (M05282E)" (checked 12 December 2026). We will show **M05282E** on your profile page. Is that how you want your name and number shown?
    Answer:
 
 4. ★ **Three dates the old website gives.** For each, please say: correct as written, change to ..., or remove. We keep them out of the new articles until you answer. None of the three is in your CVs.

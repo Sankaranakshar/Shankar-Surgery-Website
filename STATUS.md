@@ -23,7 +23,7 @@ Each title was searched on PubMed with his surname through the public NCBI searc
 - Local browser (dev server, port 4330): the page shows the DRAFT banner, 6 section headings, 12 PubMed links, no sideways scroll, and the HTML note is present in the source. Not tested at other screen widths. Not checked on the Cloudflare test site (not pushed).
 
 ### Still open
-- SMC number M05282E is from the CV ("MCR 05282 E") and the AIA listing; check it on the SMC register.
+- SMC number M05282E: Akshar checked the public SMC register on 12 December 2026 (screenshot): it lists "Sriram Shankar (M05282E)", type of register "Medical Practitioner, Specialist". So the number is confirmed and he is on the Specialist Register. Not yet seen: the register's "View more details" page, which shows the exact specialty. His title "Cardiothoracic Surgeon" stays unconfirmed until that is read.
 - Everything in Part 1 of the questions list needs Dr Sriram. A Word version of the list has not been made yet.
 - The draft page's internal note must be removed when its content is merged into his real profile page.
 
