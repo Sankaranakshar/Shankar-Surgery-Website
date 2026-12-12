@@ -1,6 +1,6 @@
 # Questions for Dr Sriram
 
-Prepared 10 December 2026, updated 12 December 2026, for the new Shankar Surgery website.
+Prepared 10 December 2026, updated 12 December 2026 (operations list added), for the new Shankar Surgery website.
 
 ## How to answer
 
@@ -32,7 +32,7 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 - **Insurers:** AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife stay on the site (confirmed by Akshar).
 - **Referral letter:** not needed, for a first visit or a second opinion.
 
-**Left out on purpose:** the 60-item procedure list (pages are written by condition instead), "over 1000 off-pump procedures" (no source), the "over the last 10 years" span for less invasive surgery (your CV gives no year), praise words from your biography ("excellent results", "vast experience", "expert"), your date of birth and school record, and awards.
+**Left out on purpose:** the 60-item procedure list is not on any page yet (question 8 asks you to confirm it), "over 1000 off-pump procedures" (no source), the "over the last 10 years" span for less invasive surgery (your CV gives no year), praise words from your biography ("excellent results", "vast experience", "expert"), your date of birth and school record, and awards.
 
 **What the CVs already settle on the clinical pages**
 - The aortic page is for adults. Children's aortic arch conditions (coarctation, interrupted arch, double arch) are on the children's page.
@@ -66,6 +66,9 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 7. **Missing information.** Can you supply symptoms, when surgery is advised, usual hospital stay, recovery times and risks for each condition page? Any outcome figure (survival, complication or success rate) needs a published source.
     Answer:
 
+8. **Your operations list.** Your 2026 biography lists about 60 operations. We merged the repeats and grouped them by condition (50 lines, see "Your operations" below). Please cross out any you do not perform, and answer the two marked groups: catheter procedures (do you do them yourself?) and unclear items (what do you mean, or leave out?).
+    Answer:
+
 ---
 
 ## Part 2: Your colleagues
@@ -74,21 +77,21 @@ You may prefer to pass these on.
 
 **Dr Bhavani Sriram** (her page stays hidden until these are settled)
 
-8. Her role at Shankar Surgery, in one line.
+9. Her role at Shankar Surgery, in one line.
     Answer:
 
-9. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
+10. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
     Answer:
 
-10. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
+11. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
     Answer:
 
-11. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
+12. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
     Answer:
 
 **Dr Darren Lee**
 
-12. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
+13. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
     Answer:
 
 ---
@@ -104,6 +107,80 @@ You may prefer to pass these on.
 - The Google Business Profile address, for the site's hidden search data.
 - MOH's official banned-word list (Annex A): someone to compare it with ours in a normal browser.
 - A professional photo session (your earlier decision).
+
+---
+
+## Your operations (for question 8)
+
+From your 2026 biography (64 lines), with repeats merged. Cross out any you do not perform. These are on the hidden draft pages, except the last two groups.
+
+**Heart defects from birth (children's page)**
+
+- [ ] Patent ductus arteriosus (PDA) ligation and division
+- [ ] Coarctation of the aorta repair
+- [ ] Interrupted aortic arch repair
+- [ ] Double aortic arch repair
+- [ ] Vascular ring repair
+- [ ] Aortopulmonary window repair
+- [ ] Tetralogy of Fallot repair
+- [ ] Pulmonary atresia repair
+- [ ] Pulmonary stenosis repair
+- [ ] Absent pulmonary valve repair
+- [ ] Truncus arteriosus repair
+- [ ] Transposition of the great arteries repair, including the Jatene arterial switch operation
+- [ ] Nikaidoh procedure
+- [ ] Double-outlet right ventricle repair
+- [ ] Total anomalous pulmonary venous repair
+- [ ] Partial anomalous pulmonary venous repair
+- [ ] Atrioventricular septal defect repair, complete
+- [ ] Atrioventricular septal defect repair, partial
+- [ ] Ebstein's anomaly repair
+- [ ] Anomalous left coronary artery reimplantation
+- [ ] Coronary artery fistula repair
+- [ ] Aortic stenosis repair, valvular
+- [ ] Aortic stenosis repair, supravalvular
+- [ ] Single ventricle repair (tricuspid atresia, double-inlet left ventricle, hypoplastic left heart)
+- [ ] Blalock-Taussig shunt
+- [ ] Norwood procedure
+- [ ] Sano modification of the Norwood procedure
+- [ ] Damus-Kaye-Stansel procedure
+- [ ] Fontan operation
+
+**Holes in the heart (already on its page)**
+
+- [ ] Atrial septal defect (ASD) repair, in adults and children
+- [ ] Ventricular septal defect (VSD) repair, in adults and children
+
+**Valves (valve page)**
+
+- [ ] Heart valve repair and replacement
+- [ ] Bicuspid aortic valve repair
+- [ ] Mitral stenosis repair
+- [ ] Mitral valve prolapse repair
+- [ ] Ross procedure
+
+**Aorta (aortic page)**
+
+- [ ] Aortic aneurysm surgery
+- [ ] Surgery for acute type 1 aortic dissection
+- [ ] Marfan syndrome repair
+
+**Catheter procedures: not on any page. Do you do these yourself, or does a cardiologist?**
+
+- [ ] Patent foramen ovale: transcatheter occlusion
+- [ ] Patent ductus arteriosus: coil embolization
+- [ ] Transposition of the great arteries: balloon septostomy
+
+**Unclear items: not on any page. Operation or condition? Leave out?**
+
+- [ ] Septal myectomy
+- [ ] Hypertrophic cardiomyopathy repair
+- [ ] Dilated cardiomyopathy repair
+- [ ] Eisenmenger complex repair
+- [ ] Electrophysiological defects repair
+- [ ] Pulmonary hypertension treatment
+- [ ] Systemic hypertension treatment
+- [ ] Kawasaki disease treatment
 
 ---
 

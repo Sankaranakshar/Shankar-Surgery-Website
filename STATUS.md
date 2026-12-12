@@ -50,6 +50,13 @@ Changed on the website:
 Not changed: FAMS on the existing pages (waits for Dr Sriram's certificate); Dr Bhavani and Dr Darren Lee titles; "1997" and "2015" claims in the service drafts.
 Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "specialist" for review; it comes from the SMC register wording); drafts build 37 pages, 0 errors; local browser checked all changed pages, no sideways scroll.
 
+### Procedures list from the 2026 biography (12 December, Akshar: "about 60 procedures listed")
+- The list (64 lines in "Dr Sriram Shankar 2026.docx") had been left out on purpose earlier and noted in the questions list, but was not put to Dr Sriram. Akshar flagged it. Now: repeats merged into 50 lines, grouped by condition.
+- Added to the HIDDEN drafts only: children's page (new section with 29 operations), valve page (4 more valve operations), aortic page (aortic dissection and Marfan syndrome). The hole in the heart page already covers ASD and VSD. Each draft has a note that the names are unconfirmed.
+- Held back from every page: 3 catheter procedures (patent foramen ovale occlusion, ductus coil embolization, balloon septostomy: usually a cardiologist's work) and 8 unclear items (septal myectomy, cardiomyopathy repairs, Eisenmenger, electrophysiological defects, pulmonary and systemic hypertension treatment, Kawasaki disease treatment). The file also says he is current at National Heart Centre and Mount Elizabeth, which Akshar says is not so, so the list is not fully reliable.
+- Questions list: new question 8 (tick-list "Your operations", at the end of the file). Questions are now **13** (Part 2 renumbered 9 to 13).
+- Nothing changed on the live Services page. Tested: normal build 13 pages 0 errors 2 warnings (unchanged); drafts build 37 pages 0 errors 29 warnings (unchanged); local browser shows the new sections on the three drafts, no sideways scroll.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 
