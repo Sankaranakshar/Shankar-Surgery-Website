@@ -11,9 +11,11 @@ draft: true
 <!--
 DRAFT, written 12 Dec 2026 from the six CV files the clinic sent. Not published. Source: the July 2024 CV (same text as the 2018 one), the 2026 biography, the postings table and the work history. The papers were matched on PubMed on 12 Dec 2026.
 
+Dates used (12 Dec 2026, decided from the CVs, years only because the files disagree on months): Gleneagles consultant since 2003 and full time since 2009; Singapore General Hospital 1995 to 2009.
+
 Left out on purpose until Dr Sriram answers (see QUESTIONS-FOR-DR-SRIRAM.md, Part 1):
-- Any start or end date for Gleneagles, the Singapore General Hospital consultant post and the National Heart Centre (the files disagree).
-- Mount Elizabeth and the National Heart Centre as current posts (2026 biography only).
+- The National Heart Centre: the 2026 biography says current, the CV says it ended in 2009, so it is not shown at all.
+- Mount Elizabeth as a current post (2026 biography only).
 - "A technique we started in 1997 / 2015", "over 1000 off-pump procedures" and the "1987" claim: not in any CV, or no source.
 - The 60-item procedure list, praise words from the biography, school record, date of birth, marital status, awards (Akshar, 12 Dec 2026: skip).
 - The name of the surgeon trained in Cambodia (needs that person's consent).
@@ -40,10 +42,10 @@ He moved to Singapore in September 1990. At the Singapore General Hospital he tr
 
 ## Posts in Singapore
 
-- **Singapore General Hospital:** Consultant, later Senior Consultant, in cardiothoracic surgery.
+- **Singapore General Hospital:** Consultant from 1995, later Senior Consultant, until 2009, in cardiothoracic surgery.
 - **KK Women's and Children's Hospital:** He was asked to set up heart surgery for children there. The service began in 1997 and was fully running by 1998. He was Head of the service from June 1998 to March 2009.
 - **National University Hospital:** Visiting Senior Consultant from April 2009 to December 2018. There he set up a children's cardiothoracic service.
-- **Gleneagles Medical Centre:** Consultant. He sees patients at Shankar Surgery, Gleneagles Medical Centre.
+- **Gleneagles Medical Centre:** Consultant since 2003, and in full-time practice there since 2009. He sees patients at Shankar Surgery, Gleneagles Medical Centre.
 
 ## Teaching and committees
 
