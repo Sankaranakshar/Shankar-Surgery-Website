@@ -64,6 +64,12 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Before the real site goes live, Dr Sriram must read the 53 entries. Question 8 already asks him to confirm the operations.
 - Tested: normal build 13 pages 0 errors 2 warnings (same two as before); drafts build 0 errors. Local browser on desktop and phone width: search finds "valve", "hole in the heart", "aneurysm", "blue baby", "fontan", "tetralogy"; nothing found shows a message with the phone number; no sideways scroll.
 
+### Know more on every lookup item, disclaimer, and the article plan (12 December)
+- Each of the 53 items on the Services page now has a Know more button wired to a fixed article address (`slug` in `services-entries.ts`). The button appears only when that article is published, so nothing shows yet and nothing is a dead link. Checked with a temporary test article (deleted afterwards): the button showed, linked correctly and looked right on a phone-width screen.
+- New disclaimer (`src/components/Disclaimer.astro`), one wording, shown on the Services page under the search box, on the Patient education page, and at the end of every medical page (it replaced the shorter notice). Akshar's wording used, except "unique" became "different" because "unique" is on the banned praise-word list (the build caught it).
+- Article plan written: `ARTICLE-PLAN.md` (outline, rules, sources, pilot of 3, batches, 53 article addresses, option to merge to 45). No article has been written. Waiting for Akshar's yes on the pilot and on 53 or 45.
+- Tested: normal build 13 pages 0 errors 2 warnings (same two as before); drafts build 0 errors; local browser on the Services page.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 

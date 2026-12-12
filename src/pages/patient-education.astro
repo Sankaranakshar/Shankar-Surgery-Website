@@ -7,6 +7,7 @@ import PageLayout from '../layouts/PageLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
 import ArticleCards from '../components/ArticleCards.astro';
 import { topics, startHere } from '../sites/shankar-surgery/patient-education';
+import Disclaimer from '../components/Disclaimer.astro';
 const entry = (await getEntry('pages', 'patient-education'))!;
 const d = entry.data;
 const articles = (await live('articles')).sort((a, b) => (a.data.order - b.data.order) || (+b.data.published - +a.data.published));
@@ -35,5 +36,5 @@ const jump = groups.map((g) => ({ depth: 2, slug: g.id, text: g.heading }));
       <ArticleCards articles={g.items} />
     </section>
   ))}
-  <p class="notice">This information is for education only. It is not a substitute for professional medical advice. Always seek the guidance of your healthcare provider for any medical concern.</p>
+  <Disclaimer />
 </PageLayout>

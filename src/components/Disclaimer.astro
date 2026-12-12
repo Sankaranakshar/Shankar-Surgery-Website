@@ -1,0 +1,9 @@
+---
+// The general-information disclaimer. One wording, used on the Services lookup and on every medical page
+// (services and articles), so the two can never disagree. The full legal text is on the Terms page.
+interface Props { class?: string }
+const { class: extra = '' } = Astro.props;
+---
+<aside class={`notice disclaimer ${extra}`.trim()} aria-label="General information only">
+  <p><strong>General information only.</strong> This page explains conditions and operations in general terms, to help you understand them. It is not medical advice, and it does not explain any one person’s condition in depth. Every person’s condition is different. To find out what applies to you, visit us or consult a doctor who knows you. See also our <a href="/terms">terms and disclaimer</a>.</p>
+</aside>

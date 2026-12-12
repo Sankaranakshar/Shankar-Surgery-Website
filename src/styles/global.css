@@ -233,7 +233,9 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .entry-body { padding: 0 0 1rem; max-width: 40rem; }
 .entry-body p { margin: 0 0 .6rem; color: var(--ink); }
 .entry-body p:last-child { margin-bottom: 0; }
-.svc-note { color: var(--muted); max-width: 44rem; margin: 0 0 2rem; }
+.svc-disclaimer { max-width: 44rem; margin: 0 0 2.5rem; }
+.entry-body .know-more { margin: 1rem 0 0; }
+.entry-body .know-more .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
 .svc-plan { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; display: grid; gap: 1.25rem; align-items: center; margin-top: 1rem; }
 .svc-plan h2 { margin: 0 0 .5rem; font-size: 1.5rem; }
 .svc-plan p { margin: 0; max-width: 36rem; color: var(--muted); }

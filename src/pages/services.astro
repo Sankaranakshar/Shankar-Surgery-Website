@@ -5,6 +5,7 @@ import { getEntry } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
 import { live } from '../lib/content';
 import KnowMore from '../components/KnowMore.astro';
+import Disclaimer from '../components/Disclaimer.astro';
 import { serviceGroups } from '../sites/shankar-surgery/services-overview';
 import { serviceEntries } from '../sites/shankar-surgery/services-entries';
 import { clinic } from '../site';
@@ -24,6 +25,7 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
     <p id="svc-count" class="svc-count" role="status" aria-live="polite" data-total={total}></p>
     <p id="svc-none" class="svc-none" hidden>Nothing matches that. Try a simpler word, or call us on <a href={`tel:${clinic.phone.replace(/\s/g, '')}`}>{clinic.phone}</a>.</p>
   </div>
+  <Disclaimer class="svc-disclaimer" />
   {serviceGroups.map((g) => (
     <section class="svc-group" aria-labelledby={g.id}>
       <div class="svc-head">
@@ -58,6 +60,7 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
                         <div class="entry-body">
                           <p><strong>What it is.</strong> {e.what}</p>
                           <p><strong>What is done.</strong> {e.done}</p>
+                          <KnowMore items={[{ slug: e.slug, label: 'Know more' }]} />
                         </div>
                       </details>
                     </li>
@@ -70,7 +73,6 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
       </ul>
     </section>
   ))}
-  <p class="svc-note">These explanations are general. Your own diagnosis, the choices and the plan are agreed with you at the consultation. <a href="/your-visit">See Your visit</a>.</p>
   <aside class="svc-plan" aria-labelledby="svc-plan-h">
     <div>
       <h2 id="svc-plan-h">How we plan your care</h2>
