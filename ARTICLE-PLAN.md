@@ -1,6 +1,6 @@
 # Plan: one in-depth article for each item on the Services page
 
-Prepared 12 December 2026. Written so far, as hidden drafts awaiting Dr Sriram's review (12 December 2026): the pilot of 3 (mitral valve, tetralogy of Fallot, acute type 1 aortic dissection) and batch 2 of 8 adult articles (coronary bypass, aortic valve, mitral stenosis, mitral valve prolapse, aortic aneurysm, valve sparing root repair, bicuspid valve, tricuspid valve). 42 are still to write.
+Prepared 12 December 2026. Written so far, as hidden drafts awaiting Dr Sriram's review (12 December 2026): the pilot of 3 (mitral valve, tetralogy of Fallot, acute type 1 aortic dissection) batch 2 of 8 adult articles (coronary bypass, aortic valve, mitral stenosis, mitral valve prolapse, aortic aneurysm, valve sparing root repair, bicuspid valve, tricuspid valve) and batch 3 of 10 (pulmonary valve, Ross, Marfan, redo aortic, lung disease, mediastinal tumours, ECMO, adult chest wall, ASD, VSD). 21 of 53 are written. 32 are still to write: 4 children's lung and chest, and 28 children's heart defects.
 
 ## What is already done
 
