@@ -1,263 +1,256 @@
 # Questions for Dr Sriram
 
-Prepared 10 December 2026, updated 12 December 2026 after your clinic sent your CVs, for the new Shankar Surgery website.
+Prepared 10 December 2026, updated 12 December 2026, for the new Shankar Surgery website.
 
-## What this is and how to answer
+## How to answer
 
-The new website has 8 service pages, 15 patient education articles and one doctor page (Dr Bhavani's) written as **drafts**. Your own profile page is not a draft; a longer draft profile has also been written from your CVs (see Part 1). Nothing is public. Each draft only repeats what the current website already says, plus plain explanations that need your check. We have not invented figures, risks or recovery times.
+The new site has 8 service pages and 15 articles written as **drafts**, plus a longer draft profile for you built from the CVs your clinic sent. Nothing is public. The drafts only repeat what the old website says, plus plain explanations that need your check. No figures, risks or recovery times were invented.
 
-To publish a page we need you to confirm the facts and be named as reviewer. Short answers are fine: "yes", "change to ...", or "leave it out". If a question does not apply, say so.
+Short answers are fine: "yes", "change to ...", or "leave it out". To publish a page we need your confirmation and your name as reviewer.
 
-**Why we ask about some wording.** Singapore's advertising rules for doctors (MOH, and the SMC ethical code) do not allow praise words, claims of being first or best, or outcome figures without a published source. Dates such as "a technique we started in 1997" count as claims of this kind, so they must be provable.
+**Why some wording is queried:** Singapore's advertising rules (MOH, SMC ethical code) do not allow praise words, "first" or "best" claims, or outcome figures without a published source. A claim such as "started in 1997" must be provable.
 
-**Marked ★** = needed before the first pages can go live.
+**★** = needed before the first pages go live.
 
 ---
 
 ## Part 1: About you
 
-**What we took from your CVs.** Your clinic sent six files: two CVs (December 2018 and July 2024, same text), a 2026 biography, a postings table, a work history and a draft letter to the Malaysian Medical Council. We used them only for these facts: your qualifications and their years, your training posts, KK Women's and Children's Hospital (KKH), National University Hospital (NUH), your teaching posts and committees, your Cambodia and Vietnam work, and your papers. We left out your date of birth, marital status and school record. We did not copy praise wording ("excellent results", "vast experience", "expert") because the advertising rules do not allow it. A longer draft profile page is ready for you to read. Where the CVs disagree with each other, we ask below.
-
-1. ★ **Your title.** The SMC public register lists you as "Medical Practitioner, Specialist" (checked 12 December 2026). Please tell us the specialty and title exactly as the register's detail page shows them. The site says "Cardiothoracic Surgeon". The home page intro also says "cardiac surgeon". Are you happy with both?
+1. ★ **Title.** The SMC register lists you as "Medical Practitioner, Specialist". What specialty and title does its detail page show? The site says "Cardiothoracic Surgeon" (the home page also says "cardiac surgeon"). Are both fine?
    Answer:
 
-2. ★ **The word "specialist".** May we use it in descriptions of you and the clinic?
+2. ★ **"Specialist" and your SMC number.** May we use the word "specialist" for you and the clinic? We will show your number as M05282E. Correct?
    Answer:
 
-3. **Your SMC registration number.** The SMC public register shows "Sriram Shankar (M05282E)" (checked 12 December 2026). We will show **M05282E** on your profile page. Is that how you want your name and number shown?
+3. ★ **Three dates from the old site.** None is in your CVs. For each: correct, change to ..., or remove.
+   - Bypass: "on a beating heart, a technique we started in 1997". (Your beating heart papers are dated 2000 to 2002.)
+   - Valves: "a less invasive approach, a technique we started in 2015".
+   - Children: antenatal counselling "since 1987". (Your CV gives 1987 only as the year you passed the FRCS.)
    Answer:
 
-4. ★ **Three dates the old website gives.** For each, please say: correct as written, change to ..., or remove. We keep them out of the new articles until you answer. None of the three is in your CVs.
-   - Coronary bypass: "all procedures on a beating heart, a technique we started in 1997". Your CV does not give the year. Your conference papers on beating heart surgery are dated 2000 to 2002.
-   - Valve surgery: "a less invasive approach, a technique we started in 2015". Your CV gives no year for this.
-   - Children's heart surgery: antenatal counselling "since 1987". Your CV gives 1987 only as the year you passed the FRCS and chose cardiothoracic surgery. It says nothing about antenatal counselling.
+4. "Over the last 10 years we have developed less invasive techniques." Still right? Your CV gives no year. The earliest item we found is a December 2016 video.
    Answer:
 
-5. "Over the last 10 years we have developed less invasive techniques for many operations, in adults and in children." Is this still right? Your CV says you "developed Less Invasive Surgery" but gives no year. The earliest item we found is a video on a keyhole repair for a heart vein condition (partial anomalous pulmonary venous drainage), published in December 2016.
+5. ★ **Hospitals today.** Your 2026 biography says Gleneagles and Mount Elizabeth. Your 2024 CV says Gleneagles only. Which do you want named, including Mount Alvernia and Thomson?
    Answer:
 
-6. ★ **Hospitals.** Which hospitals do you operate at today? Your 2026 biography says Gleneagles and Mount Elizabeth. Your 2024 CV names only Gleneagles. The old site and listings also mention Mount Alvernia and Thomson. Which do you want named on the site?
+6. **National Heart Centre.** The 2026 biography says you are "also a Senior Consultant" there. The 2024 CV lists you as Visiting Consultant until 2009 (another file says 2008). Is it current? If not, when did it end?
    Answer:
 
-7. **National Heart Centre.** Your 2026 biography says you are "also a Senior Consultant" there. Your 2024 CV lists you as a Visiting Consultant only until December 2009 (another file says December 2008). Is the role current? If not, which year did it end? A Gleneagles listing repeats the old line and should then be corrected.
+7. **Gleneagles.** Postings say Consultant from 2003. Your CV says you moved there "full time" in 2009. Which do we show?
    Answer:
 
-8. **When you joined Gleneagles.** Your postings table says Consultant from 2003 (April or June, the files differ). Your CV says you "moved to Gleneagles full time" in 2009. Which should we show?
+8. **Singapore General Hospital dates.** Postings say Consultant from 1 July 1995. Your CV says you returned as consultant in June 1996, after the Birmingham fellowship (June 1995 to May 1996). The Senior Consultant post ends April 2009 or July 2009 depending on the file. What are the right years?
    Answer:
 
-9. **Singapore General Hospital dates.** Your postings table says Consultant from 1 July 1995. Your CV text says you returned to Singapore as a consultant in June 1996, after the Birmingham fellowship (June 1995 to May 1996). The end of the Senior Consultant post is given as April 2009 in one file and July 2009 in another. What are the correct years?
+9. **KKH and NUH.** We plan to write: "Children's heart surgery at KK Women's and Children's Hospital began in 1997 and was fully running by 1998. Dr Sriram was Head of the service from June 1998 to March 2009. From April 2009 to December 2018 he was a Visiting Senior Consultant at National University Hospital, where he set up the children's cardiothoracic service." Correct? Is "set up" the right words for NUH?
    Answer:
 
-10. **KKH and NUH.** We plan to write: "Children's heart surgery at KK Women's and Children's Hospital began in 1997 and was fully running by 1998. Dr Sriram was Head of the service from June 1998 to March 2009. From April 2009 to December 2018 he was a Visiting Senior Consultant at National University Hospital, where he set up the children's cardiothoracic service." Is each sentence correct? Is "set up" the right words for NUH?
+10. **Cambodia and Vietnam.** We plan one plain paragraph each: Siem Reap since 2004 (open heart surgery from March 2009, team left 2015) and Nhi Dong 1 Hospital, Ho Chi Minh City, since 2008. No praise words, and no name for the surgeon you trained (his consent would be needed). Are the facts right? What is the Siem Reap hospital's name, and who ran the programme?
     Answer:
 
-11. **Cambodia and Vietnam.** Your CV says: since 2004 you and your team helped develop heart surgery in Siem Reap, Cambodia (open heart surgery began in March 2009, and the local team could do simple open and closed heart operations when you left in 2015). Since 2008 you have worked with Nhi Dong 1 Hospital in Ho Chi Minh City, Vietnam. We plan a short, plain paragraph on each, without praise wording and without naming the surgeon you trained in Cambodia (his consent would be needed). Please check the facts, and tell us the name of the Siem Reap hospital and any organisation behind the programme.
+11. **Teaching and committees.** May we show: NUS Clinical Teacher (2003 to 2004), NUS Clinical Senior Lecturer (July 2004 to June 2006), and the Specialist Training Committee for cardiothoracic surgery (from September 2004, two years)? Any other committee?
     Answer:
 
-12. **Teaching and committees.** May we show: Clinical Teacher at the National University of Singapore (2003 to 2004), Clinical Senior Lecturer (July 2004 to June 2006), and membership of the Specialist Training Committee for cardiothoracic surgery (from September 2004, two years)? Do you want any other committee shown?
+12. **"Over 1000 off-pump procedures."** We cannot print a number without a source. Is there a published audit or exact count with dates? If not, we say "a large number" or leave it out.
     Answer:
 
-13. **A number.** Your 2026 biography says "over 1000 off-pump procedures" for coronary artery disease. We cannot print a number like this without a source. Is there a published audit or paper, or an exact count with dates, that we can cite? If not, we will say "a large number" or leave it out.
+13. **Procedure list.** Your 2026 biography lists about 60 procedures. Some look copied from a directory, and some (balloon septostomy, patent foramen ovale closure, ductus coil closure, blood pressure and Kawasaki treatment) are not usually surgery. Which do you personally perform? We will publish only those. We can send a tick sheet.
     Answer:
 
-14. **Your procedure list.** Your 2026 biography lists about 60 procedures. Some look like they come from a general directory list, and some (balloon septostomy, patent foramen ovale closure, patent ductus coil closure, blood pressure and Kawasaki disease treatment) are not usually surgery. Please mark on the list which ones you personally perform, and we will publish only those. We can send the list as a tick sheet.
+14. **Languages** you speak with patients.
     Answer:
 
-15. **Languages** you speak with patients.
+15. **Publications.** 12 of the 20 titles on your CV are on PubMed (see the appendix). Please tick which to show, including your early pancreas and lung transplant papers. For the 8 not on PubMed, send the full reference or a link.
     Answer:
 
-16. **Publications.** We checked your CV's list against PubMed. 12 of 20 titles were found (shown in the table at the end of this document). The other 8 are not on PubMed, mostly from the Asian Cardiovascular and Thoracic Annals in 2000 and 2001. Please tick which papers you want shown. Your early papers on the pancreas and lung transplantation are before your cardiothoracic career. Do you want them shown?
+16. **Videos.** Which YouTube videos suit patients? Flag any showing surgery so we can add a warning. Do you want links to your two 2016 CTSNet videos?
     Answer:
 
-17. **Videos.** Which of your YouTube videos suit patients? Please flag any that show surgery, so we can add a warning. Your CV also lists two teaching videos on CTSNet (2016). Do you want links to them?
+17. **Author and reviewer.** May we name you as author and reviewer on every medical page, with the review date? Does anyone else review any pages?
     Answer:
 
-18. **Author and reviewer.** May we name you as author and as reviewer on every medical page, with the review date? Does anyone else review any pages?
-    Answer:
-
-19. The Mount Alvernia listing shows an old phone number, the name "Heart & Lung Centre @ Alvernia Pte Ltd" and an old web address. The Thomson listing differs from our details too. Do you want the clinic to ask those hospitals to correct them?
+18. **Hospital listings.** Mount Alvernia shows an old phone number, the name "Heart & Lung Centre @ Alvernia Pte Ltd" and an old web address. Thomson's details also differ from ours. Should the clinic ask them to correct these?
     Answer:
 
 ---
 
 ## Part 2: Your colleagues
 
-These need their own confirmation. You may prefer to pass them on.
+You may prefer to pass these on.
 
-**Dr Bhavani Sriram** (her page is a draft and stays hidden until these are settled)
+**Dr Bhavani Sriram** (her page stays hidden until these are settled)
 
-20. ★ Her title on the SMC register. Is she a registered specialist, and if so, which title? The old site says "Paediatric Practitioner", which is not an SMC title, so we show no title for now.
+19. ★ Her SMC title. Is she a registered specialist, and under which title? The old site's "Paediatric Practitioner" is not an SMC title, so we show none.
     Answer:
 
-21. Does she still hold FAMS? KK Women's and Children's Hospital lists only MBBS and MRCP(UK)(Paed).
+20. Does she still hold FAMS? KKH lists only MBBS and MRCP(UK)(Paed).
     Answer:
 
-22. Her role at Shankar Surgery, in one line.
+21. Her role at Shankar Surgery, in one line.
     Answer:
 
-23. Her paediatrics and neonatology work: where and when she trained and worked, her focus, and any papers or talks she wants listed.
+22. Her paediatrics and neonatology work: where and when she trained and worked, her focus, and any papers or talks to list.
     Answer:
 
-24. The Down's syndrome clinic wording. We say she established a clinic for people with Down's syndrome at KKH. KKH's own clinic is co-led by other doctors, and a 2018 article about her founding role is about the MINDS clinic. What is the correct wording? Also check the MINDS line: "one of the founders" (from a 2018 Straits Times article) and "leads the clinic" (from a 2025 MINDS post).
+23. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
     Answer:
 
-25. The award line (Healthcare Humanity Award, Selflessness category): the year and organiser, and whether she wants it shown. An award line must also be allowed under the MOH advertising rules.
+24. **Award.** The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown? It must also be allowed under the MOH rules.
     Answer:
 
-26. We do not show where she works now. Is that still her wish?
+25. We do not show where she works now. Still her wish?
     Answer:
 
 **Dr Darren Lee**
 
-27. ★ Is he on the SMC Specialist Register, and what is his registered title? The old site says "Adult Cardiothoracic Surgeon"; "Adult" is not part of an approved title, so we show no title for now.
+26. ★ Is he on the SMC Specialist Register, and under which title? The old site's "Adult Cardiothoracic Surgeon" is not an approved title, so we show none.
     Answer:
 
-28. One plain-language line about his work for patients (the site has only his qualifications and his role in the vein harvesting programme).
+27. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
     Answer:
 
 **Ms Manjit Kaur**
 
-29. Languages she speaks.
+28. Languages she speaks.
     Answer:
 
-30. The new site says she graduated in nursing in Singapore, has cared for patients with cardiovascular diseases for over 28 years, and speaks several languages. Is that right? The current live website also says she "has been pivotal in managing patients" and "is well versed in the conditions we treat". These read as praise, so we would drop them. Agreed?
+29. The new site says she trained in nursing in Singapore, has cared for cardiovascular patients for over 28 years and speaks several languages. Right? The old live site also says she "has been pivotal" and "is well versed". These read as praise, so we would drop them. Agreed?
     Answer:
 
 ---
 
 ## Part 3: What the clinical pages say
 
-For each page, please read the draft and answer the questions. Each draft has a note at the top of its file listing the same points.
+Each draft has a note at the top listing the same points.
 
 ### How you operate (3 articles)
 
-Conventional (open heart) surgery, Less invasive heart surgery, and Choosing between them.
-
-31. Conventional surgery is described as a cut down the middle of the chest, with a heart-lung machine for many operations. Does this match how you work?
+30. Conventional surgery: a cut down the middle of the chest, with a heart-lung machine for many operations. Matches how you work?
     Answer:
 
-32. Less invasive access is "at the side of the chest, near the armpit, between the ribs". Is the wording right, and is it the same in adults and children?
+31. Less invasive: "at the side of the chest, near the armpit, between the ribs". Right wording? Same in adults and children?
     Answer:
 
-33. The article names holes in the heart and some valve repairs and replacements as examples. Which operations do you want named?
+32. Which operations do you want named as examples? The draft names holes in the heart and some valve repairs and replacements.
     Answer:
 
-34. The two detailed sections on how less invasive surgery is done are the old website text, word for word. They are technical. Keep as they are, or do you want a plain-language version?
+33. The two detailed less invasive sections are the old site's text, word for word, and technical. Keep them, or write plain versions?
     Answer:
 
-35. In "Choosing between them" we list what you consider: the condition, the shape and position of the heart and vessels, earlier operations, general health, and preferences. Anything to add or remove?
+34. "Choosing between them" lists: the condition, the shape and position of the heart and vessels, earlier operations, general health, and preferences. Add or remove anything?
     Answer:
 
 ### Coronary bypass
 
-36. Is "children" right for coronary bypass? The old site says adults and children.
+35. Is "children" right for bypass? The old site says adults and children.
     Answer:
 
-37. "Bypass for a single blocked vessel can be done through a less invasive incision": correct?
+36. "Bypass for a single blocked vessel can be done through a less invasive incision": correct?
     Answer:
 
 ### Heart valves
 
-38. Which heart rhythm problem do you treat during a valve operation, and how? One plain sentence is enough.
+37. Which heart rhythm problem do you treat during a valve operation, and how? One plain sentence.
     Answer:
 
-39. Please check the list of valves (mitral, tricuspid, pulmonary, aortic and root repair), and the term "electrophysiological resetting".
+38. Is the valve list right (mitral, tricuspid, pulmonary, aortic and root repair), and the term "electrophysiological resetting"?
     Answer:
 
-40. The page says repair is preferred in most patients, and that the choice between a mechanical and a tissue valve depends on age, health and lifestyle. Correct?
+39. "Repair is preferred in most patients", and the mechanical or tissue valve choice depends on age, health and lifestyle: correct?
     Answer:
 
 ### Aortic surgery
 
-41. Adults only, or do you also operate on the aorta in older children and young adults?
+40. Adults only, or also older children and young adults?
     Answer:
 
-42. Which hospital or hospitals are used for aortic surgery?
+41. Which hospitals are used for aortic surgery?
     Answer:
 
-43. Valve sparing root repair "where that is suitable": which conditions is it used for (for example Marfan syndrome, root aneurysm)?
+42. Valve sparing root repair "where suitable": for which conditions (for example Marfan syndrome, root aneurysm)?
     Answer:
 
-44. Do you offer open surgery only, or also stent (endovascular) treatment? The site says nothing now. We give no aneurysm size at which surgery is advised. Do you want a general statement?
+43. Open surgery only, or also stent (endovascular) treatment? The site says nothing now and gives no aneurysm size for surgery. Do you want a general statement?
     Answer:
 
 ### Children's heart surgery and hole in the heart
 
-45. Age range: newborns to teenagers? Adults with congenital defects?
+44. Age range: newborns to teenagers? Adults with congenital defects?
     Answer:
 
-46. Antenatal counselling: where does it happen, and is a referral needed?
+45. Antenatal counselling: where, and is a referral needed?
     Answer:
 
-47. "Complex heart defects": do you want any named as examples?
+46. Do you want any "complex heart defects" named as examples?
     Answer:
 
-48. Holes in the heart "are found only later in life": do you mean in adults too? The page says you repair them in children and adults.
+47. Holes in the heart "are found only later in life": do you mean adults too? The page says you repair them in children and adults.
     Answer:
 
-49. "Partial anomalous pulmonary venous drainage" appears in your list of operations. Do you want one plain sentence explaining it?
+48. Do you want one plain sentence explaining "partial anomalous pulmonary venous drainage"?
     Answer:
 
-50. Follow-up after children's surgery: is there a usual schedule you want described?
+49. Is there a usual follow-up schedule after children's surgery to describe?
     Answer:
 
 ### Lung and chest
 
-51. Which lung cancer or tumour operations do you do, and which only in some cases? The old site says "lung disease, including cancer, and tumours in the middle of the chest".
+50. Which lung cancer or tumour operations do you do, and which only in some cases? The old site says "lung disease, including cancer, and tumours in the middle of the chest".
     Answer:
 
-52. Which chest wall defects, in adults and in children? Do you want any named?
+51. Which chest wall defects, in adults and children? Name any?
     Answer:
 
-53. Windpipe operations in children: "we have operated on the windpipe". Is that a regular part of your work, and does the wording suit?
+52. "We have operated on the windpipe" in children: is it regular work, and does the wording suit?
     Answer:
 
-54. ECMO for lung failure: is "we care for patients with lung failure who need ECMO" right?
+53. "We care for patients with lung failure who need ECMO": right?
     Answer:
 
 ### Second opinions
 
-55. What do you review (reports, scans, the treatment plan)? Is it also done from records alone, without a visit? The draft assumes a visit.
+54. What do you review (reports, scans, the plan)? Can it be done from records alone? The draft assumes a visit.
     Answer:
 
-56. Medico-legal opinions: reports only, or court appearances too?
+55. Medico-legal opinions: reports only, or court appearances too?
     Answer:
 
-57. Is a referral letter needed for a second opinion? The draft says it is not.
+56. Is a referral letter needed for a second opinion? The draft says no.
     Answer:
 
 ### Your surgery journey and recovery
 
-58. "Not every condition needs an operation" and "you may ask for a second opinion at any point": happy with both?
+57. "Not every condition needs an operation" and "you may ask for a second opinion at any point": fine?
     Answer:
 
-59. Before surgery, what does the clinic arrange (date, admission, tests)?
+58. Before surgery, what does the clinic arrange (date, admission, tests)?
     Answer:
 
-60. Recovery: please check the wording on pain relief (a local anaesthetic or nerve block "may be used"), chest drains and temporary pacing wires, and the discharge summary.
+59. Recovery wording: pain relief (a local anaesthetic or nerve block "may be used"), chest drains, temporary pacing wires, the discharge summary. Correct?
     Answer:
 
-61. The warning signs list (fever, wound redness or fluid, worse breathlessness, racing heartbeat, leg swelling). Is it right, and who should patients call and when?
+60. Warning signs (fever, wound redness or fluid, worse breathlessness, racing heartbeat, leg swelling): right? Whom should patients call, and when?
     Answer:
 
-62. What rehabilitation do you offer after surgery (for example a cardiac rehabilitation programme)?
+61. What rehabilitation do you offer after surgery (for example a cardiac rehabilitation programme)?
     Answer:
 
 ### Before your visit: using AI and the internet
 
-63. Are you happy for the clinic to be seen encouraging patients to use AI tools to prepare, with the cautions given? Do you want patients to tell you which tools they used? Is the privacy advice right (no identity numbers or full records in public tools)?
+62. Are you happy for the clinic to encourage patients to prepare with AI tools, with the cautions given? Should patients tell you which tools they used? Is the privacy advice right (no identity numbers or full records in public tools)?
     Answer:
 
 ---
 
 ## Part 4: What we have not written
 
-The old website says nothing about the points below, so the drafts leave them out. Each is a decision for you.
+The old site is silent on these, so the drafts leave them out.
 
-64. For each condition page, do you want to add: symptoms, when surgery is advised, how long patients usually stay in hospital, usual recovery times, and risks? If yes, please give the information. For any outcome figure (survival, complication or success rates) we need the published source, because the advertising rules require it.
+63. For each condition page, do you want to add symptoms, when surgery is advised, usual hospital stay, recovery times and risks? If yes, please supply them. Any outcome figure (survival, complication or success rate) needs a published source.
     Answer:
 
-65. Do you want a plain-language comparison of recovery, pain and scarring between conventional and less invasive surgery? We cannot say one is better without your evidence, so we have said nothing.
+64. Do you want a plain comparison of recovery, pain and scarring between conventional and less invasive surgery? We cannot say one is better without your evidence, so we say nothing.
     Answer:
 
 ---
@@ -266,29 +259,29 @@ The old website says nothing about the points below, so the drafts leave them ou
 
 Best answered with Ms Manjit Kaur.
 
-66. ★ Does the clinic give a written cost estimate before surgery? When?
+65. ★ Does the clinic give a written cost estimate before surgery? When?
     Answer:
 
-67. Which hospitals does the clinic work with for billing? Does it bill insurers directly, or arrange Letters of Guarantee?
+66. Which hospitals does the clinic work with for billing? Does it bill insurers directly, or arrange Letters of Guarantee?
     Answer:
 
-68. ★ The insurer panel list on the draft article came from Akshar and has not been checked with each insurer: AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife. Is each correct today? One more name was left out because its exact name is unclear ("iXchange"). Who will keep the list up to date?
+67. ★ Is each insurer on our draft list correct today? AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife. (The list came from Akshar and is unchecked. "iXchange" was left out because its exact name is unclear.) Who keeps the list up to date?
     Answer:
 
-69. Does a patient need a referral letter for a first visit?
+68. Is a referral letter needed for a first visit?
     Answer:
 
-70. Do you want any fee published, such as the consultation fee? We would show exact prices only, never "from".
+69. Do you want any fee published, such as the consultation fee? We show exact prices only, never "from".
     Answer:
 
-71. The MediSave and insurance explanations are standard Singapore descriptions with no limits quoted. Are you content, or should the clinic add anything specific?
+70. The MediSave and insurance text is a standard Singapore description with no limits quoted. Content, or should the clinic add anything?
     Answer:
 
 ---
 
 ## Part 6: For Akshar and the clinic (not for Dr Sriram)
 
-- Emergency number: whose number is +65 6535 8833, and should the site say "call 995, or +65 6535 8833"? Your visit says 995, Home shows the other number.
+- Emergency number: whose is +65 6535 8833, and should the site say "call 995, or +65 6535 8833"? Your visit says 995, Home shows the other number.
 - Privacy page: who is the named contact for personal data questions, and should the Cloudflare analytics line stay?
 - The Google Business Profile address, for the site's hidden search data.
 - MOH's official banned-word list (Annex A): someone to compare it with ours in a normal browser.
@@ -298,7 +291,7 @@ Best answered with Ms Manjit Kaur.
 
 ## Appendix: your papers on PubMed
 
-Matched by title and your surname, and the co-authors agree with your CV. Please write yes or no in the last column. "PubMed" is the US National Library of Medicine's public index of medical papers.
+Matched by title and surname; the co-authors agree with your CV. Please write yes or no in the last column.
 
 | Paper (title as PubMed shows it) | Journal and year | PubMed number | Show? |
 |---|---|---|---|
@@ -315,7 +308,7 @@ Matched by title and your surname, and the co-authors agree with your CV. Please
 | "Why are the Saturations Dropping?" The Blalock-Taussig Shunt Revisited | J Cardiothorac Vasc Anesth 2016 | 26476683 | |
 | Constrictive pericarditis following correction of partial anomalous pulmonary venous drainage | World J Pediatr Congenit Heart Surg 2017 | 27647341 | |
 
-**On your CV but not found on PubMed (8).** Please send the full reference, or a link, for each one you want shown:
+**On your CV but not on PubMed.** Please send the full reference or a link for each one you want shown:
 - The stabilised ring retraction: a technique for cholecystectomy (Br J Surg 1987)
 - How to provide prophylaxis in cardiac surgery (Medicine International, 1989, invited review)
 - Cor triatriatum: clinical presentation of 18 cases (Asian Cardiovasc Thorac Ann 2001)
@@ -325,13 +318,13 @@ Matched by title and your surname, and the co-authors agree with your CV. Please
 - Radiation dose and image quality in paediatric cardiac CT (Pediatric Cardiology 2016)
 - Intercostal artery aneurysms: a rare presentation in Loeys-Dietz syndrome (Eur J Cardiothorac Surg 2017)
 
-Two CTSNet teaching videos (2016) and one paper "in preparation" (slide tracheoplasty) are also on your CV. They cannot be checked on PubMed.
+Two 2016 CTSNet videos and one paper "in preparation" (slide tracheoplasty) cannot be checked on PubMed.
 
 ---
 
 ## What happens next
 
-1. You answer the questions above (the ★ ones first).
+1. You answer the questions (the ★ ones first).
 2. We update the drafts and send them back marked as changed.
 3. You read each page on the private test site and tell us "approved" or what to fix.
 4. We add you as reviewer with the date, and Akshar approves publishing, one page at a time.
