@@ -77,6 +77,16 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### Website design review and fixes (12 December, Akshar: "fix rest also")
+- Review done on the local preview at phone (375px), tablet (768px) and desktop. No sideways scrolling, contrast passes, focus ring visible, page basics complete.
+- Emergency wording (Akshar's instruction): every page now says call 995 first. The number +65 6535 8833 is now described as the after-hours number for Dr Shankar's assistance (Contact, Your visit, home page band). Akshar said "call the number" without naming it, so I used the number already on the old site. Please confirm it is the right after-hours number.
+- Header: the full menu now shows from 992px wide (was 768px, where it wrapped onto two lines); the brand name no longer wraps.
+- Services page: shorter search placeholder (no longer cut off on phones), more compact disclaimer on phones, group buttons now say "Read the overview" while each condition keeps "Know more".
+- Home page: the four "What we treat" cards now link to the matching part of the Services page with their own labels (before, three said "Adult services" and went to the same place). Hours wording made consistent.
+- Article text column slightly narrower (about 68 characters per line, was 76). "Email us" and brand link now have a 44px tap area.
+- Not done: a sticky "On this page" list beside long articles on wide screens (the pill list at the top already does that job).
+- Tested: normal build 13 pages 0 errors; drafts build 90 pages 0 errors; checked in the browser at 375, 768 and desktop widths.
+
 ### Final batch of in-depth articles written: twelve articles, all 53 now drafted (12 December, Akshar: "Yes, final batch")
 - Hidden drafts, not published: `anomalous-left-coronary-artery-reimplantation`, `coronary-artery-fistula-repair`, `valvular-aortic-stenosis-repair`, `supravalvular-aortic-stenosis-repair`, `ebsteins-anomaly-repair`, `nikaidoh-procedure`, and the single-ventricle series: `single-ventricle-repair`, `blalock-taussig-shunt`, `norwood-procedure`, `sano-modification-of-the-norwood-procedure`, `damus-kaye-stansel-procedure`, `fontan-operation`. Every one of the 53 lookup items on the Services page now has an article.
 - Checked in the local browser: the Services page shows 53 Know more buttons, all different, all opening a page that loads. On the real build they stay hidden until each article is reviewed and published.

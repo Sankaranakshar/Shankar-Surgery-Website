@@ -21,7 +21,7 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
 <PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={intro} updated={d.updated} wide headings={jump} trail={[{ name: 'Services', path: '/services' }]}>
   <div class="svc-find" id="svc-find" hidden>
     <label for="svc-q">Find your condition or operation</label>
-    <input id="svc-q" type="search" placeholder="For example: valve, hole in the heart, aneurysm" autocomplete="off" enterkeyhint="search" />
+    <input id="svc-q" type="search" placeholder="For example: valve, aneurysm" autocomplete="off" enterkeyhint="search" />
     <p id="svc-count" class="svc-count" role="status" aria-live="polite" data-total={total}></p>
     <p id="svc-none" class="svc-none" hidden>Nothing matches that. Try a simpler word, or call us on <a href={`tel:${clinic.phone.replace(/\s/g, '')}`}>{clinic.phone}</a>.</p>
   </div>
@@ -37,17 +37,17 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
         {g.lines.map((l) => {
           const entries = serviceEntries[l.slug] ?? [];
           return (
-            <li class="svc-line" data-search={`${l.title} ${l.text}`.toLowerCase()}>
+            <li class="svc-line" id={`line-${l.slug}`} data-search={`${l.title} ${l.text}`.toLowerCase()}>
               <div class="svc-line-head">
                 <h3>{l.title}</h3>
                 <p>{l.text}</p>
                 {/* One "Know more" button per line: the article if there is a published one, otherwise the service page
                     (so a line with no article is still reachable). Never both. */}
                 {l.article && articles.has(l.article) ? (
-                  <div class="row-links"><KnowMore items={[l.article]} /></div>
+                  <div class="row-links"><KnowMore items={[{ slug: l.article, label: entries.length > 0 ? 'Read the overview' : 'Know more' }]} /></div>
                 ) : published.has(l.slug) ? (
                   <div class="row-links">
-                    <div class="know-more"><a class="btn btn-ghost" href={`/services/${l.slug}`} aria-label={`Know more: ${l.title}`}>Know more</a></div>
+                    <div class="know-more"><a class="btn btn-ghost" href={`/services/${l.slug}`} aria-label={`${entries.length > 0 ? 'Read the overview' : 'Know more'}: ${l.title}`}>{entries.length > 0 ? 'Read the overview' : 'Know more'}</a></div>
                   </div>
                 ) : null}
               </div>
