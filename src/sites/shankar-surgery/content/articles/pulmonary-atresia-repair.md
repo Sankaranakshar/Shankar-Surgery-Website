@@ -71,7 +71,7 @@ Operations are done under a general anaesthetic, so your child is asleep. A shun
 
 **After.** After the operation your child will be looked after in intensive care, where the heart, breathing and blood pressure are watched closely. Your team will explain the tubes and monitors, and you can usually stay close. Your team will tell you how long recovery usually takes, how to look after the wound, and when your child can go back to nursery, school and play.
 
-**Follow-up for life.** Your child will have regular check-ups with a heart doctor who treats conditions present from birth. Further operations or procedures are usual, for example to replace a tube that has been outgrown, or to widen narrowed lung arteries. Your team will tell you whether your child needs antibiotics before some dental work. This is usually advised for the first six months after a repair with patches, tubes or a new valve, and for longer in some children.
+**Follow-up for life.** Your child will have regular check-ups with a heart doctor who treats conditions present from birth. Further operations or procedures are usual, for example to replace a tube that has been outgrown, or to widen narrowed lung arteries. Your team will tell you whether your child needs antibiotics before some dental work. After a repair with a valved tube, a donor valve or a new valve, this is usually advised for life, because these can be infected more easily. Good tooth care matters.
 
 ## Risks
 

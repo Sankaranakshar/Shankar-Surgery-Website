@@ -70,7 +70,7 @@ The heart is then restarted and the chest is closed. Sometimes the chest is left
 
 **After.** After the operation your child will be looked after in intensive care, where the heart, breathing and blood pressure are watched closely. Your team will explain the tubes and monitors, and you can usually stay close. Your team will tell you how long recovery usually takes, how to look after the wound, and when your child can go back to nursery, school and play.
 
-**Follow-up for life.** The tunnel can become narrow, the tube between the heart and the lung arteries does not grow with the child and has to be replaced, and a valve can leak. Your child will have regular check-ups with a heart doctor who treats conditions present from birth, and further procedures may be needed. Your team will tell you whether your child needs antibiotics before some dental work. This is usually advised for the first six months after a repair with patches, tubes or a new valve, and for longer in some children.
+**Follow-up for life.** The tunnel can become narrow, the tube between the heart and the lung arteries does not grow with the child and has to be replaced, and a valve can leak. Your child will have regular check-ups with a heart doctor who treats conditions present from birth, and further procedures may be needed. Your team will tell you whether your child needs antibiotics before some dental work. After a repair with a valved tube, a donor valve or a new valve, this is usually advised for life, because these can be infected more easily. Good tooth care matters.
 
 ## Risks
 

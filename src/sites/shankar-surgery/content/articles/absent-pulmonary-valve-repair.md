@@ -72,7 +72,7 @@ The heart is then restarted and the chest is closed.
 
 **After.** After the operation your child will be looked after in intensive care, where the heart, breathing and blood pressure are watched closely. Your team will explain the tubes and monitors, and you can usually stay close. Your team will tell you how long recovery usually takes, how to look after the wound, and when your child can go back to nursery, school and play. Because the airways may be soft or narrowed, some babies need breathing support for longer, and noisy breathing and cough can continue for weeks or months, as the airways recover.
 
-**Follow-up for life.** Your child will have regular check-ups with a heart doctor who treats conditions present from birth. A valve placed in the pulmonary position can wear out or narrow, and some children need further operations. Airway problems are followed up by the children's lung team. Your team will tell you whether your child needs antibiotics before some dental work. This is usually advised for the first six months after a repair with patches, tubes or a new valve, and for longer in some children.
+**Follow-up for life.** Your child will have regular check-ups with a heart doctor who treats conditions present from birth. A valve placed in the pulmonary position can wear out or narrow, and some children need further operations. Airway problems are followed up by the children's lung team. Your team will tell you whether your child needs antibiotics before some dental work. After a repair with a valved tube, a donor valve or a new valve, this is usually advised for life, because these can be infected more easily. Good tooth care matters.
 
 ## Risks
 
