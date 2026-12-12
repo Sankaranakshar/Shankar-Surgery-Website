@@ -70,6 +70,13 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Article plan written: `ARTICLE-PLAN.md` (outline, rules, sources, pilot of 3, batches, 53 article addresses, option to merge to 45). No article has been written. Waiting for Akshar's yes on the pilot and on 53 or 45.
 - Tested: normal build 13 pages 0 errors 2 warnings (same two as before); drafts build 0 errors; local browser on the Services page.
 
+### Pilot of 3 in-depth articles written (12 December, Akshar: "Yes, pilot of 3")
+- Hidden drafts, not published: `mitral-valve-repair-or-replacement`, `tetralogy-of-fallot-repair`, `acute-type-1-aortic-dissection` (about 1,300 to 1,400 words each, fixed outline from ARTICLE-PLAN.md, disclaimer on each). Their Know more buttons appear in the local preview and on the private test site only; on the real site they stay hidden until Dr Sriram reviews and Akshar publishes.
+- Fact-check: a separate reader compared every statement with public pages (NHS, British Heart Foundation, MedlinePlus, CHOP, Seattle Children's, ACC summary of the 2022 aortic guideline). Pages that could not be opened (NHS aortic dissection and tetralogy, Great Ormond Street, Mayo, AHA, the 2020 and 2021 valve guidelines) mean some points rest on general medical knowledge; those are listed in each draft's note. Corrections applied: repair-or-replace nuance, tissue and mechanical valve blood thinners, warfarin and pregnancy, dental antibiotics, a plain "risk of death" in all three risks sections, development follow-up and knees-to-chest in the Fallot article, antibiotics to avoid and more risk factors in the dissection article.
+- Build errors found and fixed along the way: descriptions over 155 characters, a takeaway over 200, the banned words "best" and "greatest", and "specialist" in review.
+- Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
+- Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 

@@ -1,6 +1,6 @@
 # Plan: one in-depth article for each item on the Services page
 
-Prepared 12 December 2026. Nothing below has been written yet. This is the plan for Akshar to approve.
+Prepared 12 December 2026. Pilot of 3 written on 12 December 2026 (mitral valve, tetralogy of Fallot, acute type 1 aortic dissection), as hidden drafts awaiting review. The other 50 are not written yet.
 
 ## What is already done
 
@@ -140,5 +140,5 @@ Address of each article: `/patient-education/<address>`. "Covers" is what makes 
 
 ## What I need from Akshar
 
-1. Approval to start with the pilot of 3.
+1. Read the pilot and say what to change in the format.
 2. Whether to keep 53 or merge to 45.
