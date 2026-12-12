@@ -84,6 +84,9 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Services page: shorter search placeholder (no longer cut off on phones), more compact disclaimer on phones, group buttons now say "Read the overview" while each condition keeps "Know more".
 - Home page: the four "What we treat" cards now link to the matching part of the Services page with their own labels (before, three said "Adult services" and went to the same place). Hours wording made consistent.
 - Article text column slightly narrower (about 68 characters per line, was 76). "Email us" and brand link now have a 44px tap area.
+- Full sweep of all 90 pages (12 December): checked at phone width for page title and description, one heading 1, heading order, sideways scrolling, text contrast, image descriptions and every internal link (89 unique links, none broken). No failures. Also looked at on screen: About, Your visit, Contact, Services, Dr Sriram's profile, a service detail page, Terms, the 404 page and Search (tested on the built site: typing "valve" gives a result).
+- Fixed from the sweep: breadcrumb no longer breaks onto two lines on long page names, a gap between a Know more button and the next heading on About, and every arrow link now has a 44px tap area.
+- Seen but left alone: Dr Sriram's profile shows FAMS(Singapore) while the home page team card does not (FAMS decision still pending his certificate).
 - Not done: a sticky "On this page" list beside long articles on wide screens (the pill list at the top already does that job).
 - Tested: normal build 13 pages 0 errors; drafts build 90 pages 0 errors; checked in the browser at 375, 768 and desktop widths.
 

@@ -56,6 +56,8 @@ em.accent { font-style: normal; color: var(--accent); }
 .link-arrow { font-weight: 600; text-decoration: none; border-bottom: 1.5px solid var(--navy); padding-bottom: 2px; }
 .link-arrow::after { content: ' \2192'; }
 .link-arrow:hover { border-color: var(--accent); color: var(--accent); }
+.link-arrow { position: relative; }
+.link-arrow::before { content: ''; position: absolute; inset: -.75rem -.5rem; } /* a 44px tall tap area */
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin-top: 1.6rem; }
 
 /* ---- Header: a floating pill ---- */
@@ -171,8 +173,9 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .page-head h1 { font-size: clamp(1.9rem, 5.5vw, 2.8rem); margin: .5rem 0 .5rem; }
 .page-head .lead { margin: 0; color: var(--muted); max-width: 42rem; font-size: 1.1rem; }
 .crumbs { font-size: .85rem; color: var(--muted); }
-.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem .5rem; margin: 0; padding: 0; }
-.crumbs li + li::before { content: '/'; margin-right: .5rem; color: #8a9aa5; }
+.crumbs ol { list-style: none; display: block; margin: 0; padding: 0; line-height: 1.6; }
+.crumbs li { display: inline; }
+.crumbs li + li::before { content: '/'; margin: 0 .5rem; color: #8a9aa5; }
 .crumbs a { color: var(--muted); }
 .page-head + section { padding-top: 2.5rem; }
 .prose { max-width: 41rem; }
@@ -246,6 +249,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .svc-plan p { margin: 0; max-width: 36rem; color: var(--muted); }
 .svc-plan .btn { justify-self: start; }
 .know-more { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.1rem 0 0; }
+.prose > .know-more { margin-bottom: 1.75rem; }
 .phase { display: flex; flex-direction: column; }
 .phase .know-more { margin-top: auto; padding-top: 1.25rem; }
 
