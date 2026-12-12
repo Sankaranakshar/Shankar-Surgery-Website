@@ -19,10 +19,15 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 - **Singapore General Hospital:** Consultant from 1995, later Senior Consultant, until 2009.
 - **KK Women's and Children's Hospital:** the children's heart service began in 1997 and was fully running by 1998. You were Head from June 1998 to March 2009.
 - **National University Hospital:** Visiting Senior Consultant from April 2009 to December 2018, where you established the children's cardiothoracic service.
-- **National Heart Centre:** not shown. Your CV says the post ended in 2009 (see question 4).
+- **National Heart Centre:** not shown. The post ended in 2009 (confirmed by Akshar, 12 December).
 - **Teaching and committees:** National University of Singapore Clinical Teacher and Clinical Senior Lecturer, the Specialist Training Committee, and the Paediatric Subcommittee of the National Cardiac Care Committee.
 - **Cambodia and Vietnam:** one plain paragraph each from your CV, with no hospital name in Cambodia and no name for the surgeon you trained.
 - **Papers:** the 12 found on PubMed are shown (list at the end). The 8 we could not find are left out.
+- **Hospitals:** Gleneagles only on the first version of the site. Others (Mount Elizabeth, Mount Alvernia, Thomson) can be added later if needed.
+- **Languages:** English, Tamil and Hindi.
+- **Videos:** none added for now.
+- **Fees:** no fee details online.
+- **Dr Bhavani:** the site shows Gleneagles only, and that she is available on Saturdays.
 
 **Left out on purpose:** the 60-item procedure list (pages are written by condition instead), "over 1000 off-pump procedures" (no source), the "over the last 10 years" span for less invasive surgery (your CV gives no year), praise words from your biography ("excellent results", "vast experience", "expert"), your date of birth and school record, and awards.
 
@@ -43,34 +48,22 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 2. ★ **Three dates from the old site.** None is in your CVs, so we keep them off the new site unless you give proof (a record, paper or hospital letter). Do you want any of them? Bypass "on a beating heart, a technique we started in 1997" (your beating heart papers are dated 2000 to 2002). Valves "less invasive approach, a technique we started in 2015". Antenatal counselling "since 1987".
    Answer:
 
-3. ★ **Hospitals today.** The SMC register lists Shankar Surgery at Gleneagles as your primary place of practice. Besides Gleneagles, which do you operate at, and want named: Mount Elizabeth (your 2026 biography), Mount Alvernia, Thomson?
+3. **Antenatal counselling.** Where does it happen, and is a referral needed?
    Answer:
 
-4. **National Heart Centre.** Your 2026 biography says you are "also a Senior Consultant" there, but your CV says the post ended in 2009. Is it current?
+4. **Valve surgery and heart rhythm.** Which rhythm problem do you treat during a valve operation, and how? One plain sentence.
    Answer:
 
-5. **Languages** you speak with patients.
+5. **Lung cancer.** Which lung cancer or tumour operations do you do, and which only in some cases?
    Answer:
 
-6. **Videos.** Which YouTube videos suit patients? Flag any showing surgery so we can add a warning.
+6. **Second opinions.** What do you review (reports, scans, plan)? Can it be done from records alone? For medico-legal opinions: reports only, or court appearances too?
    Answer:
 
-7. **Antenatal counselling.** Where does it happen, and is a referral needed?
-   Answer:
-
-8. **Valve surgery and heart rhythm.** Which rhythm problem do you treat during a valve operation, and how? One plain sentence.
-   Answer:
-
-9. **Lung cancer.** Which lung cancer or tumour operations do you do, and which only in some cases?
-   Answer:
-
-10. **Second opinions.** What do you review (reports, scans, plan)? Can it be done from records alone? For medico-legal opinions: reports only, or court appearances too?
-   Answer:
-
-11. **Rehabilitation.** What do you offer after surgery (for example a cardiac rehabilitation programme)?
+7. **Rehabilitation.** What do you offer after surgery (for example a cardiac rehabilitation programme)?
     Answer:
 
-12. **Missing information.** Can you supply symptoms, when surgery is advised, usual hospital stay, recovery times and risks for each condition page? Any outcome figure (survival, complication or success rate) needs a published source.
+8. **Missing information.** Can you supply symptoms, when surgery is advised, usual hospital stay, recovery times and risks for each condition page? Any outcome figure (survival, complication or success rate) needs a published source.
     Answer:
 
 ---
@@ -81,30 +74,24 @@ You may prefer to pass these on.
 
 **Dr Bhavani Sriram** (her page stays hidden until these are settled)
 
-13. Her role at Shankar Surgery, in one line.
+9. Her role at Shankar Surgery, in one line.
     Answer:
 
-14. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
+10. Where and when she trained and worked in paediatrics and neonatology, her focus, and any papers or talks to list.
     Answer:
 
-15. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
+11. **Down's syndrome clinic.** We say she established one at KKH. KKH's clinic is co-led by other doctors, and a 2018 article about her founding role concerns the MINDS clinic. What is the correct wording? Are "one of the founders" (Straits Times, 2018) and "leads the clinic" (MINDS, 2025) right?
     Answer:
 
-16. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
-    Answer:
-
-17. We do not show where she works now. Still her wish?
+12. The Healthcare Humanity Award (Selflessness): year, organiser, and does she want it shown?
     Answer:
 
 **Dr Darren Lee**
 
-18. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
+13. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
     Answer:
 
 **Ms Manjit Kaur**
-
-19. Languages she speaks.
-    Answer:
 
 ---
 
@@ -112,22 +99,19 @@ You may prefer to pass these on.
 
 Best answered with Ms Manjit Kaur.
 
-20. ★ Does the clinic give a written cost estimate before surgery? When?
+14. ★ Does the clinic give a written cost estimate before surgery? When?
     Answer:
 
-21. Which hospitals does the clinic work with for billing? Does it bill insurers directly, or arrange Letters of Guarantee?
+15. Which hospitals does the clinic work with for billing? Does it bill insurers directly, or arrange Letters of Guarantee?
     Answer:
 
-22. ★ Is each insurer on our draft list correct today? AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife. ("iXchange" was left out because its exact name is unclear.) Who keeps the list up to date?
+16. ★ Is each insurer on our draft list correct today? AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton, Singlife. ("iXchange" was left out because its exact name is unclear.) Who keeps the list up to date?
     Answer:
 
-23. Is a referral letter needed for a first visit, and for a second opinion? Our draft says it is not needed.
+17. Is a referral letter needed for a first visit, and for a second opinion? Our draft says it is not needed.
     Answer:
 
-24. Before surgery, what does the clinic arrange (date, admission, tests)?
-    Answer:
-
-25. Do you want any fee published, such as the consultation fee? We show exact prices only, never "from".
+18. Before surgery, what does the clinic arrange (date, admission, tests)?
     Answer:
 
 ---

@@ -32,6 +32,7 @@ This is the longer account of [Dr Sriram Shankar](/dr-sriram-shankar), Cardiotho
 - **Singapore Medical Council registration number:** M05282E
 - **Fully registered in Singapore** since 17 September 1990.
 - **Register of Specialists:** Cardiothoracic Surgery, since 9 November 1998.
+- **Languages:** English, Tamil and Hindi.
 - **MBBS** (University of Madras, India), 1983: medical degree.
 - **FRCS (England)**, 1987: Fellow of the Royal College of Surgeons of England.
 

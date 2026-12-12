@@ -20,6 +20,10 @@ Two CVs (December 2018 and July 2024, identical text), a 2026 biography with a l
 - Dr Sriram is **not** listed. Akshar says he is FAMS registered; his CV says FAMS 1995. I searched the directory by name: "Shankar" returned 3 records (Asokkumar Ravishankar, Diddapur Ravishankar Krishnamurthy, Shankar E Uma), none him, and "Sriram" returned only Dr Bhavani. An address search failed with a server error, so it was not completed. The directory has 3,847 records and may not include every fellow. Not verified either way. His FAMS stays on the existing pages (Akshar, 12 December) until he confirms; it is not on the hidden draft. Question 1 now also asks for the certificate or the name the Academy has him under.
 - Dr Bhavani's draft note (dr-bhavani-sriram.md) now says her FAMS is confirmed.
 
+### Akshar's answers to the questions (12 December)
+- Hospitals: Gleneagles only on the first version; others later if needed. National Heart Centre: not current (not shown). Languages: Dr Sriram English, Tamil, Hindi (added to the hidden profile draft); Ms Kaur English, Malay, Hindi, Punjabi, Bahasa (not yet on any page; "Malay" and "Bahasa" may be the same language, to check before use). Videos: none for now. Fees: no fee details online. Dr Bhavani: show Gleneagles only, and that she is available on Saturdays (a "See Dr Bhavani" section was added to her hidden draft; the clinic's published Saturday hours are 9:00am to 12:30pm, but the page says only "Saturdays").
+- The list for Dr Sriram is now 18 questions (4 starred), down from 25. The 5 fee and booking questions are for Ms Manjit Kaur; Akshar said he can answer them himself.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 
