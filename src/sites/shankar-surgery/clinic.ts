@@ -15,6 +15,7 @@ export interface Doctor {
   titleConfirmed: boolean; // false: the title is NOT shown on the website yet
   photo?: string; // file name inside this site's assets folder
   focus?: string; // where the face is in the photo, for cropping (CSS object-position), for example '70% 40%'
+  languages?: string[]; // languages spoken with patients; given to search engines in the hidden data
   sameAs?: string[]; // the doctor's own public profiles
   searchOnlySameAs?: string[]; // more public profiles, given to search engines in the hidden data only, NEVER shown to visitors
   bio: string[]; // short biography, one string per paragraph (becomes a Markdown profile page in Phase B)
@@ -72,6 +73,7 @@ export const clinic = {
       qualifications: 'MBBS, FRCS(Eng), FAMS(Singapore)',
       title: 'Cardiothoracic Surgeon',
       titleConfirmed: true,
+      languages: ['English', 'Tamil', 'Hindi'],
       photo: 'dr-sriram-shankar.jpg',
       focus: '72% 38%',
       bio: [
@@ -125,7 +127,7 @@ export const clinic = {
       photo: 'ms-manjit-kaur.jpg',
       focus: '75% 55%',
       bio: [
-        'Ms Kaur graduated in nursing in Singapore and has cared for patients with cardiovascular diseases for over 28 years, including children with heart disease. She offers nursing and financial counselling to patients, speaks several languages and supports patients both in and out of hospital.',
+        'Ms Kaur graduated in nursing in Singapore and has cared for patients with cardiovascular diseases for over 28 years, including children with heart disease. She offers nursing counselling and counselling on the costs of surgery, speaks English, Malay, Hindi, Punjabi and Bahasa, and supports patients both in and out of hospital.',
       ],
     },
   ],

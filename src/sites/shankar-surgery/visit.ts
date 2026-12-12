@@ -7,7 +7,7 @@ export const visit = {
       id: 'booking',
       n: 'Step 1',
       title: 'Booking',
-      text: 'Book online, or call or email the clinic. You can add remarks when you book online. This website has no form of its own, so no health details pass through it.',
+      text: 'Book online, or call or email the clinic. You do not need a letter from another doctor. You can add remarks when you book online. This website has no form of its own, so no health details pass through it.',
     },
     {
       id: 'what-to-bring',
@@ -29,7 +29,7 @@ export const visit = {
   fees: {
     id: 'fees-medisave-and-insurance',
     title: 'Fees, MediSave and insurance',
-    text: 'Please call or email us before your visit. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers financial counselling. Dr Sriram Shankar is on the panel of AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer.',
+    text: 'Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers counselling, where she walks you through all the costs of your surgery. Dr Sriram Shankar is on the panel of AIA, Prudential, AXA, Aviva, Alliance Medinet, Parkway Shenton and Singlife. Please check with your insurer. If you would like more information, call or email us.',
     more: 'paying-for-surgery-fees-medisave-and-insurance',
   },
   emergency: {

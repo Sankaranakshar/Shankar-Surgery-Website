@@ -4,10 +4,12 @@ description: Surgery for aortic aneurysm of the chest and abdomen, valve sparing
 heading: Aortic aneurysm and aortic surgery
 intro: Surgery for the aorta, the main blood vessel from the heart to the body, in adults.
 author: Dr Sriram Shankar
-updated: 2026-12-08
+updated: 2026-12-12
 order: 1
 draft: true
 ---
+
+<!-- Operations: the names come from Dr Sriram's 2026 biography (Dr Sriram Shankar 2026.docx), repeats merged. NOT yet confirmed by him: see question 8 in QUESTIONS-FOR-DR-SRIRAM.md. Remove any he does not perform before this page is published. -->
 
 ## What we treat
 
@@ -16,6 +18,10 @@ Aortic aneurysm in the chest (thoracic aorta) and in the abdomen (abdominal aort
 ## Aortic root repair that keeps your own valve
 
 In valve sparing aortic root repair, the enlarged part of the aorta next to the heart is repaired and your own aortic valve is kept, where that is suitable.
+
+## Aortic dissection and Marfan syndrome
+
+Surgery for acute type 1 aortic dissection, and Marfan syndrome repair.
 
 ## Repeat (redo) aortic surgery
 

@@ -25,7 +25,7 @@ draft: true
 
 <!--
 DRAFT for Dr Sriram to check (not part of the website text). Delete this note when he has reviewed the page.
-1. Split out of the earlier combined article on 10 Dec 2026. "Over the last 10 years we have developed less invasive techniques for many operations, in adults and in children" is the sentence already on the About page.
+1. Split out of the earlier combined article on 10 Dec 2026. The sentence "We have developed less invasive techniques for many operations, in adults and in children" is the About page sentence without "Over the last 10 years": no CV gives a year, so the span was removed on 12 Dec 2026.
 2. Less invasive access "at the side of the chest, near the armpit, between the ribs": from the old Services page. Confirm the wording, and whether it is the same for adults and children.
 3. The example operations (holes in the heart, some valve operations) come from the old Services page list. Confirm which operations he wants named, if any.
 4. The two detailed sections (how it is done in adults and in children, and the lists of operations) are the old Services page text, word for word. They are technical. Dr Sriram should confirm them and say whether a plain-language version is wanted.
@@ -33,7 +33,7 @@ DRAFT for Dr Sriram to check (not part of the website text). Delete this note wh
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top.
 -->
 
-Over the last 10 years we have developed less invasive techniques for many operations, in adults and in children.
+We have developed less invasive techniques for many operations, in adults and in children.
 
 ## What less invasive surgery is
 

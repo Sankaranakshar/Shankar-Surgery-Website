@@ -1,20 +1,31 @@
 ---
-// Services overview. Heading and intro come from content/pages/services.md; the list is in
-// src/sites/<site>/services-overview.ts. A line links to its page only when that page is published.
+// Services lookup. Heading and intro come from content/pages/services.md; the groups and lines are in
+// src/sites/<site>/services-overview.ts and the conditions and operations under each line are in services-entries.ts. A line links to its page only when that page is published.
 import { getEntry } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
 import { live } from '../lib/content';
 import KnowMore from '../components/KnowMore.astro';
+import Disclaimer from '../components/Disclaimer.astro';
 import { serviceGroups } from '../sites/shankar-surgery/services-overview';
+import { serviceEntries } from '../sites/shankar-surgery/services-entries';
+import { clinic } from '../site';
 const entry = (await getEntry('pages', 'services'))!;
 const d = entry.data;
 const published = new Set((await live('services')).map((e) => e.id));
 const articles = new Set((await live('articles')).map((e) => e.id)); // Know more buttons show only for published articles
 // Only invite people to open a condition once at least one condition page is published.
-const intro = published.size ? `${d.intro} Choose a condition to read more.` : d.intro;
+const intro = d.intro;
+const total = Object.values(serviceEntries).reduce((n, a) => n + a.length, 0);
 const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.replace(/^For /, '').replace(/^./, (c) => c.toUpperCase()) }));
 ---
 <PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={intro} updated={d.updated} wide headings={jump} trail={[{ name: 'Services', path: '/services' }]}>
+  <div class="svc-find" id="svc-find" hidden>
+    <label for="svc-q">Find your condition or operation</label>
+    <input id="svc-q" type="search" placeholder="For example: valve, hole in the heart, aneurysm" autocomplete="off" enterkeyhint="search" />
+    <p id="svc-count" class="svc-count" role="status" aria-live="polite" data-total={total}></p>
+    <p id="svc-none" class="svc-none" hidden>Nothing matches that. Try a simpler word, or call us on <a href={`tel:${clinic.phone.replace(/\s/g, '')}`}>{clinic.phone}</a>.</p>
+  </div>
+  <Disclaimer class="svc-disclaimer" />
   {serviceGroups.map((g) => (
     <section class="svc-group" aria-labelledby={g.id}>
       <div class="svc-head">
@@ -22,24 +33,43 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
         <h2 id={g.id}>{g.heading}</h2>
         <p class="svc-blurb">{g.blurb}</p>
       </div>
-      <ul class="rows">
-        {g.lines.map((l) => (
-          <li>
-            <div class="row">
-              <h3>{l.title}</h3>
-              <p>{l.text}</p>
-              {/* One "Know more" button per line: the article if there is a published one, otherwise the service page
-                  (so a line with no article is still reachable). Never both. */}
-              {l.article && articles.has(l.article) ? (
-                <div class="row-links"><KnowMore items={[l.article]} /></div>
-              ) : published.has(l.slug) ? (
-                <div class="row-links">
-                  <div class="know-more"><a class="btn btn-ghost" href={`/services/${l.slug}`} aria-label={`Know more: ${l.title}`}>Know more</a></div>
-                </div>
-              ) : null}
-            </div>
-          </li>
-        ))}
+      <ul class="svc-lines">
+        {g.lines.map((l) => {
+          const entries = serviceEntries[l.slug] ?? [];
+          return (
+            <li class="svc-line" data-search={`${l.title} ${l.text}`.toLowerCase()}>
+              <div class="svc-line-head">
+                <h3>{l.title}</h3>
+                <p>{l.text}</p>
+                {/* One "Know more" button per line: the article if there is a published one, otherwise the service page
+                    (so a line with no article is still reachable). Never both. */}
+                {l.article && articles.has(l.article) ? (
+                  <div class="row-links"><KnowMore items={[l.article]} /></div>
+                ) : published.has(l.slug) ? (
+                  <div class="row-links">
+                    <div class="know-more"><a class="btn btn-ghost" href={`/services/${l.slug}`} aria-label={`Know more: ${l.title}`}>Know more</a></div>
+                  </div>
+                ) : null}
+              </div>
+              {entries.length > 0 && (
+                <ul class="entries">
+                  {entries.map((e) => (
+                    <li class="entry" data-search={`${e.name} ${e.what} ${e.done} ${e.also ?? ''}`.toLowerCase()}>
+                      <details>
+                        <summary>{e.name}</summary>
+                        <div class="entry-body">
+                          <p><strong>What it is.</strong> {e.what}</p>
+                          <p><strong>What is done.</strong> {e.done}</p>
+                          <KnowMore items={[{ slug: e.slug, label: 'Know more' }]} />
+                        </div>
+                      </details>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          );
+        })}
       </ul>
     </section>
   ))}
@@ -51,3 +81,45 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
     <a class="btn btn-primary" href="/about#our-algorithm-of-care">See our Algorithm of Care</a>
   </aside>
 </PageLayout>
+
+<script is:inline>
+  // Find-as-you-type for the conditions and operations. Without JavaScript the box stays hidden and every entry stays visible.
+  (function () {
+    var box = document.getElementById('svc-find'), q = document.getElementById('svc-q');
+    if (!box || !q) return;
+    box.hidden = false;
+    var count = document.getElementById('svc-count'), none = document.getElementById('svc-none');
+    var total = Number(count.getAttribute('data-total')) || 0;
+    var groups = Array.prototype.slice.call(document.querySelectorAll('.svc-group'));
+    function run() {
+      var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), searching = words.length > 0, shown = 0;
+      function has(text) { return words.every(function (w) { return text.indexOf(w) !== -1; }); }
+      groups.forEach(function (g) {
+        var groupShown = false;
+        Array.prototype.forEach.call(g.querySelectorAll('.svc-line'), function (line) {
+          var lineHit = searching && has(line.getAttribute('data-search') || ''), lineShown = false;
+          var entries = line.querySelectorAll('.entry');
+          Array.prototype.forEach.call(entries, function (en) {
+            var hit = !searching || lineHit || has(en.getAttribute('data-search') || '');
+            en.hidden = !hit;
+            en.setAttribute('data-hit', hit ? '1' : '');
+            if (hit) { lineShown = true; shown++; }
+          });
+          if (!entries.length) { lineShown = !searching || lineHit; if (searching && lineHit) shown++; }
+          line.hidden = !lineShown;
+          if (lineShown) groupShown = true;
+        });
+        g.hidden = !groupShown;
+      });
+      // With only a few matches, open them so the answer is already on screen.
+      Array.prototype.forEach.call(document.querySelectorAll('.entry'), function (en) {
+        var d = en.querySelector('details');
+        if (d) d.open = searching && shown <= 6 && en.getAttribute('data-hit') === '1';
+      });
+      count.textContent = searching ? (shown === 1 ? '1 match' : shown + ' matches') : 'Showing all ' + total + ' conditions and operations. Select one to read about it.';
+      none.hidden = !(searching && shown === 0);
+    }
+    q.addEventListener('input', run);
+    run();
+  })();
+</script>

@@ -9,4 +9,4 @@ order: 1
 
 ## Conventional and less invasive surgery
 
-We use both conventional and less invasive surgery. Over the last 10 years we have developed less invasive techniques for many operations, in adults and in children.
+We use both conventional and less invasive surgery. We have developed less invasive techniques for many operations, in adults and in children.

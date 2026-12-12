@@ -6,6 +6,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Visit from '../components/Visit.astro';
 import { clinic } from '../site';
 import { webPageNode, doctorNode } from '../lib/schema';
+import Disclaimer from '../components/Disclaimer.astro';
 
 interface Props {
   title: string; description: string; path: string; heading: string; intro?: string;
@@ -55,9 +56,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
           Written by <a href="/about">{medical.author}</a>{author && author.title ? `, ${author.title}` : ''}. Reviewed by {medical.reviewer}. Last reviewed: <time datetime={medical.reviewed.toISOString().slice(0, 10)}>{fmt(medical.reviewed)}</time>.
         </p>
       )}
-      {medical && (
-        <p class="notice prose">This information is for education only. It is not a substitute for professional medical advice. Always seek the guidance of your healthcare provider for any medical concern.</p>
-      )}
+      {medical && <Disclaimer class="prose" />}
     </div>
   </section>
   {!hideVisit && <Visit />}
