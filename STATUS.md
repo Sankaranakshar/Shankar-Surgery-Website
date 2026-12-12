@@ -1,5 +1,32 @@
 # Shankar Surgery website: status
 
+## 12 December 2026: Dr Sriram's CVs read, questions list updated, longer profile drafted (branch claude/doctor-page-from-cvs, not pushed)
+
+### Why
+The clinic sent a zip of Dr Sriram's CVs (six files). Akshar asked what they answer, then said: update the questions list and the doctor page draft, use the SMC number, include Cambodia and Vietnam, skip the awards, check his papers on PubMed, do not push yet. Pull request 10 was already merged before this work; the new branch starts from main.
+
+### What was in the zip
+Two CVs (December 2018 and July 2024, identical text), a 2026 biography with a list of about 60 procedures, a postings table, a work history with committees, and an undated draft letter to the Malaysian Medical Council (nothing taken from it). The files are not in the project and nothing from them was committed except the facts used. His date of birth, marital status, school record and the personal details in the files were not used.
+
+### What changed
+- **Questions list** (QUESTIONS-FOR-DR-SRIRAM.md): Part 1 rewritten from the CVs, now 19 questions. Questions went from 63 to 71 in total and every later number moved. New ones: SMC number check, hospitals now (Gleneagles, Mount Elizabeth), the National Heart Centre role, Gleneagles start year (2003 or 2009), Singapore General Hospital dates, the wording for KKH and NUH, Cambodia and Vietnam, teaching and committees, the "over 1000 off-pump" number, the procedure list (a tick sheet is offered), publications. A new appendix is a table of 12 papers found on PubMed with a "Show?" column, plus the 8 not found. The CVs did not settle the three dates "1997 beating heart", "2015 valve technique" and "1987 antenatal counselling"; the questions now say so. Awards are not asked about (Akshar: skip).
+- **New hidden draft page** src/sites/shankar-surgery/content/pages/dr-sriram-shankar-full-profile.md (draft: true, so it is not in the real build or sitemap): SMC number M05282E, qualifications with years (MBBS 1981, FRCS 1987, FAMS 1995), training, posts at Singapore General Hospital, KKH and NUH, teaching and committees, Cambodia and Vietnam (no name for the surgeon trained in Cambodia), and 12 PubMed-verified papers with links. A note at the top lists what was left out and why.
+- Deliberately left out of the page: start or end dates for Gleneagles, Singapore General Hospital and the National Heart Centre (the files disagree); Mount Elizabeth and the National Heart Centre as current posts (2026 biography only; the 2024 CV lists him there only as a visiting consultant until 2009); the 1997, 2015 and "over 1000" claims; the procedure list; praise wording ("excellent results", "vast experience", "expert") which the advertising rules do not allow.
+- Not changed: Dr Sriram's existing profile page (dr-sriram-shankar.md) and clinic.ts. They would be edited only after he answers.
+
+### How the papers were checked
+Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
+
+### Tested
+- Normal build: 12 pages, 0 errors, 0 warnings (the new page is not built, as intended).
+- Drafts build: 37 pages, 0 errors, 29 warnings (25 "draft page was built" plus 4 to review: the 3 old ones, and "Specialist Training Committee" in the new page, which is the committee's real name, so a false alarm).
+- Local browser (dev server, port 4330): the page shows the DRAFT banner, 6 section headings, 12 PubMed links, no sideways scroll, and the HTML note is present in the source. Not tested at other screen widths. Not checked on the Cloudflare test site (not pushed).
+
+### Still open
+- SMC number M05282E is from the CV ("MCR 05282 E") and the AIA listing; check it on the SMC register.
+- Everything in Part 1 of the questions list needs Dr Sriram. A Word version of the list has not been made yet.
+- The draft page's internal note must be removed when its content is merged into his real profile page.
+
 ## 10 December 2026: article "Key takeaways" and "Next step" blocks, wider word check (branch claude/article-structure-and-word-audit, for Akshar to review)
 
 ### Why
@@ -20,7 +47,7 @@ Akshar chose "safe structure first" from a list of content ideas. This step adds
 - New file QUESTIONS-FOR-DR-SRIRAM.md at the top of the project: 63 numbered questions with an "Answer:" line each, in plain language, six parts: about Dr Sriram (title, dates, hospitals, languages, publications, videos), his colleagues (Dr Bhavani, Dr Darren Lee, Ms Kaur), the clinical pages, what is deliberately not written yet, fees and insurance (for Ms Manjit), and a short list for Akshar and the clinic. Questions needed before the first pages can go live are marked with a star.
 - It gathers every open question from: SEO-AUDIT.md section 7, DRAFT-NOTES.md, the hidden draft note at the top of each article, clinic.ts and the earlier STATUS entries. Those sources are unchanged and still valid. Nothing was invented: each question traces to a note or a rule already in the project.
 - Not verified: I did not check the answers to any question (the SMC register, hospital listings, insurer panels). One question (the Ms Kaur praise lines) refers to wording that is only on the old live Webflow site, not the new site.
-- Plain markdown, so Dr Sriram cannot open it comfortably as it is; a Word version is the sensible way to send it. Committed locally on the same branch as pull request 10; not pushed.
+- Plain markdown, so Dr Sriram cannot open it comfortably as it is; a Word version is the sensible way to send it. It was left out of pull request 10 and later carried to the branch claude/doctor-page-from-cvs (see the 12 December entry); updated there to 71 questions.
 
 ### Two missing articles added, every Services card now has one (Akshar's request, 10 December)
 - New draft articles in the "Conditions we treat" group: **Hole in the heart: ASD and VSD** (file hole-in-the-heart-asd-and-vsd.md) and **Lung and chest conditions in children** (file lung-and-chest-conditions-in-children.md). They fill the two cards that had no article ("Hole in the heart", "Lung and chest in children"; the second had no link at all).
