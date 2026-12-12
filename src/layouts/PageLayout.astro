@@ -20,9 +20,10 @@ interface Props {
   headings?: { depth: number; slug: string; text: string }[];
   wide?: boolean;
   hideVisit?: boolean;
+  ownDisclaimer?: boolean; // the page shows the notice itself
   sideToc?: boolean; // long pages: on wide screens the contents list sits beside the text, and follows your place
 }
-const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, sideToc = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
+const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, sideToc = false, ownDisclaimer = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
 const jump = headings.filter((h) => h.depth === 2);
 const toc = sideToc && jump.length >= 3;
 const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
@@ -34,7 +35,7 @@ const nodes = [
 ];
 const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={title} description={description} path={path} trail={trail} nodes={nodes}>
+<Base title={title} description={description} path={path} trail={trail} nodes={nodes} disclaimer={!medical && !ownDisclaimer && path !== '/terms'}>
   {draft && <p class="draft-banner" role="note"><strong>DRAFT.</strong> Not published. This page is shown only for review, on the private test site and in the local preview, until the doctor concerned has reviewed it. It will not appear on the real website until it is published.</p>}
   <div class="page-head">
     <div class="wrap">

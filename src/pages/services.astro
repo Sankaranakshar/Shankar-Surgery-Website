@@ -18,7 +18,7 @@ const intro = d.intro;
 const total = Object.values(serviceEntries).reduce((n, a) => n + a.length, 0);
 const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.replace(/^For /, '').replace(/^./, (c) => c.toUpperCase()) }));
 ---
-<PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={intro} updated={d.updated} wide headings={jump} trail={[{ name: 'Services', path: '/services' }]}>
+<PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={intro} updated={d.updated} wide ownDisclaimer headings={jump} trail={[{ name: 'Services', path: '/services' }]}>
   <div class="svc-find" id="svc-find" hidden>
     <label for="svc-q">Find your condition or operation</label>
     <input id="svc-q" type="search" placeholder="For example: valve, aneurysm" autocomplete="off" enterkeyhint="search" />

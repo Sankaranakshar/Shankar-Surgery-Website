@@ -15,7 +15,7 @@ const start = articles.find((a) => a.id === startHere);
 const groups = topics.map((t) => ({ ...t, items: articles.filter((a) => a.data.topic === t.id) })).filter((g) => g.items.length > 0);
 const jump = groups.map((g) => ({ depth: 2, slug: g.id, text: g.heading }));
 ---
-<PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide headings={jump} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
+<PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide ownDisclaimer headings={jump} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
   <SearchBox />
   {start && (
     <section class="pe-start" aria-labelledby="pe-start-h">

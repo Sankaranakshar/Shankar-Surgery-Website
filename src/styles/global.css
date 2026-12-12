@@ -286,6 +286,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .byline { font-size: .92rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1rem; }
 .notice { background: var(--tint); border-radius: var(--radius); padding: 1rem 1.25rem; font-size: .95rem; color: var(--muted); margin: 2rem 0; }
 .notice > :last-child { margin-bottom: 0; }
+.site-disclaimer { max-width: 44rem; margin: 2rem 0 2.5rem; }
 .jump { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
 .jump a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: .9rem; text-decoration: none; background: #fff; border-radius: var(--pill); padding: 0 1.1rem; }
 .jump a:hover { background: var(--navy); color: #fff; }

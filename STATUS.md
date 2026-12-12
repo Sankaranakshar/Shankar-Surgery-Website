@@ -77,6 +77,12 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### General-information notice on every page (13 December, Akshar: "add disclaimer to all pages")
+- Before: the footer on every page already had one small grey line, and the full notice box showed only on articles, service pages, Services and Patient education.
+- Now: the full notice box also shows at the bottom of every other page (home, About, Contact, Your visit, both doctor profiles, Privacy, Search). It says "This website explains..." on those pages and "This page explains..." on the medical pages. Not added to Terms (it is the full disclaimer itself) or the 404 page.
+- Tested: normal build 13 pages 0 errors; drafts build 90 pages 0 errors; checked 17 pages in the browser: exactly one notice on each, none on Terms and 404.
+- Not every page got the new design: only the home page opening and the article contents list changed visually. The review fixes (header, breadcrumbs, tap areas, emergency wording) apply to all pages.
+
 ### Design polish: home page opening and article contents list (13 December, Akshar approved the samples)
 - Home page opening: the small all-capitals label and the pale-blue phrase are gone, the headline is one colour and larger, and the three grey boxes under the hero are now one calm row with thin dividers (address, hours, phone and email). Akshar asked for NO "open now" status line, so there is none. Opening hours are shown in the row under the hero.
 - Long articles on wide screens (about 1150px and up): the contents list now sits beside the text and highlights the section you are reading. On phones and tablets nothing changes (the pill list stays at the top). It applies to the 53 article pages only, through one shared template setting.
