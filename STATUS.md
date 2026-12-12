@@ -46,6 +46,7 @@ Changed on the website:
 - Ms Kaur's bio: languages now English, Malay, Hindi, Punjabi and Bahasa. Dr Sriram's languages also go into the hidden search data.
 - Your visit (Booking step) and the second opinion article: no letter from another doctor is needed.
 - Costs wording: "If you would like more information, call or email us" replaces "Please call or email us before your visit" in the costs and journey articles.
+- Services: the live Services page is only the overview list and nothing from the day's information touches it. One hidden draft changed: the second opinion service page now says no letter from your doctor is needed.
 Not changed: FAMS on the existing pages (waits for Dr Sriram's certificate); Dr Bhavani and Dr Darren Lee titles; "1997" and "2015" claims in the service drafts.
 Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "specialist" for review; it comes from the SMC register wording); drafts build 37 pages, 0 errors; local browser checked all changed pages, no sideways scroll.
 

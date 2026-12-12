@@ -11,7 +11,7 @@ draft: true
 
 ## Second opinion
 
-We review your reports, scans and treatment plan and give an independent second opinion. See [Your visit](/your-visit) for what to bring.
+We review your reports, scans and treatment plan and give an independent second opinion. You do not need a letter from your doctor. See [Your visit](/your-visit) for what to bring.
 
 ## Medico-legal opinions
 
