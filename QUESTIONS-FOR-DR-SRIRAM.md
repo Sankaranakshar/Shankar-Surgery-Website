@@ -24,7 +24,7 @@ The new site has 8 service pages and 15 articles written as **drafts**, plus a l
 - **Cambodia and Vietnam:** one plain paragraph each from your CV, with no hospital name in Cambodia and no name for the surgeon you trained.
 - **Papers:** the 12 found on PubMed are shown (list at the end). The 8 we could not find are left out.
 - **Hospitals:** Gleneagles only on the first version of the site. Others (Mount Elizabeth, Mount Alvernia, Thomson) can be added later if needed.
-- **Languages:** English, Tamil and Hindi.
+- **Languages:** you speak English, Tamil and Hindi. Ms Manjit Kaur speaks English, Malay, Hindi, Punjabi and Bahasa.
 - **Videos:** none added for now.
 - **Fees:** no fee details online.
 - **Dr Bhavani:** the site shows Gleneagles only, and that she is available on Saturdays.
@@ -90,8 +90,6 @@ You may prefer to pass these on.
 
 12. One plain line about his work for patients (we only have his qualifications and the vein harvesting programme).
     Answer:
-
-**Ms Manjit Kaur**
 
 ---
 
