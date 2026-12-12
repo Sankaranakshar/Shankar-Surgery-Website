@@ -52,7 +52,7 @@ If you have been diagnosed with a heart, lung or vascular condition, we review y
 - A list of your medicines, including vitamins and herbal products
 - Your questions, written down
 
-See [Before your visit: using AI and the internet well](/patient-education) for tips on preparing. To book, see [Your visit](/your-visit).
+You do not need a letter from your doctor to ask for a second opinion. See [Before your visit: using AI and the internet well](/patient-education) for tips on preparing. To book, see [Your visit](/your-visit).
 
 ## Medico-legal opinions
 

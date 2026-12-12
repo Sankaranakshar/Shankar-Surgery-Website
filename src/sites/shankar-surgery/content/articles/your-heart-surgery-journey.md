@@ -64,7 +64,7 @@ Questions you may like to ask:
 
 **Steps 4 and 5: pre-surgery arrangements, then meeting your care team.**
 
-If you decide on surgery, we help you with all the arrangements, including counselling on the costs of surgery. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers this. Please call or email us before your visit if you have questions about cost. See [Your visit](/your-visit#fees-medisave-and-insurance).
+If you decide on surgery, we help you with all the arrangements, including counselling on the costs of surgery. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers this. If you have questions about cost, call or email us. See [Your visit](/your-visit#fees-medisave-and-insurance).
 
 Afterwards we bring you to meet the team who will look after you during and after your surgery. It is a good time to ask what the days around the operation will look like, and how your family can stay in touch.
 

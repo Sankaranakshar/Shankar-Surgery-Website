@@ -9,7 +9,7 @@ export const home = {
   headingMain: 'Heart, lung and blood vessel surgery for',
   headingAccent: 'adults and children.',
   lead:
-    'Dr Sriram Shankar is a cardiac surgeon at Gleneagles Medical Centre, Singapore. Conventional and less invasive surgery, planned around each patient.',
+    'Dr Sriram Shankar is a cardiothoracic surgeon at Gleneagles Medical Centre, Singapore. Conventional and less invasive surgery, planned around each patient.',
   heroAlt: 'Dr Sriram Shankar seated at his desk in the clinic',
   heroCaption: 'Dr Sriram Shankar, Cardiothoracic Surgeon',
   areasHeading: 'What we treat',

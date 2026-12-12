@@ -7,7 +7,7 @@ export const visit = {
       id: 'booking',
       n: 'Step 1',
       title: 'Booking',
-      text: 'Book online, or call or email the clinic. You can add remarks when you book online. This website has no form of its own, so no health details pass through it.',
+      text: 'Book online, or call or email the clinic. You do not need a letter from another doctor. You can add remarks when you book online. This website has no form of its own, so no health details pass through it.',
     },
     {
       id: 'what-to-bring',

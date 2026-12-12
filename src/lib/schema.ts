@@ -51,6 +51,7 @@ export function doctorNode(d: Doctor, photoUrl?: string) {
     name: d.name,
     ...(title ? { jobTitle: title } : {}),
     ...(photoUrl ? { image: photoUrl } : {}),
+    ...(d.languages?.length ? { knowsLanguage: d.languages } : {}),
     ...(sameAsAll.length ? { sameAs: sameAsAll } : {}),
     parentOrganization: { '@id': ids.clinic },
     worksFor: { '@id': ids.clinic },

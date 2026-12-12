@@ -37,6 +37,18 @@ Two CVs (December 2018 and July 2024, identical text), a 2026 biography with a l
 ### Your visit: fees paragraph reworded (Akshar, 12 December)
 - The Fees, MediSave and insurance paragraph on Your visit (visit.ts) no longer opens with "Please call or email us before your visit". It now opens with Ms Manjit Kaur's counselling and ends "If you would like more information, call or email us." Tested: build 12 pages 0 errors 0 warnings; local browser shows the new text, no sideways scroll. Pushed to pull request 11.
 
+### Website updated with the day's information (12 December, Akshar: "update all content")
+Changed on the website:
+- Dr Sriram's profile page: added his SMC number and the 1998 specialist register entry, fuller posts (KKH Head 1998 to 2009, NUH 2009 to 2018), his languages, and a link to the longer career page. "Over the last 10 years" removed (no CV gives a year).
+- Longer career page (training, posts, teaching, Cambodia and Vietnam, 12 PubMed-checked papers) is now live, no longer a hidden draft. It is NOT yet reviewed by Dr Sriram. FAMS was added to its qualifications list so it matches his other pages (it was left out of the draft because the SMC register does not list it).
+- Home page: "cardiac surgeon" now "cardiothoracic surgeon", as on the register.
+- About page and the less invasive article: "Over the last 10 years" removed.
+- Ms Kaur's bio: languages now English, Malay, Hindi, Punjabi and Bahasa. Dr Sriram's languages also go into the hidden search data.
+- Your visit (Booking step) and the second opinion article: no letter from another doctor is needed.
+- Costs wording: "If you would like more information, call or email us" replaces "Please call or email us before your visit" in the costs and journey articles.
+Not changed: FAMS on the existing pages (waits for Dr Sriram's certificate); Dr Bhavani and Dr Darren Lee titles; "1997" and "2015" claims in the service drafts.
+Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "specialist" for review; it comes from the SMC register wording); drafts build 37 pages, 0 errors; local browser checked all changed pages, no sideways scroll.
+
 ### How the papers were checked
 Each title was searched on PubMed with his surname through the public NCBI search service. 12 of 20 titles matched, and the co-authors match the CV (for example Russell, Goldstraw, Brawn, Sethia, Caleb, Chua). 8 were not found (mostly Asian Cardiovascular and Thoracic Annals 2000 and 2001, and a 2016 CT paper). The Rastelli paper's PubMed title differs from the CV's; the PubMed title is used. Not checked: that the "S Shankar" on every match is him beyond title and co-author agreement.
 

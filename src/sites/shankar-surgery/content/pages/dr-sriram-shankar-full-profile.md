@@ -4,26 +4,8 @@ description: "How Dr Sriram Shankar trained, where he has worked, what he has ta
 heading: "Dr Sriram Shankar: training, career and papers"
 intro: "A longer account of Dr Sriram's training, posts and published papers, for patients and doctors who want the detail."
 updated: 2026-12-12
-order: 6
-draft: true
+order: 7
 ---
-
-<!--
-DRAFT, written 12 Dec 2026 from the six CV files the clinic sent. Not published. Source: the July 2024 CV (same text as the 2018 one), the 2026 biography, the postings table and the work history. The papers were matched on PubMed on 12 Dec 2026.
-
-Qualifications follow the SMC public register (Akshar's screenshot, 12 Dec 2026): MBBS (University of Madras) 1983, FRCS 1987, full registration 17 Sep 1990, Register of Specialists (Cardiothoracic Surgery) 9 Nov 1998. The register does not list FAMS, and gives the MBBS year as 1983 where his CV says 1981, so FAMS is not shown and the narrative gives no graduation year. See question 1 in QUESTIONS-FOR-DR-SRIRAM.md.
-
-Dates used (12 Dec 2026, decided from the CVs, years only because the files disagree on months): Gleneagles consultant since 2003 and full time since 2009; Singapore General Hospital 1995 to 2009.
-
-Left out on purpose until Dr Sriram answers (see QUESTIONS-FOR-DR-SRIRAM.md, Part 1):
-- The National Heart Centre: the 2026 biography says current, the CV says it ended in 2009, so it is not shown at all.
-- Mount Elizabeth as a current post (2026 biography only).
-- "A technique we started in 1997 / 2015", "over 1000 off-pump procedures" and the "1987" claim: not in any CV, or no source.
-- The 60-item procedure list, praise words from the biography, school record, date of birth, marital status, awards (Akshar, 12 Dec 2026: skip).
-- The name of the surgeon trained in Cambodia (needs that person's consent).
-
-To publish: Dr Sriram confirms the points in the notes, then the useful parts are merged into /dr-sriram-shankar, and this draft file is deleted. The SMC number, specialty and qualifications were checked on the public SMC register by Akshar on 12 Dec 2026.
--->
 
 This is the longer account of [Dr Sriram Shankar](/dr-sriram-shankar), Cardiothoracic Surgeon at Shankar Surgery.
 
@@ -35,6 +17,7 @@ This is the longer account of [Dr Sriram Shankar](/dr-sriram-shankar), Cardiotho
 - **Languages:** English, Tamil and Hindi.
 - **MBBS** (University of Madras, India), 1983: medical degree.
 - **FRCS (England)**, 1987: Fellow of the Royal College of Surgeons of England.
+- **FAMS (Singapore):** Fellow of the Academy of Medicine, Singapore.
 
 ## Training
 

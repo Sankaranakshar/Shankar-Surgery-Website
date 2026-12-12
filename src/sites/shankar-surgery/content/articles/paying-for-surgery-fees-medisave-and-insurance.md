@@ -9,7 +9,7 @@ published: 2026-12-09
 order: 13
 topic: journey
 takeaways:
-  - "It is reasonable to ask about cost before you decide on surgery. Please call or email us before your visit."
+  - "It is reasonable to ask about cost before you decide on surgery. If you would like more information, call or email us."
   - "The total usually has several parts, such as the doctor's fees, hospital charges, tests, medicines and follow-up. It depends on your operation, how long you stay and the type of ward."
   - "MediSave can be used for some approved operations and hospital stays, up to government limits. What insurance covers depends on your plan, the hospital and the ward."
   - "Ms Manjit Kaur, our Clinic Manager and Head Nurse, will walk you through all the costs of your surgery in counselling, and we will assist with your insurance questions and claim."
@@ -32,7 +32,7 @@ To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewe
 
 ## Ask about cost early
 
-It is reasonable to ask about cost before you decide on surgery. Please call or email us before your visit. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers counselling, where she walks you through all the costs of your surgery. See [Your visit](/your-visit#fees-medisave-and-insurance).
+It is reasonable to ask about cost before you decide on surgery. Ms Manjit Kaur, our Clinic Manager and Head Nurse, offers counselling, where she walks you through all the costs of your surgery. If you would like more information, call or email us. See [Your visit](/your-visit#fees-medisave-and-insurance).
 
 ## What makes up the cost
 
@@ -58,7 +58,7 @@ Before you decide on surgery:
 - Ask whether your insurer needs to approve the operation first.
 - Ask for the claim forms you will need.
 
-We will assist you with your insurance questions and your claim. Please call or email us, or speak to Ms Manjit Kaur, our Clinic Manager and Head Nurse.
+We will assist you with your insurance questions and your claim. If you would like more information, call or email us, or speak to Ms Manjit Kaur, our Clinic Manager and Head Nurse.
 
 ## Questions to ask us
 
