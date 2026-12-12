@@ -77,6 +77,12 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### Design polish: home page opening and article contents list (13 December, Akshar approved the samples)
+- Home page opening: the small all-capitals label and the pale-blue phrase are gone, the headline is one colour and larger, and the three grey boxes under the hero are now one calm row with thin dividers (address, hours, phone and email). Akshar asked for NO "open now" status line, so there is none. Opening hours are shown in the row under the hero.
+- Long articles on wide screens (about 1150px and up): the contents list now sits beside the text and highlights the section you are reading. On phones and tablets nothing changes (the pill list stays at the top). It applies to the 53 article pages only, through one shared template setting.
+- Samples were shown first on a private local server (not part of the site) and approved before the real change.
+- Tested: normal build 13 pages 0 errors; drafts build 90 pages 0 errors; browser check at phone, tablet and wide widths: no sideways scrolling, contents list follows jumps and scrolling, About, Services and Contact unchanged. Rollback: revert the commit.
+
 ### Website design review and fixes (12 December, Akshar: "fix rest also")
 - Review done on the local preview at phone (375px), tablet (768px) and desktop. No sideways scrolling, contrast passes, focus ring visible, page basics complete.
 - Emergency wording (Akshar's instruction): every page now says call 995 first. The number +65 6535 8833 is now described as the after-hours number for Dr Shankar's assistance (Contact, Your visit, home page band). Akshar said "call the number" without naming it, so I used the number already on the old site. Please confirm it is the right after-hours number.

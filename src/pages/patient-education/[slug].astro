@@ -16,7 +16,7 @@ const more = (await live('articles')).filter((a) => a.id !== entry.id).sort((a, 
 ---
 <PageLayout
   title={d.title} description={d.description} path={path} heading={d.heading ?? d.title} updated={d.updated}
-  medical={{ author: d.author, reviewer: d.reviewer, reviewed: d.reviewed }} draft={d.draft} headings={headings}
+  medical={{ author: d.author, reviewer: d.reviewer, reviewed: d.reviewed }} draft={d.draft} headings={headings} sideToc
   trail={[{ name: 'Patient education', path: '/patient-education' }, { name: d.title, path }]}
 >
   <KeyTakeaways slot="before" points={d.takeaways} />

@@ -20,9 +20,11 @@ interface Props {
   headings?: { depth: number; slug: string; text: string }[];
   wide?: boolean;
   hideVisit?: boolean;
+  sideToc?: boolean; // long pages: on wide screens the contents list sits beside the text, and follows your place
 }
-const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
+const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, sideToc = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
 const jump = headings.filter((h) => h.depth === 2);
+const toc = sideToc && jump.length >= 3;
 const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
 const author = medical ? doctorOf(medical.author) : null;
 const nodes = [
@@ -40,14 +42,22 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
       <h1>{heading}</h1>
       {intro && <p class="lead">{intro}</p>}
       {jump.length >= 3 && (
-        <ul class="jump" aria-label="On this page">
+        <ul class={toc ? 'jump jump-has-toc' : 'jump'} aria-label="On this page">
           {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
         </ul>
       )}
     </div>
   </div>
   <section>
-    <div class={wide ? 'wrap' : 'wrap'}>
+    <div class={toc ? 'wrap has-toc' : 'wrap'}>
+      {toc && (
+        <nav class="toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          </ol>
+        </nav>
+      )}
       <slot name="before" />
       <div class={wide ? "prose wide" : "prose"} data-pagefind-body><slot /></div>
       <slot name="after" />
@@ -60,4 +70,21 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
     </div>
   </section>
   {!hideVisit && <Visit />}
+  {toc && (
+    <script is:inline>
+      (function () {
+        var links = [].slice.call(document.querySelectorAll('.toc a'));
+        var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
+        if (!heads.length) return;
+        function update() {
+          var cur = heads[0];
+          heads.forEach(function (h) { if (h.getBoundingClientRect().top < 240) cur = h; });
+          links.forEach(function (a) { if (a.getAttribute('href') === '#' + cur.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+        }
+        var tick = false;
+        addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(function () { update(); tick = false; }); } }, { passive: true });
+        update();
+      })();
+    </script>
+  )}
 </Base>
