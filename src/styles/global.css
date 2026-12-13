@@ -84,7 +84,7 @@ nav.main a:hover { color: var(--navy); text-decoration: underline; text-decorati
 .hero h1 { color: #fff; font-weight: 500; font-size: clamp(2.2rem, 6.4vw, 3.6rem); line-height: 1.08; letter-spacing: -.02em; max-width: 15ch; margin-bottom: .6em; }
 .hero em.accent { color: var(--sky); }
 .hero .intro { font-size: 1.05rem; color: #d3e1ea; max-width: 32rem; }
-.hero .small { font-size: .75rem; font-weight: 600; color: var(--sky); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 1rem; }
+.hero .small { font-size: .875rem; font-weight: 600; color: var(--sky); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 1rem; }
 .hero-photo { margin: 0; position: relative; order: 1; min-height: 16rem; }
 .hero-photo img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .hero-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, var(--navy) 0%, rgba(0,48,73,0) 40%); pointer-events: none; }
@@ -154,7 +154,7 @@ section { padding: 3rem 0; }
 .visit .grid { display: grid; gap: 2rem; }
 .visit .wrap { padding-bottom: 3rem; }
 .visit dl { margin: 0; display: grid; gap: 1.2rem; }
-.visit dt { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #9fb6c4; margin-bottom: .2rem; }
+.visit dt { font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #9fb6c4; margin-bottom: .2rem; }
 .visit dd { margin: 0; }
 
 /* ---- Footer ---- */
@@ -192,7 +192,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 /* Our Algorithm of Care (About): three phase cards, side by side on a wide screen, stacked on a phone */
 .phases { display: grid; gap: 1rem; margin: 1.75rem 0 0; }
 .phase { background: var(--tint); border-radius: var(--radius-lg); padding: 1.75rem 1.5rem; }
-.phase-eyebrow { margin: 0 0 .35rem; font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.phase-eyebrow { margin: 0 0 .35rem; font-size: .875rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
 .phase h3 { margin: 0 0 .2rem; font-size: 1.45rem; }
 .phase-range { margin: 0 0 1rem; font-size: .9rem; color: var(--muted); }
 .phase ol { list-style: none; margin: 0; padding: 0; }
@@ -211,7 +211,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 /* Services: each group is a header on the left and tiles on the right (stacked on a phone) */
 .svc-group { margin: 0 0 3rem; padding: 0; display: grid; gap: 1.25rem; }
 .svc-head { max-width: 30rem; }
-.svc-kicker { margin: 0 0 .35rem; font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.svc-kicker { margin: 0 0 .35rem; font-size: .875rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
 .svc-group h2 { margin: 0 0 .5rem; font-size: 1.6rem; }
 .svc-blurb { margin: 0; color: var(--muted); }
 /* Services lookup: search box, then each condition with its operations as small expandable entries */
@@ -266,7 +266,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .info-card h2 { margin: 0 0 .75rem; font-size: 1.45rem; padding: 0; border: 0; }
 .info-card p { margin: 0 0 1rem; color: var(--muted); }
 .info-card dl { margin: 0; display: grid; gap: 1.1rem; }
-.info-card dt { font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .2rem; }
+.info-card dt { font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .2rem; }
 .info-card dd { margin: 0; }
 .info-card .link-arrow { position: relative; }
 .info-card .link-arrow::before { content: ''; position: absolute; inset: -.75rem -.5rem; } /* a bigger tap area, 44px tall */
@@ -293,7 +293,7 @@ details.more > :not(summary) { max-width: 44rem; }
 
 /* Patient education: start-here panel, groups of article cards */
 .pe-start { background: var(--navy); color: #e4edf2; border-radius: var(--radius-lg); padding: 1.75rem 1.5rem; display: grid; gap: 1.1rem; align-items: center; margin: 1.5rem 0 0; }
-.pe-kicker { margin: 0 0 .35rem; font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #b9cad4; }
+.pe-kicker { margin: 0 0 .35rem; font-size: .875rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #b9cad4; }
 .pe-start h2 { color: #fff; margin: 0 0 .4rem; padding: 0; border: 0; font-size: 1.5rem; }
 .pe-start p { margin: 0; }
 .pe-start .btn { justify-self: start; }
@@ -469,3 +469,10 @@ details.more > :not(summary) { max-width: 44rem; }
 }
 .jump-toggle { margin-top: 1.25rem; }
 .jump-toggle + .jump { margin-top: .75rem; }
+
+/* Home page on phones: the strip under the hero repeats what the contact band and the bottom bar already show. */
+.swipe-hint { display: none; margin: -.5rem 0 1rem; color: var(--muted); font-size: .9rem; }
+@media (max-width: 47.99rem) {
+  .facts { display: none; }
+  .swipe-hint { display: block; }
+}

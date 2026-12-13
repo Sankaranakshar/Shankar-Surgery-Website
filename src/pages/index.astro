@@ -91,6 +91,7 @@ const people = [
   <section aria-labelledby="doctors">
     <div class="wrap">
       <div class="sec-head"><h2 id="doctors">{home.doctorsHeading}</h2></div>
+      <p class="swipe-hint">Swipe sideways to meet everyone.</p>
       <div class="people-strip">
         {people.map((m) => (
           <a class="pcard" href={profiles.has(m.id) ? `/${m.id}` : `/about#${m.id}`}>
