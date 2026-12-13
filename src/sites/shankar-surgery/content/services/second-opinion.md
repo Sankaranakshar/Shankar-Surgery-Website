@@ -4,15 +4,33 @@ description: Independent second opinions on heart, lung and vascular conditions,
 heading: Second opinions
 intro: An independent review if you want clarity on the way forward.
 author: Dr Sriram Shankar
-updated: 2026-12-08
+updated: 2026-12-13
 order: 7
 draft: true
 ---
 
-## Second opinion
+## What it is
 
-We review your reports, scans and treatment plan and give an independent second opinion. You do not need a letter from your doctor. See [Your visit](/your-visit) for what to bring.
+An independent review of your reports, scans and treatment plan, if you want clarity on the way forward. A second opinion does not mean you do not trust your own doctor.
 
-## Medico-legal opinions
+## What we offer
 
-Medical opinions for healthcare disputes and medico-legal cases.
+- A second opinion on heart, lung and vascular conditions
+- Medico-legal opinions, for healthcare disputes and medico-legal cases
+
+## How it works
+
+We review your reports, your scans and your treatment plan, and give you an independent second opinion in plain language. You do not need a letter from your doctor.
+
+## What to bring
+
+- All your reports and scans, including the images if you have them
+- Your current treatment plan, and any letters from your doctors
+- A list of your medicines
+- Your questions, written down
+
+## Next step
+
+- [Your visit: how to book and what to bring](/your-visit)
+- [All conditions and operations we treat](/services)
+- [Patient education articles](/patient-education)
