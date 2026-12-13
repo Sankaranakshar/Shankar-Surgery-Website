@@ -13,7 +13,11 @@ export const visit = {
       id: 'what-to-bring',
       n: 'Step 2',
       title: 'What to bring',
-      more: ['before-your-visit-using-ai-and-the-internet', 'second-opinions-and-what-to-bring'],
+      // Two buttons side by side, so each says what it opens (two identical "Know more" buttons were confusing).
+      more: [
+        { slug: 'before-your-visit-using-ai-and-the-internet', label: 'Preparing for your visit' },
+        { slug: 'second-opinions-and-what-to-bring', label: 'About second opinions' },
+      ],
       text: 'Your reports, scans and treatment plan, if you have seen another doctor or want a second opinion.',
     },
     {
