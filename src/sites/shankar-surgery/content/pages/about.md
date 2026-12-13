@@ -1,5 +1,5 @@
 ---
-title: About us
+title: About us, heart and lung surgery, Singapore
 description: How Shankar Surgery cares for patients with heart, lung and blood vessel conditions, and who our doctors and nurse are.
 heading: About Shankar Surgery
 intro: Our doctors take the time you need, with unhurried consultations.
