@@ -307,12 +307,20 @@ details.more > :not(summary) { max-width: 44rem; }
 .pe-head h2 { margin: 0 0 .35rem; padding: 0; border: 0; font-size: 1.5rem; }
 .pe-head p { margin: 0; color: var(--muted); }
 .pe-find { display: grid; gap: .75rem; max-width: 44rem; margin: 1.5rem 0 1.25rem; }
-.pe-find[hidden], .pe-group[hidden], .pe-item[hidden], .pe-grid li[hidden], .jump li[hidden], .pe-none[hidden] { display: none; }
+.pe-find[hidden], .pe-group[hidden], .pe-item[hidden], .pe-grid li[hidden], .jump li[hidden], .pe-none[hidden], .pe-chips-wrap[hidden], .jump-label[hidden], .jump[hidden], .pe-filter-btn[hidden] { display: none; }
 .pe-find label { font-weight: 600; color: var(--navy); }
 .pe-find input { width: 100%; min-height: 52px; font: inherit; padding: .6rem 1.1rem; border: 2px solid var(--line); border-radius: var(--pill); background: #fff; color: var(--ink); }
 .pe-find input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-color: var(--navy); }
-/* On phones the ten jump buttons would push the search box off the screen, so they show from tablet width up. */
-@media (max-width: 47.99rem) { body:has(.pe-find) .page-head .jump { display: none; } }
+.pe-label, .jump-label { margin: 0 0 .5rem; font-size: .95rem; font-weight: 600; color: var(--navy); }
+.jump-label { margin-top: 1.25rem; }
+.jump-label + .jump { margin-top: 0; }
+.pe-filter-btn { justify-self: start; display: inline-flex; align-items: center; gap: .55rem; font: inherit; font-weight: 600; font-size: .95rem; min-height: 44px; padding: 0 1.1rem; border-radius: var(--pill); border: 1.5px solid var(--navy); background: #fff; color: var(--navy); cursor: pointer; }
+.pe-filter-btn:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.pe-filter-btn[aria-expanded="true"] { background: var(--navy); color: #fff; }
+.pe-filter-now { font-weight: 500; }
+.pe-chev { transition: transform .15s; }
+.pe-filter-btn[aria-expanded="true"] .pe-chev { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .pe-chev { transition: none; } }
 .pe-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
 .chip { font: inherit; font-weight: 600; font-size: .92rem; min-height: 44px; padding: 0 1.2rem; border-radius: var(--pill); border: 1.5px solid var(--navy); background: #fff; color: var(--navy); cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--navy); color: #fff; }

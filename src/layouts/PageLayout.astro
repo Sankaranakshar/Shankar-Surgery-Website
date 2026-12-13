@@ -20,10 +20,11 @@ interface Props {
   headings?: { depth: number; slug: string; text: string }[];
   wide?: boolean;
   hideVisit?: boolean;
+  jumpLabel?: string; // optional visible heading above the row of jump buttons
   ownDisclaimer?: boolean; // the page shows the notice itself
   sideToc?: boolean; // long pages: on wide screens the contents list sits beside the text, and follows your place
 }
-const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, sideToc = false, ownDisclaimer = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
+const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, sideToc = false, ownDisclaimer = false, jumpLabel, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
 const jump = headings.filter((h) => h.depth === 2);
 const toc = sideToc && jump.length >= 3;
 const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
@@ -43,6 +44,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
       <h1>{heading}</h1>
       {intro && <p class="lead">{intro}</p>}
       <slot name="head" />
+      {jump.length >= 3 && jumpLabel && <p class="jump-label" id="jump-label">{jumpLabel}</p>}
       {jump.length >= 3 && (
         <ul class={toc ? 'jump jump-has-toc' : 'jump'} aria-label="On this page">
           {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}

@@ -77,6 +77,11 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### Patient education: filters fold away (13 December, Akshar: make the filter section collapsible; not yet committed)
+- The Everyone / Adults / Children buttons and the topic jump buttons now sit behind one "Filters" button under the search box. It starts closed. When a filter is chosen the button shows it, for example "Filters: Children", even when closed. Without JavaScript the folding does not apply and the topic buttons simply show.
+- Same day: the opened panel now has two visible headings: "Show articles for" above Everyone / Adults / Children, and "Jump to a topic" above the topic buttons. Both fold away with the panel.
+- Tested: normal build 13 pages 0 errors; browser at 1280px and 375px: opens and closes, filter chosen is shown on the closed button, counts correct (Children 47, Adults 31), no sideways scrolling, button 44px tall.
+
 ### Home page "What we treat" section: design decision (13 December, not on the site)
 - Akshar found the section boring. Two new ideas were built on a temporary sample page (`src/pages/sample-treat.astro`, not part of the site, must be deleted before any commit): a drawing of the lungs, heart and aorta that stays pinned while the list of conditions scrolls, with the matching part highlighted; and a "I have been told I have..." plain-words list.
 - Akshar chose the drawing (Idea A), then said the hand-built drawing is too basic and chose a professional illustration.
