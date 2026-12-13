@@ -77,6 +77,31 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### UI polish after the review (13 December, branch claude/ui-polish, not pushed)
+
+Akshar approved the plan to fix every finding from the review. Each fix is its own commit, so one can be undone without the others.
+
+- **Tap targets (done).** Footer links, breadcrumbs, next-step links, doctor profile links and the small "Know more" buttons now reach 44px on phones. Checked with the scripted audit on the home page, About, Services, Your visit, Patient education, Contact, an article and a doctor page at 375px: no small standalone targets left. At exactly 768px with a mouse the old sizes remain on purpose (the new sizes apply on phones and on touch screens); not tested on a real tablet.
+- **"On this page" buttons (done).** On phones, pages with 6 or more section buttons show one "On this page" button that opens the list and closes after a choice. Desktop and tablet are unchanged. Without JavaScript the full list shows.
+- **Home page on phones (done).** The address, hours and contact strip under the hero is hidden below 768px (the "We are here to help you" band, the bottom bar and the footer still show them). A "Swipe sideways to meet everyone" line sits above the doctor cards. Labels that were 12 to 12.8px are now 14px.
+- **About (done).** About now shows the same animated Algorithm of Care as Your visit. The `#our-algorithm-of-care` link anchor still works. `CareSteps.astro` is no longer used and was left in place.
+- **Patient education on phones (done).** Groups with more than 8 articles show 6 and a "Show all" button. Searching or filtering shows every match. The page is about 15 percent shorter on a phone (17,000px down to 14,600px), less than hoped, because only 3 of 10 groups are long enough to fold.
+- **"What we treat" icons (sample, NOT committed).** A plain navy line icon on each of the four cards is in the working files for Akshar to look at. The lungs icon is the weakest. Decision pending; the illustrator work stays on hold.
+- **Speed check (fixed, and an earlier result corrected).** The zero scores on `/dr-sriram-shankar-full-profile` were not a page fault. `npm run speed` used a fixed port, and two old preview servers were still running on it (one from an old work folder), so it was measuring an OLD copy of the site that did not have that page. Earlier speed numbers in this project may therefore have described an old build. The check now serves the built folder itself on a free port and prints Lighthouse's own error when it cannot measure a page. Result on the current build: every page 98 to 100 (home 98, 320 KB, 2.3s), Search SEO 69 as intended, first loads all under 500 KB. Two old preview servers are still running; not stopped because I did not start them (they are harmless).
+- **Tested.** Normal build 13 pages and drafts build 89 pages, both 0 errors. Phone (375px), desktop (1280px) and tablet (768px) looks and scripted checks for no sideways scrolling.
+- **Not tested.** Real phones and tablets, screen readers, the colour contrast figures (Lighthouse's accessibility score is 100 on every page, which includes a contrast check), the "reduce motion" setting on About.
+- **Roll back.** Revert the single commit for the fix, then rebuild.
+
+### UI and UX review of the whole site (13 December, read only, nothing changed)
+
+Akshar asked to improve UI and UX and chose "review the whole site first", with phone, looks, findability, speed and accessibility all in scope. I checked the home page, About, Services, Your visit, Patient education, an article, and Contact at phone (375px), and the main pages at tablet (768px) and desktop (1280px), with scripted checks plus screenshots.
+
+- **Passes.** No sideways scrolling at any width. Every page has one main heading, headings in order, titles and descriptions present, no missing image text, no unlabelled boxes. Text lines stay short. Speed check scores 99 to 100 on the pages checked (the Search page's lower SEO score is intended). The bottom bar on phones does not hide the end of pages.
+- **Must fix.** Many small tap targets on phones: footer links and breadcrumbs are 17 to 18px tall, "Email us" 32px, and several "arrow" links 25 to 29px outside the three-card sections (our own rule is 44px).
+- **Should fix.** (1) On article pages the "On this page" buttons fill a whole phone screen (10 big buttons) before the content starts. (2) The home page shows address, hours and phone three times on a phone (strip under the hero, "We are here to help you", footer) plus the Call button in the bottom bar. (3) About shows the care plan as three plain cards while Your visit now has the animation. (4) "What we treat" is still four plain identical cards (illustration on hold). (5) Patient education is about 16,800px long on a phone.
+- **Nice to have.** Smallest text is 12px (Address and Opening hours labels). The doctor cards on the home page scroll sideways on a phone with only a peeking card as a hint.
+- **Not checked.** Colour contrast numbers (no tool), screen reader use, real phones, the Dr Bhavani and Dr Darren Lee pages, slow connections. The speed check also fails on /dr-sriram-shankar-full-profile (zero scores, cause not investigated, page not touched by recent work).
+
 ### Care algorithm animation on Your visit (13 December, branch claude/care-algorithm-animation)
 
 - **What it is.** A new section "Our Algorithm of Care" on Your visit, between the three booking steps and "Where and when", with a "Care plan" button added to the jump buttons. A line fills down the page as you scroll and each step lights up as you reach it. After step 3 there is a fork, "Your plan, chosen with you", showing Observation, Medical treatment and Surgery, and phases 2 and 3 are labelled "if you choose surgery". This keeps the page from suggesting that surgery is the only option.
