@@ -495,7 +495,5 @@ details.more > :not(summary) { max-width: 44rem; }
 .search-help-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
 .search-help-note { margin: 0; color: var(--muted); font-size: .95rem; }
 .search-help[hidden] { display: none; }
-
-/* The no-match line under the Services and Patient education find boxes: contact links with a 44px tap height. */
-.pe-none-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: .25rem; }
-.pe-none-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+/* Inside the grey page heading (Services, Patient education) the contact box is white so it stands out. */
+.pe-find .search-help { background: #fff; margin: .5rem 0 0; }

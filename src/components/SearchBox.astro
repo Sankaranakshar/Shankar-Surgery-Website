@@ -1,18 +1,11 @@
 ---
 // Site search (Pagefind). The search index is built when the site is built, so search does not work in
 // `npm run dev`; use `npm run build && npm run preview` to try it. No form is used: the box is drawn by script.
-import { clinic } from '../site';
+import ContactHelp from './ContactHelp.astro';
 ---
 <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
 <div id="site-search" role="search" aria-label="Search this website"></div>
-<div class="search-help" id="search-help" hidden>
-  <p><strong>Cannot find what you are looking for?</strong> Contact us and we will guide you.</p>
-  <p class="search-help-actions">
-    <a class="btn btn-primary" href={clinic.phoneLink}>Call {clinic.phone}</a>
-    <a class="link-arrow" href={`mailto:${clinic.email}`}>Email us</a>
-  </p>
-  <p class="search-help-note">In an emergency, call 995.</p>
-</div>
+<ContactHelp id="search-help" />
 <noscript><p>Search needs JavaScript. You can also call us on the number at the top of the page.</p></noscript>
 <script is:inline src="/pagefind/pagefind-ui.js"></script>
 <script is:inline>

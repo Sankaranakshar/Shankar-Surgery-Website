@@ -8,6 +8,7 @@ import { clinic } from '../site';
 import ArticleCards from '../components/ArticleCards.astro';
 import { topics, startHere, conditionGroups } from '../sites/shankar-surgery/patient-education';
 import Disclaimer from '../components/Disclaimer.astro';
+import ContactHelp from '../components/ContactHelp.astro';
 const entry = (await getEntry('pages', 'patient-education'))!;
 const d = entry.data;
 const articles = (await live('articles')).sort((a, b) => (a.data.order - b.data.order) || (+b.data.published - +a.data.published));
@@ -47,7 +48,7 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
         </div>
       </div>
     )}
-    <p id="pe-none" class="pe-none" hidden>Nothing matches that. Try a simpler word, or contact us and we will guide you. <span class="pe-none-links"><a href={clinic.phoneLink}>Call {clinic.phone}</a><a href={`mailto:${clinic.email}`}>Email us</a></span></p>
+    <ContactHelp id="pe-none" />
   </div>
   {start && (
     <section class="pe-start" aria-labelledby="pe-start-h">

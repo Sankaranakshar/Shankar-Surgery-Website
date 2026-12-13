@@ -6,6 +6,7 @@ import PageLayout from '../layouts/PageLayout.astro';
 import { live } from '../lib/content';
 import KnowMore from '../components/KnowMore.astro';
 import Disclaimer from '../components/Disclaimer.astro';
+import ContactHelp from '../components/ContactHelp.astro';
 import { serviceGroups } from '../sites/shankar-surgery/services-overview';
 import { serviceEntries } from '../sites/shankar-surgery/services-entries';
 import { clinic } from '../site';
@@ -36,7 +37,7 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
         <button type="button" class="chip" data-f="children" aria-pressed="false">Children</button>
       </div>
     </div>
-    <p id="svc-none" class="pe-none" hidden>Nothing matches that. Try a simpler word, or contact us and we will guide you. <span class="pe-none-links"><a href={clinic.phoneLink}>Call {clinic.phone}</a><a href={`mailto:${clinic.email}`}>Email us</a></span></p>
+    <ContactHelp id="svc-none" />
   </div>
   <Disclaimer class="svc-disclaimer" />
   {serviceGroups.map((g) => (
