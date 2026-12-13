@@ -1,0 +1,90 @@
+---
+// Suggestions dropdown for the find boxes on Patient education and Services.
+// Typing shows up to 6 suggested pages under the box. Choosing one opens it. Pressing Enter (or choosing
+// "Show all results") hands the typed words back to the page, which then filters its full list.
+// Defines window.findSuggest(config); each page calls it from its own script, which must come after this one.
+// Without JavaScript nothing here runs (the find box itself is hidden then).
+---
+<script is:inline>
+  window.findSuggest = function (cfg) {
+    var input = cfg.input, wrap = input.parentNode, items = cfg.items, MAX = 6;
+    var list = document.createElement('ul');
+    list.className = 'pe-suggest-list'; list.id = cfg.id; list.hidden = true;
+    list.setAttribute('role', 'listbox'); list.setAttribute('aria-label', 'Suggested pages');
+    wrap.appendChild(list);
+    input.setAttribute('role', 'combobox'); input.setAttribute('aria-autocomplete', 'list');
+    input.setAttribute('aria-expanded', 'false'); input.setAttribute('aria-controls', cfg.id);
+    var rows = [], active = -1;
+
+    function words() { return input.value.toLowerCase().split(/\s+/).filter(Boolean); }
+    function matches() {
+      var w = words(), f = cfg.getFilter(), out = [], seen = {};
+      if (!w.length) return out;
+      items.forEach(function (it) {
+        if (f !== 'all' && it.aud !== 'all' && it.aud !== f) return;
+        if (!w.every(function (x) { return it.text.indexOf(x) !== -1; })) return;
+        var key = it.href || it.title;
+        if (seen[key]) return;
+        seen[key] = true;
+        var inTitle = w.every(function (x) { return it.title.toLowerCase().indexOf(x) !== -1; });
+        out.push({ it: it, rank: inTitle ? 0 : 1 });
+      });
+      return out.sort(function (a, b) { return a.rank - b.rank; });
+    }
+    function setActive(i) {
+      active = i;
+      rows.forEach(function (r, n) { r.el.classList.toggle('is-active', n === i); r.el.setAttribute('aria-selected', n === i ? 'true' : 'false'); });
+      if (i >= 0 && rows[i]) { input.setAttribute('aria-activedescendant', rows[i].el.id); rows[i].el.scrollIntoView({ block: 'nearest' }); }
+      else input.removeAttribute('aria-activedescendant');
+    }
+    function close() { list.hidden = true; input.setAttribute('aria-expanded', 'false'); setActive(-1); }
+    function commit() { cfg.commit(input.value); close(); }
+    function row(text, extra) {
+      var li = document.createElement('li'); li.setAttribute('role', 'presentation');
+      var a = document.createElement('a'); a.setAttribute('role', 'option'); a.tabIndex = -1; a.id = cfg.id + '-' + rows.length;
+      if (extra && extra.className) a.className = extra.className;
+      a.href = (extra && extra.href) || '#';
+      if (text.title) { var t = document.createElement('span'); t.className = 'pe-suggest-title'; t.textContent = text.title; a.appendChild(t); }
+      if (text.desc) { var d = document.createElement('span'); d.className = 'pe-suggest-desc'; d.textContent = text.desc; a.appendChild(d); }
+      li.appendChild(a); list.appendChild(li);
+      return a;
+    }
+    function render() {
+      var w = words();
+      if (!w.length) { close(); return; }
+      var m = matches();
+      list.textContent = ''; rows = [];
+      m.slice(0, MAX).forEach(function (r) {
+        var it = r.it, internal = it.href && it.href.charAt(0) !== '#';
+        var a = row({ title: it.title, desc: it.desc }, { href: internal ? it.href : '#' });
+        a.addEventListener('click', function (e) { if (!internal) { e.preventDefault(); cfg.commit(it.title); close(); } });
+        rows.push({ el: a, pick: function () { a.click(); } });
+      });
+      if (m.length) {
+        var all = row({ title: 'Show all results for “' + input.value.trim() + '”' }, { className: 'pe-suggest-all' });
+        all.parentNode.className = 'pe-suggest-all-li'; // stays at the bottom of the list while the suggestions scroll
+        all.addEventListener('click', function (e) { e.preventDefault(); commit(); });
+        rows.push({ el: all, pick: commit });
+      } else {
+        var li = document.createElement('li'); li.setAttribute('role', 'presentation'); li.className = 'pe-suggest-none';
+        var p = document.createElement('p'); p.textContent = 'Nothing matches yet. Press Enter to search the whole page, or contact us and we will guide you.';
+        var links = document.createElement('p'); links.className = 'pe-suggest-links';
+        var tel = document.createElement('a'); tel.href = wrap.getAttribute('data-tel'); tel.textContent = 'Call ' + wrap.getAttribute('data-phone');
+        var mail = document.createElement('a'); mail.href = wrap.getAttribute('data-mail'); mail.textContent = 'Email us';
+        links.appendChild(tel); links.appendChild(mail); li.appendChild(p); li.appendChild(links); list.appendChild(li);
+      }
+      list.hidden = false; input.setAttribute('aria-expanded', 'true'); setActive(-1);
+    }
+    input.addEventListener('input', render);
+    input.addEventListener('keydown', function (e) {
+      var open = !list.hidden;
+      if (e.key === 'ArrowDown') { e.preventDefault(); if (!open) render(); if (rows.length) setActive(Math.min(active + 1, rows.length - 1)); }
+      else if (e.key === 'ArrowUp') { if (open) { e.preventDefault(); setActive(Math.max(active - 1, -1)); } }
+      else if (e.key === 'Enter') { e.preventDefault(); if (open && active >= 0 && rows[active]) rows[active].pick(); else commit(); }
+      else if (e.key === 'Escape') { if (open) { e.preventDefault(); close(); } }
+    });
+    wrap.addEventListener('focusout', function (e) { if (!wrap.contains(e.relatedTarget)) close(); });
+    document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) close(); });
+    return { refresh: function () { if (!list.hidden) render(); }, close: close };
+  };
+</script>

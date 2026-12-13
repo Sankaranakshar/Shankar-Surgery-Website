@@ -7,6 +7,7 @@ import { live } from '../lib/content';
 import KnowMore from '../components/KnowMore.astro';
 import Disclaimer from '../components/Disclaimer.astro';
 import ContactHelp from '../components/ContactHelp.astro';
+import FindSuggest from '../components/FindSuggest.astro';
 import { serviceGroups } from '../sites/shankar-surgery/services-overview';
 import { serviceEntries } from '../sites/shankar-surgery/services-entries';
 import { clinic } from '../site';
@@ -22,8 +23,11 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
 <PageLayout title={d.title} description={d.description} path="/services" heading={d.heading ?? d.title} intro={intro} updated={d.updated} wide ownDisclaimer jumpLabel="Jump to a section" headings={jump} trail={[{ name: 'Services', path: '/services' }]}>
   <div class="pe-find" id="svc-find" slot="head" hidden>
     <label for="svc-q">Find your condition or operation</label>
-    <input id="svc-q" type="search" placeholder="For example: valve, aorta" autocomplete="off" enterkeyhint="search" />
+    <div class="pe-suggest" data-tel={clinic.phoneLink} data-phone={clinic.phone} data-mail={`mailto:${clinic.email}`}>
+      <input id="svc-q" type="search" placeholder="For example: valve, aorta" autocomplete="off" enterkeyhint="search" />
+    </div>
     <p id="svc-count" class="pe-count" role="status" aria-live="polite" data-total={total}></p>
+    <button type="button" class="pe-clear" id="svc-clear" hidden>Clear search</button>
     <button type="button" class="pe-filter-btn" id="svc-filter-btn" aria-expanded="false" aria-controls="svc-chips" hidden>
       <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5h14M6 10h8M9 15h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
       <span>Filters<span class="pe-filter-now" id="svc-filter-now"></span></span>
@@ -96,8 +100,9 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
   </aside>
 </PageLayout>
 
+<FindSuggest />
 <script is:inline>
-  // Find-as-you-type and Everyone / Adults / Children for the conditions and operations. Without JavaScript the box stays hidden and every entry stays visible.
+  // Find box with a suggestions dropdown (typing suggests, Enter shows the full list) and Everyone / Adults / Children for the conditions and operations. Without JavaScript the box stays hidden and every entry stays visible.
   (function () {
     var box = document.getElementById('svc-find'), q = document.getElementById('svc-q');
     if (!box || !q) return;
@@ -118,9 +123,9 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
       if (fbtn) fbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
     if (fbtn) { fbtn.hidden = false; panel(false); fbtn.addEventListener('click', function () { panel(fbtn.getAttribute('aria-expanded') !== 'true'); }); }
-    var filter = 'all';
+    var filter = 'all', applied = '', clearBtn = document.getElementById('svc-clear');
     function run() {
-      var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), typing = words.length > 0, searching = typing || filter !== 'all', shown = 0;
+      var words = applied.toLowerCase().split(/\s+/).filter(Boolean), typing = words.length > 0, searching = typing || filter !== 'all', shown = 0;
       function has(text) { return words.every(function (w) { return text.indexOf(w) !== -1; }); }
       groups.forEach(function (g) {
         var groupShown = false;
@@ -147,15 +152,37 @@ const jump = serviceGroups.map((g) => ({ depth: 2, slug: g.id, text: g.kicker.re
         var d = en.querySelector('details');
         if (d) d.open = typing && shown <= 6 && en.getAttribute('data-hit') === '1';
       });
-      count.textContent = searching ? (shown === 1 ? '1 match' : shown + ' matches') : 'Showing all ' + total + ' conditions and operations. Select one to read about it.';
+      if (clearBtn) clearBtn.hidden = !applied;
+      count.textContent = searching ? (shown === 1 ? '1 match' : shown + ' matches') + (applied ? ' for \u201c' + applied + '\u201d' : '') : 'Showing all ' + total + ' conditions and operations. Select one to read about it.';
       none.hidden = !(searching && shown === 0);
     }
-    q.addEventListener('input', run);
+    // The typed words only filter the full list when Enter is pressed (or "Show all results" is chosen).
+    function commit(text) {
+      applied = text.trim(); q.value = applied; run();
+      var g = document.querySelector('.svc-group:not([hidden])');
+      if (applied && g && g.getBoundingClientRect().top > window.innerHeight * 0.6) g.scrollIntoView({ block: 'start' });
+    }
+    var items = [];
+    Array.prototype.forEach.call(document.querySelectorAll('.svc-line'), function (line) {
+      var aud = line.getAttribute('data-audience'), h = line.querySelector('.svc-line-head h3'), p = line.querySelector('.svc-line-head > p');
+      var la = line.querySelector('.svc-line-head .row-links a');
+      if (!h) return;
+      items.push({ title: h.textContent.trim(), desc: p ? p.textContent.trim() : '', href: la ? la.getAttribute('href') : null, aud: aud, text: line.getAttribute('data-search') || h.textContent.toLowerCase() });
+      Array.prototype.forEach.call(line.querySelectorAll('.entry'), function (en) {
+        var s = en.querySelector('summary'), ea = en.querySelector('.entry-body .know-more a');
+        if (!s) return;
+        items.push({ title: s.textContent.trim(), desc: h.textContent.trim(), href: ea ? ea.getAttribute('href') : null, aud: aud, text: en.getAttribute('data-search') || s.textContent.toLowerCase() });
+      });
+    });
+    var suggest = window.findSuggest ? window.findSuggest({ input: q, id: 'svc-suggest', items: items, getFilter: function () { return filter; }, commit: commit }) : null;
+    if (clearBtn) clearBtn.addEventListener('click', function () { commit(''); q.focus(); });
+    q.addEventListener('search', function () { if (!q.value && applied) commit(''); });
     chips.forEach(function (c) { c.addEventListener('click', function () {
       filter = c.getAttribute('data-f');
       if (fnow) fnow.textContent = names[filter] ? ': ' + names[filter] : '';
       chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
       run();
+      if (suggest) suggest.refresh();
     }); });
     run();
   })();

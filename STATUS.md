@@ -77,6 +77,17 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### Suggestions dropdown in the Patient education and Services find boxes (13 December, branch claude/search-suggestions, not pushed)
+
+Akshar asked that typing in the find box shows a dropdown of suggested pages and that pressing Enter shows the full list.
+
+- **How it works.** Typing opens a dropdown of up to 6 suggestions (title and a short line), best title matches first. Choosing one opens that page. Enter, or the "Show all results for ..." row at the bottom, filters the full list on the page and shows "Showing N of M articles for ..." (Services: "N matches for ...") with a "Clear search" button. Typing alone no longer reshuffles the list. Everyone / Adults / Children still apply to the suggestions and the results. With nothing matching, the dropdown says so and offers Call and Email; pressing Enter then shows the contact box on the page. Escape or clicking elsewhere closes it.
+- **Shared code.** `src/components/FindSuggest.astro` (one script used by both pages); styles at the end of `global.css`. Services suggestions list both the service lines and the operations inside them; an item with no published page filters the list to that item instead of opening a page.
+- **Accessibility.** Built as a standard combobox (arrow keys, Enter, Escape, announced list, highlighted option has the orange focus ring). Not tested with a real screen reader.
+- **Tested** in the browser on the drafts version (68 articles, 52 service items): typing, arrow keys, Enter on a highlighted suggestion (opened the article), Enter with nothing highlighted, Escape, no match, Clear search, the Adults and Children filters refreshing the suggestions, desktop and phone width (no sideways scrolling, rows 44px or taller, the "Show all" row stays pinned at the bottom of the list while it scrolls). Both builds 0 errors; speed check 99 to 100 on the pages.
+- **Note.** On the real build only 1 article is published, so suggestions will be sparse there until the drafts are published.
+- **Roll back:** revert the commit.
+
 ### Contact message when a search finds nothing (13 December, branch claude/search-contact-message, not pushed)
 
 Akshar asked that anyone who searches for something the website does not have is told to contact us. Done in all three places:
