@@ -423,3 +423,36 @@ details.more > :not(summary) { max-width: 44rem; }
   .toc a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Our Algorithm of Care on Your visit: a line fills down the page and each step lights up as you reach it (src/components/CareFlow.astro).
+   Without the script, or with reduce motion, every step shows in its lit state and nothing moves. */
+.cf { margin: 3rem 0 0; }
+.cf-intro { max-width: 44rem; }
+.cf-track { position: relative; margin: 1.75rem 0 0; max-width: 52rem; }
+.cf-rail { position: absolute; left: calc(1.25rem - 1.5px); top: 1.25rem; bottom: 1.25rem; width: 3px; border-radius: 2px; background: var(--line); }
+.cf-fill { display: block; width: 100%; height: 0; border-radius: 2px; background: var(--navy); transition: height .25s ease-out; }
+.cf:not(:has(.cf-live)) .cf-fill { height: 100%; }
+.cf-phase { position: relative; padding: 1.25rem 0 .25rem; }
+.cf-phase-head { margin: 0 0 .25rem 4.4rem; }
+.cf-phase-head h3 { margin: 0; font-size: 1.35rem; }
+.cf-phase-head p { margin: .15rem 0 0; color: var(--muted); font-size: .95rem; }
+.cf-phase ol { list-style: none; margin: 0; padding: 0; }
+.cf-stop { display: grid; grid-template-columns: 2.5rem 1fr; gap: 0 .9rem; padding: .9rem 0; position: relative; }
+.cf-node { position: relative; z-index: 1; width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: .85rem; background: var(--navy); color: #fff; border: 2px solid var(--navy); transition: background .25s, color .25s; }
+.cf-body { padding: .1rem 1rem .3rem; border-radius: var(--radius); transition: background .25s; }
+.cf-body h4 { margin: .15rem 0 .3rem; font-size: 1.08rem; line-height: 1.3; letter-spacing: -0.01em; color: var(--navy); }
+.cf-body p { margin: 0; color: var(--muted); }
+.cf-body .link-arrow { position: relative; display: inline-block; margin-top: .75rem; font-size: .95rem; }
+.cf-body .link-arrow::before { content: ''; position: absolute; inset: -.75rem -.5rem; }
+.cf-live .cf-stop:not([data-on]) .cf-node { background: #fff; color: var(--navy); }
+.cf-live .cf-stop[data-current] .cf-body { background: var(--tint); }
+.cf-more { margin: .5rem 0 0 4.4rem; }
+.cf-fork .cf-node { background: var(--accent); border-color: var(--accent); }
+.cf-live .cf-fork:not([data-on]) .cf-node { background: #fff; color: var(--accent); }
+.cf-choices { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .6rem; }
+.cf-choices li { background: var(--tint-2); border-radius: var(--radius); padding: .8rem 1rem; display: grid; gap: .15rem; }
+.cf-choices strong { color: var(--navy); }
+.cf-choices span { color: var(--muted); font-size: .95rem; }
+.cf-note { margin: .9rem 0 0; font-weight: 600; color: var(--navy) !important; }
+@media (min-width: 48rem) { .cf-choices { grid-template-columns: repeat(3, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .cf-fill, .cf-node, .cf-body { transition: none; } }

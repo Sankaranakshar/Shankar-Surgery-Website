@@ -43,6 +43,7 @@ export const visit = {
     ['booking', 'Booking'],
     ['what-to-bring', 'What to bring'],
     ['at-the-consultation', 'Consultation'],
+    ['care-algorithm', 'Care plan'],
     ['where-and-when', 'Find us'],
     ['fees-medisave-and-insurance', 'Fees'],
     ['in-an-emergency', 'Emergency'],
