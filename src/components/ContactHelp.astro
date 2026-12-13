@@ -1,0 +1,14 @@
+---
+// "Cannot find what you are looking for? Contact us and we will guide you." box with Call and Email.
+// Hidden until a search finds nothing; the page script on Search, Services and Patient education shows it.
+import { clinic } from '../site';
+const { id } = Astro.props;
+---
+<div class="search-help" id={id} hidden>
+  <p><strong>Cannot find what you are looking for?</strong> Contact us and we will guide you.</p>
+  <p class="search-help-actions">
+    <a class="btn btn-primary" href={clinic.phoneLink}>Call {clinic.phone}</a>
+    <a class="link-arrow" href={`mailto:${clinic.email}`}>Email us</a>
+  </p>
+  <p class="search-help-note">In an emergency, call 995.</p>
+</div>

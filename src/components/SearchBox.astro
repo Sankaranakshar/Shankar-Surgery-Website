@@ -1,9 +1,11 @@
 ---
 // Site search (Pagefind). The search index is built when the site is built, so search does not work in
 // `npm run dev`; use `npm run build && npm run preview` to try it. No form is used: the box is drawn by script.
+import ContactHelp from './ContactHelp.astro';
 ---
 <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
 <div id="site-search" role="search" aria-label="Search this website"></div>
+<ContactHelp id="search-help" />
 <noscript><p>Search needs JavaScript. You can also call us on the number at the top of the page.</p></noscript>
 <script is:inline src="/pagefind/pagefind-ui.js"></script>
 <script is:inline>
@@ -11,8 +13,15 @@
     if (!window.PagefindUI) return;
     var ui = new PagefindUI({
       element: '#site-search', processResult: function (r) { r.url = r.url.replace(/\.html$/, ''); return r; }, showImages: false, showSubResults: false, resetStyles: false, autofocus: false,
-      translations: { placeholder: 'Search this website', zero_results: 'No pages found for [SEARCH_TERM]. Try a simpler word, or call the clinic.' }
+      translations: { placeholder: 'Search this website', zero_results: 'We could not find [SEARCH_TERM] on this website. You can also try a simpler word.' }
     });
+    // Show the contact box whenever the search finds nothing (Pagefind shows its "zero results" message then).
+    var host = document.getElementById('site-search'), help = document.getElementById('search-help');
+    function sync() {
+      var m = host.querySelector('.pagefind-ui__message');
+      help.hidden = !(m && m.textContent.indexOf('We could not find') === 0);
+    }
+    new MutationObserver(sync).observe(host, { childList: true, subtree: true, characterData: true });
     var q = new URLSearchParams(location.search).get('q');
     if (q) ui.triggerSearch(q);
   });

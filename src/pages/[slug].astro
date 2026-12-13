@@ -6,7 +6,7 @@ import { Image, getImage } from 'astro:assets';
 import { live } from '../lib/content';
 import PageLayout from '../layouts/PageLayout.astro';
 import Team from '../components/Team.astro';
-import CareSteps from '../components/CareSteps.astro';
+import CareFlow from '../components/CareFlow.astro';
 import KnowMore from '../components/KnowMore.astro';
 import { clinic, shownTitle } from '../site';
 import { doctorNode, ids } from '../lib/schema';
@@ -56,7 +56,7 @@ const jumpHeadings = entry.id === 'about' ? aboutJump : doctor ? [] : headings;
   )}
   <Content />
   {entry.id === 'about' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'choosing-conventional-or-less-invasive-surgery' }]} /></div>}
-  {entry.id === 'about' && <CareSteps slot="after" />}
+  {entry.id === 'about' && <div slot="after"><CareFlow headingId="our-algorithm-of-care" /></div>}
   {doctor && doctor.slug === 'dr-sriram-shankar' && <div slot="after" class="prose"><KnowMore items={[{ slug: 'your-heart-surgery-journey', label: 'Know more: your surgery journey' }, { slug: 'choosing-conventional-or-less-invasive-surgery', label: 'Know more: choosing between conventional and less invasive surgery' }]} /></div>}
   {entry.id === 'about' && <Team slot="after" />}
   {entry.id === 'about' && (

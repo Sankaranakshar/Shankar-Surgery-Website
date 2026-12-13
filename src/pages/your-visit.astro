@@ -33,6 +33,13 @@ const jump = visit.jump.map(([slug, text]) => ({ depth: 2, slug, text }));
     ))}
   </div>
 
+  <section class="info-card care-note" id={visit.care.id} aria-labelledby={`${visit.care.id}-h`}>
+    <h2 id={`${visit.care.id}-h`}>{visit.care.title}</h2>
+    <p>{visit.care.text}</p>
+    <a class="link-arrow" href={visit.care.link.href}>{visit.care.link.label}</a>
+  </section>
+
+
   <div class="visit-info">
     <section class="info-card" id={visit.where.id} aria-labelledby={`${visit.where.id}-h`}>
       <h2 id={`${visit.where.id}-h`}>{visit.where.title}</h2>

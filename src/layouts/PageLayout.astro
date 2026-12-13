@@ -27,6 +27,9 @@ interface Props {
 const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, sideToc = false, ownDisclaimer = false, jumpLabel, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
 const jump = headings.filter((h) => h.depth === 2);
 const toc = sideToc && jump.length >= 3;
+// On phones, a long row of section buttons would fill the first screen, so it folds behind one button (script below).
+// Pages that have their own Filters panel (jumpLabel) are left alone.
+const foldJump = jump.length >= 6 && !jumpLabel;
 const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
 const author = medical ? doctorOf(medical.author) : null;
 const nodes = [
@@ -45,8 +48,15 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
       {intro && <p class="lead">{intro}</p>}
       <slot name="head" />
       {jump.length >= 3 && jumpLabel && <p class="jump-label" id="jump-label">{jumpLabel}</p>}
+      {foldJump && (
+        <button type="button" class="pe-filter-btn jump-toggle" id="jump-toggle" aria-expanded="false" aria-controls="jump-list" hidden>
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5h14M3 10h14M3 15h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+          <span>On this page</span>
+          <svg class="pe-chev" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+      )}
       {jump.length >= 3 && (
-        <ul class={toc ? 'jump jump-has-toc' : 'jump'} aria-label="On this page">
+        <ul class={toc ? 'jump jump-has-toc' : 'jump'} id="jump-list" aria-label="On this page">
           {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
         </ul>
       )}
@@ -74,6 +84,22 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
     </div>
   </section>
   {!hideVisit && <Visit />}
+  {foldJump && (
+    <script is:inline>
+      // Phones only: fold the section buttons behind one button. Without JavaScript the buttons stay in view.
+      (function () {
+        var btn = document.getElementById('jump-toggle'), list = document.getElementById('jump-list');
+        if (!btn || !list || !window.matchMedia) return;
+        var mq = window.matchMedia('(max-width: 47.99rem)');
+        function set(open) { list.hidden = !open; btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+        function apply() { if (mq.matches) { btn.hidden = false; set(false); } else { btn.hidden = true; list.hidden = false; } }
+        btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+        list.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a') && mq.matches) set(false); });
+        if (mq.addEventListener) mq.addEventListener('change', apply); else mq.addListener(apply);
+        apply();
+      })();
+    </script>
+  )}
   {toc && (
     <script is:inline>
       (function () {

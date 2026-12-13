@@ -106,8 +106,7 @@ Address of each article: `/patient-education/<address>`. "Covers" is what makes 
 | 19 | patent-ductus-arteriosus-ligation | The vessel that should close after birth; tying and dividing it |
 | 20 | coarctation-of-the-aorta-repair | Narrowed aorta; blood pressure in arms against legs; removing or widening the narrowing |
 | 21 | interrupted-aortic-arch-repair | A missing section of the arch; joining the parts |
-| 22 | double-aortic-arch-repair | Two arches around the windpipe and food pipe; dividing one |
-| 23 | vascular-ring-repair | Vessels forming a ring; breathing and swallowing; dividing the ring |
+| 22, 23 | vascular-ring-repair | MERGED 13 Dec 2026: vascular ring and double aortic arch in one article (the separate double-aortic-arch-repair article was removed). Vessels forming a ring; breathing and swallowing; dividing the ring |
 | 24 | aortopulmonary-window-repair | Opening between the aorta and lung artery; closing it |
 | 25 | tetralogy-of-fallot-repair | The four defects; blue spells in general; closing the hole and widening the outlet to the lungs |
 | 26 | pulmonary-atresia-repair | Blocked route to the lungs; creating a route; further operations as a child grows |

@@ -127,7 +127,7 @@ export const clinic = {
       photo: 'ms-manjit-kaur.jpg',
       focus: '75% 55%',
       bio: [
-        'Ms Kaur graduated in nursing in Singapore and has cared for patients with cardiovascular diseases for over 28 years, including children with heart disease. She offers nursing counselling and counselling on the costs of surgery, speaks English, Malay, Hindi, Punjabi and Bahasa, and supports patients both in and out of hospital.',
+        'Ms Kaur graduated in nursing in Singapore and has cared for patients with cardiovascular diseases for over 28 years, including children with heart disease. She offers nursing counselling and counselling on the costs of surgery, speaks English, Malay, Hindi and Punjabi, and supports patients both in and out of hospital.',
       ],
     },
   ],

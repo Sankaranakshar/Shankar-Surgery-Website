@@ -4,12 +4,16 @@ description: How less invasive heart surgery is done at Shankar Surgery, Singapo
 heading: Less invasive heart surgery
 intro: Surgery through smaller, carefully planned incisions, in adults and children.
 author: Dr Sriram Shankar
-updated: 2026-12-08
+updated: 2026-12-13
 order: 8
 draft: true
 ---
 
-## How it is planned
+## What it is
+
+Surgery through smaller, carefully planned incisions, in adults and children.
+
+## How we operate
 
 Every patient has surgery planned for the right access. The doctor explains the choice between conventional and less invasive surgery, and you and your family decide. The sections below give the detail, for readers who want it.
 
@@ -61,3 +65,13 @@ Echocardiography before and after the operation assesses the defect and the adeq
 - Repair of aneurysm of the sinus of Valsalva, among others
 
 </details>
+
+## How we plan your care
+
+Every patient gets a clear plan: observation, medical treatment or surgery. The doctor reviews your reports and scans, explains the condition and the choices, and agrees a plan with you. Second opinions are welcome.
+
+## Next step
+
+- [Your visit: how to book and what to bring](/your-visit)
+- [All conditions and operations we treat](/services)
+- [Patient education articles](/patient-education)

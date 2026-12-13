@@ -8,6 +8,8 @@ import { clinic } from '../site';
 import ArticleCards from '../components/ArticleCards.astro';
 import { topics, startHere, conditionGroups } from '../sites/shankar-surgery/patient-education';
 import Disclaimer from '../components/Disclaimer.astro';
+import ContactHelp from '../components/ContactHelp.astro';
+import FindSuggest from '../components/FindSuggest.astro';
 const entry = (await getEntry('pages', 'patient-education'))!;
 const d = entry.data;
 const articles = (await live('articles')).sort((a, b) => (a.data.order - b.data.order) || (+b.data.published - +a.data.published));
@@ -30,8 +32,11 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
 <PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide ownDisclaimer jumpLabel="Jump to a topic" headings={jump} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
   <div class="pe-find" id="pe-find" slot="head" hidden>
     <label for="pe-q">Find an article</label>
-    <input id="pe-q" type="search" placeholder="For example: valve, aorta" autocomplete="off" enterkeyhint="search" />
+    <div class="pe-suggest" data-tel={clinic.phoneLink} data-phone={clinic.phone} data-mail={`mailto:${clinic.email}`}>
+      <input id="pe-q" type="search" placeholder="For example: valve, aorta" autocomplete="off" enterkeyhint="search" />
+    </div>
     <p id="pe-count" class="pe-count" role="status" aria-live="polite" data-total={total}></p>
+    <button type="button" class="pe-clear" id="pe-clear" hidden>Clear search</button>
     <button type="button" class="pe-filter-btn" id="pe-filter-btn" aria-expanded="false" aria-controls="pe-chips" hidden>
       <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5h14M6 10h8M9 15h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
       <span>Filters<span class="pe-filter-now" id="pe-filter-now"></span></span>
@@ -47,7 +52,7 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
         </div>
       </div>
     )}
-    <p id="pe-none" class="pe-none" hidden>Nothing matches that. Try a simpler word, or call us on <a href={clinic.phoneLink}>{clinic.phone}</a>.</p>
+    <ContactHelp id="pe-none" />
   </div>
   {start && (
     <section class="pe-start" aria-labelledby="pe-start-h">
@@ -82,8 +87,9 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
   <Disclaimer />
 </PageLayout>
 
+<FindSuggest />
 <script is:inline>
-  // Find-as-you-type and Everyone / Adults / Children for the article lists. Without JavaScript the box stays hidden and every article stays visible.
+  // Find box with a suggestions dropdown (typing suggests, Enter shows the full list) and Everyone / Adults / Children for the article lists. Without JavaScript the box stays hidden and every article stays visible.
   (function () {
     var box = document.getElementById('pe-find'), q = document.getElementById('pe-q');
     if (!box || !q) return;
@@ -104,9 +110,21 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
       if (fbtn) fbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
     if (fbtn) { fbtn.hidden = false; panel(false); fbtn.addEventListener('click', function () { panel(fbtn.getAttribute('aria-expanded') !== 'true'); }); }
-    var filter = 'all';
+    var filter = 'all', applied = '', clearBtn = document.getElementById('pe-clear');
+    // On phones a long group shows its first 6 articles and a Show all button. Searching or filtering always shows every match.
+    var LIMIT = 6, mq = window.matchMedia ? window.matchMedia('(max-width: 47.99rem)') : { matches: false };
+    function more(g) {
+      var b = g.querySelector('.pe-more');
+      if (!b) {
+        b = document.createElement('button');
+        b.type = 'button'; b.className = 'btn btn-ghost pe-more'; b.hidden = true;
+        b.addEventListener('click', function () { g.setAttribute('data-open', g.getAttribute('data-open') === '1' ? '0' : '1'); run(); if (g.getAttribute('data-open') !== '1') g.scrollIntoView({ block: 'start' }); });
+        g.appendChild(b);
+      }
+      return b;
+    }
     function run() {
-      var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0, searching = words.length > 0 || filter !== 'all';
+      var words = applied.toLowerCase().split(/\s+/).filter(Boolean), shown = 0, searching = words.length > 0 || filter !== 'all';
       groups.forEach(function (g) {
         var aud = g.getAttribute('data-audience');
         var audOk = filter === 'all' || aud === 'all' || aud === filter;
@@ -119,18 +137,49 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
           if (hit) visible++;
         });
         g.hidden = visible === 0;
+        var canFold = mq.matches && !searching && visible > LIMIT + 2;
+        var open = g.getAttribute('data-open') === '1';
+        var n = 0;
+        Array.prototype.forEach.call(items, function (it) {
+          if (!it.hidden && canFold && !open && ++n > LIMIT) it.setAttribute('data-fold', ''); else it.removeAttribute('data-fold');
+        });
+        var mb = more(g), gh = g.querySelector('h2');
+        mb.hidden = !canFold;
+        mb.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mb.textContent = open ? 'Show fewer' : 'Show all ' + visible;
+        mb.setAttribute('aria-label', (open ? 'Show fewer articles in ' : 'Show all ' + visible + ' articles in ') + (gh ? gh.textContent : 'this group'));
         shown += visible;
         pills.forEach(function (p) { if (p.getAttribute('href') === '#' + g.getAttribute('aria-labelledby')) p.parentNode.hidden = visible === 0; });
       });
       none.hidden = shown !== 0;
-      count.textContent = searching ? 'Showing ' + shown + ' of ' + total + ' articles.' : 'Showing all ' + total + ' articles. Select one to read it.';
+      if (clearBtn) clearBtn.hidden = !applied;
+      count.textContent = searching ? 'Showing ' + shown + ' of ' + total + ' articles' + (applied ? ' for \u201c' + applied + '\u201d' : '') + '.' : 'Showing all ' + total + ' articles. Select one to read it.';
     }
-    q.addEventListener('input', run);
+    // The typed words only filter the full list when Enter is pressed (or "Show all results" is chosen).
+    function commit(text) {
+      applied = text.trim(); q.value = applied; run();
+      var g = document.querySelector('.pe-group:not([hidden])');
+      if (applied && g && g.getBoundingClientRect().top > window.innerHeight * 0.6) g.scrollIntoView({ block: 'start' });
+    }
+    var items = [];
+    groups.forEach(function (g) {
+      var aud = g.getAttribute('data-audience');
+      Array.prototype.forEach.call(g.querySelectorAll('.pe-item, .pe-grid li'), function (li) {
+        var a = li.querySelector('a'), t = li.querySelector('.pe-item-title, h3'), d = li.querySelector('.pe-item-desc, .pe-desc');
+        if (!a || !t) return;
+        items.push({ title: t.textContent.trim(), desc: d ? d.textContent.trim() : '', href: a.getAttribute('href'), aud: aud, text: (t.textContent + ' ' + (d ? d.textContent : '')).toLowerCase() });
+      });
+    });
+    var suggest = window.findSuggest ? window.findSuggest({ input: q, id: 'pe-suggest', items: items, getFilter: function () { return filter; }, commit: commit }) : null;
+    if (clearBtn) clearBtn.addEventListener('click', function () { commit(''); q.focus(); });
+    q.addEventListener('search', function () { if (!q.value && applied) commit(''); });
+    if (mq.addEventListener) mq.addEventListener('change', run);
     chips.forEach(function (c) { c.addEventListener('click', function () {
       filter = c.getAttribute('data-f');
       if (fnow) fnow.textContent = names[filter] ? ': ' + names[filter] : '';
       chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
       run();
+      if (suggest) suggest.refresh();
     }); });
     run();
   })();

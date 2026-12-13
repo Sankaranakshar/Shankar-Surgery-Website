@@ -1,0 +1,94 @@
+---
+// Our Algorithm of Care as a scroll-driven line: a line fills down the page and each step lights up as you reach it.
+// Wording comes from src/sites/<site>/algorithm.ts, the same file the About page uses, so the two cannot disagree.
+// Without JavaScript, or with "reduce motion" switched on, nothing moves: all seven steps show as a plain list.
+import { algorithm } from '../sites/shankar-surgery/algorithm';
+import KnowMore from './KnowMore.astro';
+// headingId lets a page keep its own link anchor (the About page uses #our-algorithm-of-care, which other pages link to).
+const { headingId = 'care-algorithm-h' } = Astro.props;
+// Short labels for the choice that is made at the end of step 3 (wording from the Services page and the care journey article).
+const choices = [
+  { title: 'Observation', text: 'We watch carefully over time.' },
+  { title: 'Medical treatment', text: 'Treatment with medicine.' },
+  { title: 'Surgery', text: 'We explain the operation, its risks and its benefits.' },
+];
+---
+<section class="cf" id="care-algorithm" aria-labelledby={headingId}>
+  <div class="prose cf-intro">
+    <h2 id={headingId}>{algorithm.heading}</h2>
+    <p>{algorithm.intro}</p>
+  </div>
+  <div class="cf-track" id="cf-track">
+    <div class="cf-rail" aria-hidden="true"><span class="cf-fill" id="cf-fill"></span></div>
+    {algorithm.phases.map((p, i) => (
+      <>
+        <div class="cf-phase" aria-labelledby={`cf-phase-${p.no}`}>
+          <div class="cf-phase-head">
+            <h3 id={`cf-phase-${p.no}`}>{p.title}</h3>
+            <p>{p.range}{i > 0 ? ', if you choose surgery' : ''}</p>
+          </div>
+          <ol role="list" start={Number(p.steps[0].n)}>
+            {p.steps.map((s) => (
+              <li class="cf-stop">
+                <span class="cf-node" aria-hidden="true">{s.n}</span>
+                <div class="cf-body">
+                  <h4>{s.title}</h4>
+                  <p>{s.text}</p>
+                  {s.link && <a class="link-arrow" href={s.link.href}>{s.link.label}</a>}
+                </div>
+              </li>
+            ))}
+          </ol>
+          <KnowMore items={p.more} class="cf-more" />
+        </div>
+        {i === 0 && (
+          <div class="cf-stop cf-fork" role="group" aria-labelledby="cf-fork-h">
+            <span class="cf-node" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" focusable="false"><path d="M10 3v6m0 0l-5 4v4M10 9l5 4v4M10 9v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </span>
+            <div class="cf-body">
+              <h4 id="cf-fork-h">Your plan, chosen with you</h4>
+              <p>At the end of step 3, you and your family decide with us. You may ask for a second opinion at any point.</p>
+              <ul class="cf-choices" role="list">
+                {choices.map((c) => <li><strong>{c.title}</strong><span>{c.text}</span></li>)}
+              </ul>
+              <p class="cf-note">Steps 04 to 07 below apply if you choose surgery.</p>
+            </div>
+          </div>
+        )}
+      </>
+    ))}
+  </div>
+</section>
+
+<script is:inline>
+  // Lights the steps as they scroll into view and fills the line down to the latest one. Does nothing when "reduce motion" is on.
+  (function () {
+    var track = document.getElementById('cf-track'), fill = document.getElementById('cf-fill'), rail = fill && fill.parentNode;
+    if (!track || !fill) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var stops = Array.prototype.slice.call(track.querySelectorAll('.cf-stop'));
+    track.classList.add('cf-live');
+    var queued = false;
+    function update() {
+      queued = false;
+      var line = window.innerHeight * 0.62, tTop = track.getBoundingClientRect().top, last = -1, lastY = 0;
+      // The grey line runs from the centre of the first circle to the centre of the last one.
+      var f = stops[0].querySelector('.cf-node').getBoundingClientRect(), l = stops[stops.length - 1].querySelector('.cf-node').getBoundingClientRect();
+      var y0 = f.top + f.height / 2 - tTop, y1 = l.top + l.height / 2 - tTop;
+      rail.style.top = y0 + 'px'; rail.style.bottom = 'auto'; rail.style.height = (y1 - y0) + 'px';
+      stops.forEach(function (s, i) {
+        var n = s.querySelector('.cf-node').getBoundingClientRect(), mid = n.top + n.height / 2;
+        var on = mid < line;
+        if (on) { s.setAttribute('data-on', ''); last = i; lastY = mid - tTop; } else { s.removeAttribute('data-on'); }
+        s.removeAttribute('data-current');
+      });
+      if (last >= 0) stops[last].setAttribute('data-current', '');
+      fill.style.height = Math.max(0, lastY - y0) + 'px';
+    }
+    function ask() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+    window.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    update();
+  })();
+</script>

@@ -84,7 +84,7 @@ nav.main a:hover { color: var(--navy); text-decoration: underline; text-decorati
 .hero h1 { color: #fff; font-weight: 500; font-size: clamp(2.2rem, 6.4vw, 3.6rem); line-height: 1.08; letter-spacing: -.02em; max-width: 15ch; margin-bottom: .6em; }
 .hero em.accent { color: var(--sky); }
 .hero .intro { font-size: 1.05rem; color: #d3e1ea; max-width: 32rem; }
-.hero .small { font-size: .75rem; font-weight: 600; color: var(--sky); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 1rem; }
+.hero .small { font-size: .875rem; font-weight: 600; color: var(--sky); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 1rem; }
 .hero-photo { margin: 0; position: relative; order: 1; min-height: 16rem; }
 .hero-photo img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .hero-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, var(--navy) 0%, rgba(0,48,73,0) 40%); pointer-events: none; }
@@ -120,7 +120,7 @@ section { padding: 3rem 0; }
 /* Services cards: the Know more button always sits at the bottom of its card, so buttons line up across a row, and is a little smaller. */
 .svc-group .rows .row { grid-template-rows: auto 1fr auto; }
 .svc-group .rows .row-links { margin-top: .9rem; align-self: end; }
-.svc-group .rows .row-links .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
+.svc-group .rows .row-links .btn { min-height: 44px; padding: .45rem 1.15rem; font-size: .85rem; }
 
 /* Why Shankar Surgery: a soft panel with a numbered list */
 .approach-panel { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; }
@@ -154,7 +154,7 @@ section { padding: 3rem 0; }
 .visit .grid { display: grid; gap: 2rem; }
 .visit .wrap { padding-bottom: 3rem; }
 .visit dl { margin: 0; display: grid; gap: 1.2rem; }
-.visit dt { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #9fb6c4; margin-bottom: .2rem; }
+.visit dt { font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #9fb6c4; margin-bottom: .2rem; }
 .visit dd { margin: 0; }
 
 /* ---- Footer ---- */
@@ -192,7 +192,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 /* Our Algorithm of Care (About): three phase cards, side by side on a wide screen, stacked on a phone */
 .phases { display: grid; gap: 1rem; margin: 1.75rem 0 0; }
 .phase { background: var(--tint); border-radius: var(--radius-lg); padding: 1.75rem 1.5rem; }
-.phase-eyebrow { margin: 0 0 .35rem; font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.phase-eyebrow { margin: 0 0 .35rem; font-size: .875rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
 .phase h3 { margin: 0 0 .2rem; font-size: 1.45rem; }
 .phase-range { margin: 0 0 1rem; font-size: .9rem; color: var(--muted); }
 .phase ol { list-style: none; margin: 0; padding: 0; }
@@ -211,15 +211,10 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 /* Services: each group is a header on the left and tiles on the right (stacked on a phone) */
 .svc-group { margin: 0 0 3rem; padding: 0; display: grid; gap: 1.25rem; }
 .svc-head { max-width: 30rem; }
-.svc-kicker { margin: 0 0 .35rem; font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.svc-kicker { margin: 0 0 .35rem; font-size: .875rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
 .svc-group h2 { margin: 0 0 .5rem; font-size: 1.6rem; }
 .svc-blurb { margin: 0; color: var(--muted); }
 /* Services lookup: search box, then each condition with its operations as small expandable entries */
-.svc-find { background: var(--tint); border-radius: var(--radius-lg); padding: 1.5rem; margin: 0 0 2.5rem; display: grid; gap: .6rem; max-width: 44rem; }
-.svc-find label { font-weight: 600; color: var(--navy); }
-.svc-find input { width: 100%; min-height: 52px; font: inherit; padding: .6rem 1.1rem; border: 2px solid var(--line); border-radius: var(--pill); background: #fff; color: var(--ink); }
-.svc-find input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-color: var(--navy); }
-.svc-count, .svc-none { margin: 0; color: var(--muted); font-size: .95rem; }
 .prose .svc-lines, .prose .entries { padding-left: 0; margin-bottom: 0; }
 .prose .entries { margin-top: 1.1rem; }
 .prose .svc-line, .prose .entry { margin-bottom: 0; }
@@ -231,7 +226,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .svc-line-head h3 { margin: 0 0 .35rem; }
 .svc-line-head p { margin: 0; color: var(--muted); }
 .svc-line .row-links { margin-top: .9rem; }
-.svc-line .row-links .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; background: #fff; }
+.svc-line .row-links .btn { min-height: 44px; padding: .45rem 1.15rem; font-size: .85rem; background: #fff; }
 .entries { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: .5rem; }
 .entry details { background: #fff; border-radius: 14px; padding: 0 1.1rem; }
 .entry summary { cursor: pointer; font-weight: 600; color: var(--navy); padding: .85rem 0; min-height: 48px; line-height: 1.4; display: flex; align-items: center; justify-content: space-between; gap: 1rem; list-style: none; }
@@ -242,9 +237,9 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .entry-body p { margin: 0 0 .6rem; color: var(--ink); }
 .entry-body p:last-child { margin-bottom: 0; }
 .svc-disclaimer { max-width: 44rem; margin: 0 0 2.5rem; }
-@media (max-width: 47.99rem) { .svc-disclaimer { margin-bottom: 1.5rem; padding: .9rem 1.1rem; font-size: .88rem; } .svc-find { margin-bottom: 1.25rem; } }
+@media (max-width: 47.99rem) { .svc-disclaimer { margin-bottom: 1.5rem; padding: .9rem 1.1rem; font-size: .88rem; } }
 .entry-body .know-more { margin: 1rem 0 0; }
-.entry-body .know-more .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
+.entry-body .know-more .btn { min-height: 44px; padding: .45rem 1.15rem; font-size: .85rem; }
 .svc-plan { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; display: grid; gap: 1.25rem; align-items: center; margin-top: 1rem; }
 .svc-plan h2 { margin: 0 0 .5rem; font-size: 1.5rem; }
 .svc-plan p { margin: 0; max-width: 36rem; color: var(--muted); }
@@ -271,7 +266,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .info-card h2 { margin: 0 0 .75rem; font-size: 1.45rem; padding: 0; border: 0; }
 .info-card p { margin: 0 0 1rem; color: var(--muted); }
 .info-card dl { margin: 0; display: grid; gap: 1.1rem; }
-.info-card dt { font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .2rem; }
+.info-card dt { font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .2rem; }
 .info-card dd { margin: 0; }
 .info-card .link-arrow { position: relative; }
 .info-card .link-arrow::before { content: ''; position: absolute; inset: -.75rem -.5rem; } /* a bigger tap area, 44px tall */
@@ -298,7 +293,7 @@ details.more > :not(summary) { max-width: 44rem; }
 
 /* Patient education: start-here panel, groups of article cards */
 .pe-start { background: var(--navy); color: #e4edf2; border-radius: var(--radius-lg); padding: 1.75rem 1.5rem; display: grid; gap: 1.1rem; align-items: center; margin: 1.5rem 0 0; }
-.pe-kicker { margin: 0 0 .35rem; font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #b9cad4; }
+.pe-kicker { margin: 0 0 .35rem; font-size: .875rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #b9cad4; }
 .pe-start h2 { color: #fff; margin: 0 0 .4rem; padding: 0; border: 0; font-size: 1.5rem; }
 .pe-start p { margin: 0; }
 .pe-start .btn { justify-self: start; }
@@ -428,3 +423,96 @@ details.more > :not(summary) { max-width: 44rem; }
   .toc a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Our Algorithm of Care on Your visit: a line fills down the page and each step lights up as you reach it (src/components/CareFlow.astro).
+   Without the script, or with reduce motion, every step shows in its lit state and nothing moves. */
+.cf { margin: 3rem 0 0; }
+.cf-intro { max-width: 44rem; }
+.cf-track { position: relative; margin: 1.75rem 0 0; max-width: 52rem; }
+.cf-rail { position: absolute; left: calc(1.25rem - 1.5px); top: 1.25rem; bottom: 1.25rem; width: 3px; border-radius: 2px; background: var(--line); }
+.cf-fill { display: block; width: 100%; height: 0; border-radius: 2px; background: var(--navy); transition: height .25s ease-out; }
+.cf:not(:has(.cf-live)) .cf-fill { height: 100%; }
+.cf-phase { position: relative; padding: 1.25rem 0 .25rem; }
+.cf-phase-head { margin: 0 0 .25rem 4.4rem; }
+.cf-phase-head h3 { margin: 0; font-size: 1.35rem; }
+.cf-phase-head p { margin: .15rem 0 0; color: var(--muted); font-size: .95rem; }
+.cf-phase ol { list-style: none; margin: 0; padding: 0; }
+.cf-stop { display: grid; grid-template-columns: 2.5rem 1fr; gap: 0 .9rem; padding: .9rem 0; position: relative; }
+.cf-node { position: relative; z-index: 1; width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: .85rem; background: var(--navy); color: #fff; border: 2px solid var(--navy); transition: background .25s, color .25s; }
+.cf-body { padding: .1rem 1rem .3rem; border-radius: var(--radius); transition: background .25s; }
+.cf-body h4 { margin: .15rem 0 .3rem; font-size: 1.08rem; line-height: 1.3; letter-spacing: -0.01em; color: var(--navy); }
+.cf-body p { margin: 0; color: var(--muted); }
+.cf-body .link-arrow { position: relative; display: inline-block; margin-top: .75rem; font-size: .95rem; }
+.cf-body .link-arrow::before { content: ''; position: absolute; inset: -.75rem -.5rem; }
+.cf-live .cf-stop:not([data-on]) .cf-node { background: #fff; color: var(--navy); }
+.cf-live .cf-stop[data-current] .cf-body { background: var(--tint); }
+.cf-more { margin: .5rem 0 0 4.4rem; }
+.cf-fork .cf-node { background: var(--accent); border-color: var(--accent); }
+.cf-live .cf-fork:not([data-on]) .cf-node { background: #fff; color: var(--accent); }
+.cf-choices { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .6rem; }
+.cf-choices li { background: var(--tint-2); border-radius: var(--radius); padding: .8rem 1rem; display: grid; gap: .15rem; }
+.cf-choices strong { color: var(--navy); }
+.cf-choices span { color: var(--muted); font-size: .95rem; }
+.cf-note { margin: .9rem 0 0; font-weight: 600; color: var(--navy) !important; }
+@media (min-width: 48rem) { .cf-choices { grid-template-columns: repeat(3, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .cf-fill, .cf-node, .cf-body { transition: none; } }
+
+/* Touch targets (our rule is 44px). Links in the footer and the breadcrumb sit close together, so on phones and tablets they get taller rows or a bigger invisible tap area. */
+.f-contact { margin: 0; display: grid; justify-items: start; }
+@media (max-width: 47.99rem), (pointer: coarse) {
+  footer ul { gap: 0; }
+  footer li a, .f-contact a { display: flex; align-items: center; min-height: 44px; width: fit-content; }
+  .next-step li a { display: inline-flex; align-items: center; min-height: 44px; }
+  .plain-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .crumbs a { position: relative; }
+  .crumbs a::before { content: ''; position: absolute; inset: -.85rem -.35rem; }
+}
+.jump-toggle { margin-top: 1.25rem; }
+.jump-toggle + .jump { margin-top: .75rem; }
+
+/* Home page on phones: the strip under the hero repeats what the contact band and the bottom bar already show. */
+.swipe-hint { display: none; margin: -.5rem 0 1rem; color: var(--muted); font-size: .9rem; }
+@media (max-width: 47.99rem) {
+  .facts { display: none; }
+  .swipe-hint { display: block; }
+}
+
+/* Patient education on phones: articles folded behind a Show all button (see the script in patient-education.astro). */
+[data-fold] { display: none !important; }
+.pe-more { margin-top: 1rem; }
+.pe-more[hidden] { display: none; }
+
+/* Your visit: a short pointer to the Algorithm of Care (the full version is on About). */
+.care-note { margin: 1rem 0 0; }
+.care-note h2 { margin: 0 0 .5rem; font-size: 1.4rem; }
+.care-note p { margin: 0 0 1rem; max-width: 60ch; }
+/* Your visit: jump buttons landed under the fixed header; leave room for it. */
+.visit-steps .phase, .info-card, .emergency { scroll-margin-top: 88px; }
+
+/* Search: shown when nothing is found, so a patient always has a next step. */
+.search-help { margin: 1.5rem 0 0; padding: 1.5rem; background: var(--tint); border-radius: var(--radius-lg); }
+.search-help p { margin: 0 0 .75rem; }
+.search-help-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.search-help-note { margin: 0; color: var(--muted); font-size: .95rem; }
+.search-help[hidden] { display: none; }
+/* Inside the grey page heading (Services, Patient education) the contact box is white so it stands out. */
+.pe-find .search-help { background: #fff; margin: .5rem 0 0; }
+
+/* Find boxes (Services, Patient education): suggestions dropdown under the box, and the Clear search button. */
+.pe-suggest { position: relative; }
+.pe-suggest-list { position: absolute; left: 0; right: 0; top: calc(100% + .4rem); z-index: 30; list-style: none; margin: 0; padding: .4rem; background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius); box-shadow: 0 14px 32px rgba(0, 48, 73, .16); max-height: min(60vh, 26rem); overflow-y: auto; }
+.pe-suggest-list[hidden] { display: none; }
+.pe-suggest-list a[role="option"] { display: block; min-height: 44px; padding: .6rem .85rem; border-radius: .65rem; text-decoration: none; color: var(--navy); }
+.pe-suggest-list a[role="option"]:hover, .pe-suggest-list a[role="option"].is-active { background: var(--tint-2); }
+.pe-suggest-list a[role="option"].is-active { outline: 3px solid var(--orange); outline-offset: -3px; }
+.pe-suggest-title { display: block; font-weight: 600; }
+.pe-suggest-desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: .15rem; color: var(--muted); font-size: .9rem; line-height: 1.4; }
+.pe-suggest-all-li { position: sticky; bottom: -.4rem; margin: .25rem -.4rem -.4rem; padding: .25rem .4rem .4rem; background: #fff; border-top: 1px solid var(--line); border-radius: 0 0 var(--radius) var(--radius); }
+.pe-suggest-none { padding: .75rem .85rem .35rem; }
+.pe-suggest-none p { margin: 0 0 .4rem; color: var(--muted); font-size: .95rem; }
+.pe-suggest-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.pe-suggest-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--navy); }
+.pe-clear { justify-self: start; min-height: 44px; padding: 0 .25rem; font: inherit; font-weight: 600; color: var(--navy); background: none; border: 0; border-bottom: 1.5px solid var(--navy); border-radius: 0; cursor: pointer; }
+.pe-clear[hidden] { display: none; }
+.pe-clear:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.pe-group, .svc-group { scroll-margin-top: 96px; }

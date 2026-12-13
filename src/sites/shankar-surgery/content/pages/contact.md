@@ -1,5 +1,5 @@
 ---
-title: Contact and opening hours
+title: Contact and opening hours, Singapore
 description: Address, opening hours, phone and email for Shankar Surgery at Gleneagles Medical Centre, Singapore, and how to book an appointment.
 heading: Contact us
 intro: Call during opening hours. After hours, email us. In an emergency, call 995.

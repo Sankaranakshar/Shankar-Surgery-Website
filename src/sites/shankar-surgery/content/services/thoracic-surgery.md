@@ -4,19 +4,32 @@ description: Surgery for lung disease, tumours in the chest, chest wall defects 
 heading: Lung and chest surgery
 intro: Surgery for lung disease and conditions of the chest, in adults and children.
 author: Dr Sriram Shankar
-updated: 2026-12-08
+updated: 2026-12-13
 order: 5
 draft: true
 ---
 
-## Lung disease
+## What it is
 
-We manage lung disease, including cancer and tumours in the centre of the chest (mediastinal tumours), and prefer a less invasive approach.
+Surgery for lung disease and for conditions of the chest, in adults and children.
 
-## Lung failure
+## What we treat
 
-For lung failure we use ECMO, a machine that supports breathing while the lung recovers.
+- Lung disease, including lung cancer
+- Tumours in the centre of the chest (mediastinal tumours)
+- Lung failure, supported by ECMO
+- Chest wall defects, in adults and in children
 
-## Chest wall defects
+## How we operate
 
-We manage chest wall defects, in adults and in children.
+We prefer a less invasive approach for lung disease. For lung failure we use ECMO, a machine that supports breathing while the lung recovers. See [how this surgery is done](/services/minimally-invasive-heart-surgery).
+
+## How we plan your care
+
+Every patient gets a clear plan: observation, medical treatment or surgery. The doctor reviews your reports and scans, explains the condition and the choices, and agrees a plan with you. Second opinions are welcome.
+
+## Next step
+
+- [Your visit: how to book and what to bring](/your-visit)
+- [All conditions and operations we treat](/services)
+- [Patient education articles](/patient-education)

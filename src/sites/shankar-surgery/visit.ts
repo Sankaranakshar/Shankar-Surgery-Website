@@ -13,7 +13,11 @@ export const visit = {
       id: 'what-to-bring',
       n: 'Step 2',
       title: 'What to bring',
-      more: ['before-your-visit-using-ai-and-the-internet', 'second-opinions-and-what-to-bring'],
+      // Two buttons side by side, so each says what it opens (two identical "Know more" buttons were confusing).
+      more: [
+        { slug: 'before-your-visit-using-ai-and-the-internet', label: 'Preparing for your visit' },
+        { slug: 'second-opinions-and-what-to-bring', label: 'About second opinions' },
+      ],
       text: 'Your reports, scans and treatment plan, if you have seen another doctor or want a second opinion.',
     },
     {
@@ -25,6 +29,13 @@ export const visit = {
       link: { label: 'Our approach to care', href: '/about#our-algorithm-of-care' },
     },
   ],
+  // A short pointer only: the full animated Algorithm of Care is on the About page.
+  care: {
+    id: 'care-algorithm',
+    title: 'Our Algorithm of Care',
+    text: 'Every patient gets a clear plan: observation, medical treatment or surgery. It has seven steps in three phases.',
+    link: { label: 'See all seven steps', href: '/about#our-algorithm-of-care' },
+  },
   where: { id: 'where-and-when', title: 'Where and when' },
   fees: {
     id: 'fees-medisave-and-insurance',
@@ -43,6 +54,7 @@ export const visit = {
     ['booking', 'Booking'],
     ['what-to-bring', 'What to bring'],
     ['at-the-consultation', 'Consultation'],
+    ['care-algorithm', 'Care plan'],
     ['where-and-when', 'Find us'],
     ['fees-medisave-and-insurance', 'Fees'],
     ['in-an-emergency', 'Emergency'],
