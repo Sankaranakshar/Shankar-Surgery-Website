@@ -467,3 +467,5 @@ details.more > :not(summary) { max-width: 44rem; }
   .crumbs a { position: relative; }
   .crumbs a::before { content: ''; position: absolute; inset: -.85rem -.35rem; }
 }
+.jump-toggle { margin-top: 1.25rem; }
+.jump-toggle + .jump { margin-top: .75rem; }
