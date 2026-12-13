@@ -120,7 +120,7 @@ section { padding: 3rem 0; }
 /* Services cards: the Know more button always sits at the bottom of its card, so buttons line up across a row, and is a little smaller. */
 .svc-group .rows .row { grid-template-rows: auto 1fr auto; }
 .svc-group .rows .row-links { margin-top: .9rem; align-self: end; }
-.svc-group .rows .row-links .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
+.svc-group .rows .row-links .btn { min-height: 44px; padding: .45rem 1.15rem; font-size: .85rem; }
 
 /* Why Shankar Surgery: a soft panel with a numbered list */
 .approach-panel { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; }
@@ -226,7 +226,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .svc-line-head h3 { margin: 0 0 .35rem; }
 .svc-line-head p { margin: 0; color: var(--muted); }
 .svc-line .row-links { margin-top: .9rem; }
-.svc-line .row-links .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; background: #fff; }
+.svc-line .row-links .btn { min-height: 44px; padding: .45rem 1.15rem; font-size: .85rem; background: #fff; }
 .entries { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: .5rem; }
 .entry details { background: #fff; border-radius: 14px; padding: 0 1.1rem; }
 .entry summary { cursor: pointer; font-weight: 600; color: var(--navy); padding: .85rem 0; min-height: 48px; line-height: 1.4; display: flex; align-items: center; justify-content: space-between; gap: 1rem; list-style: none; }
@@ -239,7 +239,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .svc-disclaimer { max-width: 44rem; margin: 0 0 2.5rem; }
 @media (max-width: 47.99rem) { .svc-disclaimer { margin-bottom: 1.5rem; padding: .9rem 1.1rem; font-size: .88rem; } }
 .entry-body .know-more { margin: 1rem 0 0; }
-.entry-body .know-more .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
+.entry-body .know-more .btn { min-height: 44px; padding: .45rem 1.15rem; font-size: .85rem; }
 .svc-plan { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; display: grid; gap: 1.25rem; align-items: center; margin-top: 1rem; }
 .svc-plan h2 { margin: 0 0 .5rem; font-size: 1.5rem; }
 .svc-plan p { margin: 0; max-width: 36rem; color: var(--muted); }
@@ -456,3 +456,14 @@ details.more > :not(summary) { max-width: 44rem; }
 .cf-note { margin: .9rem 0 0; font-weight: 600; color: var(--navy) !important; }
 @media (min-width: 48rem) { .cf-choices { grid-template-columns: repeat(3, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .cf-fill, .cf-node, .cf-body { transition: none; } }
+
+/* Touch targets (our rule is 44px). Links in the footer and the breadcrumb sit close together, so on phones and tablets they get taller rows or a bigger invisible tap area. */
+.f-contact { margin: 0; display: grid; justify-items: start; }
+@media (max-width: 47.99rem), (pointer: coarse) {
+  footer ul { gap: 0; }
+  footer li a, .f-contact a { display: flex; align-items: center; min-height: 44px; width: fit-content; }
+  .next-step li a { display: inline-flex; align-items: center; min-height: 44px; }
+  .plain-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .crumbs a { position: relative; }
+  .crumbs a::before { content: ''; position: absolute; inset: -.85rem -.35rem; }
+}

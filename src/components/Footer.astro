@@ -9,8 +9,10 @@ const a = clinic.address;
       <div>
         <strong style="color:#fff;font-family:var(--heading);letter-spacing:.06em">SHANKAR SURGERY</strong>
         <p style="margin-top:.5rem">
-          {a.unit} {a.building}<br>{a.street}, {a.city} {a.postalCode}<br>
-          <a href={clinic.phoneLink}>{clinic.phone}</a><br>
+          {a.unit} {a.building}<br>{a.street}, {a.city} {a.postalCode}
+        </p>
+        <p class="f-contact">
+          <a href={clinic.phoneLink}>{clinic.phone}</a>
           <a href={`mailto:${clinic.email}`}>{clinic.email}</a>
         </p>
       </div>
