@@ -7,6 +7,7 @@ reviewer: Dr Sriram Shankar
 reviewed: 2021-09-22
 published: 2021-09-22
 updated: 2021-09-22
+topic: clinic
 ---
 
 I am entering a new era of technology assisted medical practice. I have been a doctor for close to 39 years and like all professional frogs in the well have focussed on clinical work. Till 2005 it was necessary to travel to learn and see where the world was inching towards. Knowledge sharing was limited to people who could travel for meetings or afford to subscribe to expensive journals. Come 2005 with the advent of YouTube much changed. It afforded people from remote corners to share their experiences and share knowledge. I haven't set foot in the Americas ever since for medical meetings.

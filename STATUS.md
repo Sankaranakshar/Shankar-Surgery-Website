@@ -77,7 +77,18 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
-### Suggestions dropdown in the Patient education and Services find boxes (13 December, branch claude/search-suggestions, not pushed)
+### Cleanup after pull request 14 (13 December, branch claude/cleanup)
+
+Akshar asked for the cleanup items first.
+
+- **Removed `hands-heart.png`** (932 KB). No page used it, but the site copied it into every build. The built site's assets folder dropped from about 1.9 MB to 1.0 MB (the file is still in git history if ever wanted).
+- **`srirams-first-blog.md`** now says `topic: clinic` outright. It already landed in "From the clinic" because that is the default, so nothing changes on the page (checked: the group and the article still show on the normal build).
+- **STATUS.md headings** that said "not pushed" or "not yet committed" now say merged.
+- **Left alone on purpose:** `DRAFT-NOTES.md` stays in the content folder (the site does not build it, and STATUS.md and the questions list point to it by that path). `dr-darren-lee.jpg` source stays at 2.79 MB (the site serves 18 and 34 KB copies; shrinking the original only saves repository size and means re-saving the doctor's photo).
+- **Tested:** both builds, 0 errors (89 and 13 pages).
+- **Roll back:** revert the commit.
+
+### Suggestions dropdown in the Patient education and Services find boxes (13 December, branch claude/search-suggestions, merged in pull request 14)
 
 Akshar asked that typing in the find box shows a dropdown of suggested pages and that pressing Enter shows the full list.
 
@@ -88,7 +99,7 @@ Akshar asked that typing in the find box shows a dropdown of suggested pages and
 - **Note.** On the real build only 1 article is published, so suggestions will be sparse there until the drafts are published.
 - **Roll back:** revert the commit.
 
-### Contact message when a search finds nothing (13 December, branch claude/search-contact-message, not pushed)
+### Contact message when a search finds nothing (13 December, branch claude/search-contact-message, merged in pull request 14)
 
 Akshar asked that anyone who searches for something the website does not have is told to contact us. Done in all three places:
 
@@ -110,7 +121,7 @@ Akshar asked for a comparison before going live. Sources: the old site's public 
 - **Titles updated (Akshar's yes).** The page titles now carry "Singapore": About "About us, heart and lung surgery, Singapore", Contact "Contact and opening hours, Singapore", Patient education "Patient education, heart and lung, Singapore" (each followed by "| Shankar Surgery", 54 to 61 characters). Home and Services already had it or a clear topic. Both builds 0 errors. Roll back: revert the commit.
 - **Not checked.** What Google has actually indexed (needs Search Console, Akshar's account), and links from other websites to old addresses.
 
-### UI polish after the review (13 December, branch claude/ui-polish, not pushed)
+### UI polish after the review (13 December, branch claude/ui-polish, merged in pull request 14)
 
 Akshar approved the plan to fix every finding from the review. Each fix is its own commit, so one can be undone without the others.
 
@@ -178,7 +189,7 @@ Akshar said yes to the merge and asked for all Services pages to be the same len
 - Article overlap, Akshar's rule: decide by patient ease of understanding and SEO. Claude measured every pair of the 69 articles (shared six-word phrases). The valve pairs score about 50 to 55 percent but are different conditions with a shared layout. Only double aortic arch and vascular ring are the same condition (24 identical sentences of about 55; the ring page already says a double arch is one kind). Recommendation: merge them into one article, "Vascular ring and double aortic arch repair", which would make 52 articles. Waiting for Akshar's yes because it deletes one article file.
 - Akshar pasted a gaps list; checked against the files on 13 December: service pages are 649 to 4,867 bytes (all are hidden drafts); `srirams-first-blog.md` is a published 2021 article by Dr Sriram; `DRAFT-NOTES.md` sits in the content folder (not built into the site); `dr-darren-lee.jpg` is 2.79 MB in the source but the site serves 18 and 34 KB versions; `hands-heart.png` (932 KB) is copied into the built site but no page refers to it.
 
-### Patient education: filters fold away (13 December, Akshar: make the filter section collapsible; not yet committed)
+### Patient education: filters fold away (13 December, Akshar: make the filter section collapsible; since committed and merged)
 - The Everyone / Adults / Children buttons and the topic jump buttons now sit behind one "Filters" button under the search box. It starts closed. When a filter is chosen the button shows it, for example "Filters: Children", even when closed. Without JavaScript the folding does not apply and the topic buttons simply show.
 - Same day: the opened panel now has two visible headings: "Show articles for" above Everyone / Adults / Children, and "Jump to a topic" above the topic buttons. Both fold away with the panel.
 - Tested: normal build 13 pages 0 errors; browser at 1280px and 375px: opens and closes, filter chosen is shown on the closed button, counts correct (Children 47, Adults 31), no sideways scrolling, button 44px tall.
@@ -189,7 +200,7 @@ Akshar said yes to the merge and asked for all Services pages to be the same len
 - Next step is Akshar's: approve a budget (a new cost), get quotes from medical illustrators and send them `ILLUSTRATION-BRIEF.md`. Claude cannot hire anyone or send messages. Dr Sriram must check the anatomy in two stages.
 - Until the illustration arrives the home page keeps its current "What we treat" cards. The sample page and its scroll behaviour are the starting point for building it in. Nothing was committed.
 
-### Patient education page rebuilt (13 December, Akshar: "update all pages especially patient education"; NOT yet committed, waiting for Akshar's approval)
+### Patient education page rebuilt (13 December, Akshar: "update all pages especially patient education"; since committed and merged)
 - Why: the page was one very long scroll (about 10,800 px) with the 53 condition articles in a single "Conditions we treat" group, so a parent or patient could not find their condition.
 - Now: conditions are split into seven groups by body area and age (Heart valves in adults; Coronary arteries and the aorta in adults; Lung and chest in adults; Holes and blood vessel conditions in children; Valve and complex heart conditions in children; Single ventricle care in children; Lung, windpipe and chest in children). Each group is a plain list of titles with a one-line description. The groups are set in `src/sites/shankar-surgery/patient-education.ts` (`conditionGroups`); an article not named there still shows, under "More conditions".
 - New "Find an article" box (type a word) and Everyone / Adults / Children buttons. Without JavaScript the box is hidden and every article shows. On phones the ten jump buttons are hidden so the search box is on the first screen.
