@@ -476,3 +476,8 @@ details.more > :not(summary) { max-width: 44rem; }
   .facts { display: none; }
   .swipe-hint { display: block; }
 }
+
+/* Patient education on phones: articles folded behind a Show all button (see the script in patient-education.astro). */
+[data-fold] { display: none !important; }
+.pe-more { margin-top: 1rem; }
+.pe-more[hidden] { display: none; }

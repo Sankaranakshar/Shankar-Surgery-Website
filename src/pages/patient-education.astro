@@ -105,6 +105,18 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
     }
     if (fbtn) { fbtn.hidden = false; panel(false); fbtn.addEventListener('click', function () { panel(fbtn.getAttribute('aria-expanded') !== 'true'); }); }
     var filter = 'all';
+    // On phones a long group shows its first 6 articles and a Show all button. Searching or filtering always shows every match.
+    var LIMIT = 6, mq = window.matchMedia ? window.matchMedia('(max-width: 47.99rem)') : { matches: false };
+    function more(g) {
+      var b = g.querySelector('.pe-more');
+      if (!b) {
+        b = document.createElement('button');
+        b.type = 'button'; b.className = 'btn btn-ghost pe-more'; b.hidden = true;
+        b.addEventListener('click', function () { g.setAttribute('data-open', g.getAttribute('data-open') === '1' ? '0' : '1'); run(); if (g.getAttribute('data-open') !== '1') g.scrollIntoView({ block: 'start' }); });
+        g.appendChild(b);
+      }
+      return b;
+    }
     function run() {
       var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0, searching = words.length > 0 || filter !== 'all';
       groups.forEach(function (g) {
@@ -119,6 +131,17 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
           if (hit) visible++;
         });
         g.hidden = visible === 0;
+        var canFold = mq.matches && !searching && visible > LIMIT + 2;
+        var open = g.getAttribute('data-open') === '1';
+        var n = 0;
+        Array.prototype.forEach.call(items, function (it) {
+          if (!it.hidden && canFold && !open && ++n > LIMIT) it.setAttribute('data-fold', ''); else it.removeAttribute('data-fold');
+        });
+        var mb = more(g), gh = g.querySelector('h2');
+        mb.hidden = !canFold;
+        mb.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mb.textContent = open ? 'Show fewer' : 'Show all ' + visible;
+        mb.setAttribute('aria-label', (open ? 'Show fewer articles in ' : 'Show all ' + visible + ' articles in ') + (gh ? gh.textContent : 'this group'));
         shown += visible;
         pills.forEach(function (p) { if (p.getAttribute('href') === '#' + g.getAttribute('aria-labelledby')) p.parentNode.hidden = visible === 0; });
       });
@@ -126,6 +149,7 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
       count.textContent = searching ? 'Showing ' + shown + ' of ' + total + ' articles.' : 'Showing all ' + total + ' articles. Select one to read it.';
     }
     q.addEventListener('input', run);
+    if (mq.addEventListener) mq.addEventListener('change', run);
     chips.forEach(function (c) { c.addEventListener('click', function () {
       filter = c.getAttribute('data-f');
       if (fnow) fnow.textContent = names[filter] ? ': ' + names[filter] : '';
