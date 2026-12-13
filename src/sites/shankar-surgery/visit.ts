@@ -29,6 +29,13 @@ export const visit = {
       link: { label: 'Our approach to care', href: '/about#our-algorithm-of-care' },
     },
   ],
+  // A short pointer only: the full animated Algorithm of Care is on the About page.
+  care: {
+    id: 'care-algorithm',
+    title: 'Our Algorithm of Care',
+    text: 'Every patient gets a clear plan: observation, medical treatment or surgery. It has seven steps in three phases.',
+    link: { label: 'See all seven steps', href: '/about#our-algorithm-of-care' },
+  },
   where: { id: 'where-and-when', title: 'Where and when' },
   fees: {
     id: 'fees-medisave-and-insurance',

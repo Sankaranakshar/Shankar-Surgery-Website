@@ -481,3 +481,10 @@ details.more > :not(summary) { max-width: 44rem; }
 [data-fold] { display: none !important; }
 .pe-more { margin-top: 1rem; }
 .pe-more[hidden] { display: none; }
+
+/* Your visit: a short pointer to the Algorithm of Care (the full version is on About). */
+.care-note { margin: 1rem 0 0; }
+.care-note h2 { margin: 0 0 .5rem; font-size: 1.4rem; }
+.care-note p { margin: 0 0 1rem; max-width: 60ch; }
+/* Your visit: jump buttons landed under the fixed header; leave room for it. */
+.visit-steps .phase, .info-card, .emergency { scroll-margin-top: 88px; }

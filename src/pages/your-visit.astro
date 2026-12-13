@@ -7,7 +7,6 @@ import PageLayout from '../layouts/PageLayout.astro';
 import { clinic } from '../site';
 import { visit } from '../sites/shankar-surgery/visit';
 import KnowMore from '../components/KnowMore.astro';
-import CareFlow from '../components/CareFlow.astro';
 const entry = (await getEntry('pages', 'your-visit'))!;
 const d = entry.data;
 const a = clinic.address;
@@ -34,7 +33,12 @@ const jump = visit.jump.map(([slug, text]) => ({ depth: 2, slug, text }));
     ))}
   </div>
 
-  <CareFlow />
+  <section class="info-card care-note" id={visit.care.id} aria-labelledby={`${visit.care.id}-h`}>
+    <h2 id={`${visit.care.id}-h`}>{visit.care.title}</h2>
+    <p>{visit.care.text}</p>
+    <a class="link-arrow" href={visit.care.link.href}>{visit.care.link.label}</a>
+  </section>
+
 
   <div class="visit-info">
     <section class="info-card" id={visit.where.id} aria-labelledby={`${visit.where.id}-h`}>
