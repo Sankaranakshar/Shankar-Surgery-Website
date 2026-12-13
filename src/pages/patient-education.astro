@@ -47,7 +47,7 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
         </div>
       </div>
     )}
-    <p id="pe-none" class="pe-none" hidden>Nothing matches that. Try a simpler word, or call us on <a href={clinic.phoneLink}>{clinic.phone}</a>.</p>
+    <p id="pe-none" class="pe-none" hidden>Nothing matches that. Try a simpler word, or contact us and we will guide you. <span class="pe-none-links"><a href={clinic.phoneLink}>Call {clinic.phone}</a><a href={`mailto:${clinic.email}`}>Email us</a></span></p>
   </div>
   {start && (
     <section class="pe-start" aria-labelledby="pe-start-h">

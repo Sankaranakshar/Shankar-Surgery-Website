@@ -77,6 +77,16 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### Contact message when a search finds nothing (13 December, branch claude/search-contact-message, not pushed)
+
+Akshar asked that anyone who searches for something the website does not have is told to contact us. Done in all three places:
+
+- **Search page.** When the search finds nothing, a box appears under the search field: "Cannot find what you are looking for? Contact us and we will guide you." with a Call button, an Email us link and "In an emergency, call 995." The box stays hidden when there are results or the box is empty. The line above it now reads "We could not find [word] on this website. You can also try a simpler word."
+- **Services and Patient education find boxes.** The "Nothing matches that" line now says "Try a simpler word, or contact us and we will guide you." with Call and Email us links (44px tall).
+- **Tested** in the browser on the built site: nonsense word shows the message and links, "valve" and "aorta" (Search) and "valve" (Services) hide it, clearing the box hides it. Both builds 0 errors. On the real build only 1 Patient education article is published (the rest are hidden drafts), so the Patient education test there shows the message for most words, as expected.
+- **Not tested:** phone width for the Search box, a screen reader.
+- **Roll back:** revert the commit.
+
 ### Old Webflow addresses compared with the new site (13 December, read only)
 
 Akshar asked for a comparison before going live. Sources: the old site's public sitemap and links, a list of its pages and blog items read from Webflow (read only, nothing changed there), and live tests of each address on the private test site.

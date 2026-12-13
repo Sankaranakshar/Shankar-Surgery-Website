@@ -488,3 +488,14 @@ details.more > :not(summary) { max-width: 44rem; }
 .care-note p { margin: 0 0 1rem; max-width: 60ch; }
 /* Your visit: jump buttons landed under the fixed header; leave room for it. */
 .visit-steps .phase, .info-card, .emergency { scroll-margin-top: 88px; }
+
+/* Search: shown when nothing is found, so a patient always has a next step. */
+.search-help { margin: 1.5rem 0 0; padding: 1.5rem; background: var(--tint); border-radius: var(--radius-lg); }
+.search-help p { margin: 0 0 .75rem; }
+.search-help-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.search-help-note { margin: 0; color: var(--muted); font-size: .95rem; }
+.search-help[hidden] { display: none; }
+
+/* The no-match line under the Services and Patient education find boxes: contact links with a 44px tap height. */
+.pe-none-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: .25rem; }
+.pe-none-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
