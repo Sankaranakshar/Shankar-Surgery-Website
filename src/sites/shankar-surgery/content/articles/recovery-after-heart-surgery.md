@@ -14,7 +14,7 @@ takeaways:
   - "At home, follow your surgeon's advice, take your medicines as prescribed and keep your follow-up appointments."
   - "Contact us soon for a fever, wound changes, worse breathlessness or a racing heartbeat. Chest pain that does not settle, fainting or not being able to breathe need emergency care."
 nextSteps:
-  - label: "Your heart surgery journey, step by step"
+  - label: "Your care journey, step by step"
     href: "/patient-education/your-heart-surgery-journey"
   - label: "Contact us"
     href: "/contact"

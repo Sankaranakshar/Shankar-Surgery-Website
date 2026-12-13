@@ -4,19 +4,43 @@
 import { getEntry } from 'astro:content';
 import { live } from '../lib/content';
 import PageLayout from '../layouts/PageLayout.astro';
-import SearchBox from '../components/SearchBox.astro';
+import { clinic } from '../site';
 import ArticleCards from '../components/ArticleCards.astro';
-import { topics, startHere } from '../sites/shankar-surgery/patient-education';
+import { topics, startHere, conditionGroups } from '../sites/shankar-surgery/patient-education';
 import Disclaimer from '../components/Disclaimer.astro';
 const entry = (await getEntry('pages', 'patient-education'))!;
 const d = entry.data;
 const articles = (await live('articles')).sort((a, b) => (a.data.order - b.data.order) || (+b.data.published - +a.data.published));
 const start = articles.find((a) => a.id === startHere);
-const groups = topics.map((t) => ({ ...t, items: articles.filter((a) => a.data.topic === t.id) })).filter((g) => g.items.length > 0);
-const jump = groups.map((g) => ({ depth: 2, slug: g.id, text: g.heading }));
+// Sections in the order they show: the topics, with "conditions" replaced by its sub-groups (adults, then children).
+const named = new Set<string>(conditionGroups.flatMap((g) => g.slugs));
+const conditions = articles.filter((a) => a.data.topic === 'conditions');
+const condSections = [
+  ...conditionGroups.map((g) => ({ id: g.id, heading: g.heading, blurb: g.blurb, audience: g.audience as string, items: g.slugs.map((s) => conditions.find((a) => a.id === s)).filter((a): a is NonNullable<typeof a> => !!a) })),
+  { id: 'more-conditions', heading: 'More conditions', blurb: 'Other conditions and operations.', audience: 'all', items: conditions.filter((a) => !named.has(a.id)) },
+];
+const sections = topics.flatMap((t) => t.id === 'conditions'
+  ? condSections.map((g) => ({ ...g, kind: 'list' as const }))
+  : [{ id: t.id, heading: t.heading, blurb: t.blurb, audience: 'all', items: articles.filter((a) => a.data.topic === t.id), kind: 'cards' as const }]
+).filter((g) => g.items.length > 0);
+const hasChildren = sections.some((g) => g.audience === 'children'), hasAdults = sections.some((g) => g.audience === 'adults');
+const jump = sections.map((g) => ({ depth: 2, slug: g.id, text: g.heading }));
+const total = sections.reduce((n, g) => n + g.items.length, 0);
 ---
 <PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide ownDisclaimer headings={jump} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
-  <SearchBox />
+  <div class="pe-find" id="pe-find" slot="head" hidden>
+    <label for="pe-q">Find an article</label>
+    <input id="pe-q" type="search" placeholder="For example: valve, aorta" autocomplete="off" enterkeyhint="search" />
+    {hasChildren && hasAdults && (
+      <div class="pe-chips" role="group" aria-label="Show articles for">
+        <button type="button" class="chip" data-f="all" aria-pressed="true">Everyone</button>
+        <button type="button" class="chip" data-f="adults" aria-pressed="false">Adults</button>
+        <button type="button" class="chip" data-f="children" aria-pressed="false">Children</button>
+      </div>
+    )}
+    <p id="pe-count" class="pe-count" role="status" aria-live="polite" data-total={total}></p>
+    <p id="pe-none" class="pe-none" hidden>Nothing matches that. Try a simpler word, or call us on <a href={clinic.phoneLink}>{clinic.phone}</a>.</p>
+  </div>
   {start && (
     <section class="pe-start" aria-labelledby="pe-start-h">
       <div>
@@ -27,14 +51,67 @@ const jump = groups.map((g) => ({ depth: 2, slug: g.id, text: g.heading }));
       <a class="btn btn-light" href={`/patient-education/${start.id}`}>Read the journey</a>
     </section>
   )}
-  {groups.map((g) => (
-    <section class="pe-group" aria-labelledby={g.id}>
+  {sections.map((g) => (
+    <section class="pe-group" aria-labelledby={g.id} data-audience={g.audience}>
       <div class="pe-head">
         <h2 id={g.id}>{g.heading}</h2>
         <p>{g.blurb}</p>
       </div>
-      <ArticleCards articles={g.items} />
+      {g.kind === 'cards' ? <ArticleCards articles={g.items} /> : (
+        <ul class="pe-list">
+          {g.items.map((a) => (
+            <li class="pe-item" data-search={`${a.data.heading ?? a.data.title} ${a.data.description}`.toLowerCase()}>
+              <a href={`/patient-education/${a.id}`}>
+                <span class="pe-item-title">{a.data.heading ?? a.data.title}</span>
+                <span class="pe-item-desc">{a.data.description}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </section>
   ))}
   <Disclaimer />
 </PageLayout>
+
+<script is:inline>
+  // Find-as-you-type and Everyone / Adults / Children for the article lists. Without JavaScript the box stays hidden and every article stays visible.
+  (function () {
+    var box = document.getElementById('pe-find'), q = document.getElementById('pe-q');
+    if (!box || !q) return;
+    box.hidden = false;
+    var count = document.getElementById('pe-count'), none = document.getElementById('pe-none');
+    var total = Number(count.getAttribute('data-total')) || 0;
+    var chips = Array.prototype.slice.call(box.querySelectorAll('.chip'));
+    var groups = Array.prototype.slice.call(document.querySelectorAll('.pe-group'));
+    var pills = Array.prototype.slice.call(document.querySelectorAll('.page-head .jump a'));
+    var filter = 'all';
+    function run() {
+      var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0, searching = words.length > 0 || filter !== 'all';
+      groups.forEach(function (g) {
+        var aud = g.getAttribute('data-audience');
+        var audOk = filter === 'all' || aud === 'all' || aud === filter;
+        var visible = 0;
+        var items = g.querySelectorAll('.pe-item, .pe-grid li');
+        Array.prototype.forEach.call(items, function (it) {
+          var text = (it.getAttribute('data-search') || it.textContent || '').toLowerCase();
+          var hit = audOk && words.every(function (w) { return text.indexOf(w) !== -1; });
+          it.hidden = !hit;
+          if (hit) visible++;
+        });
+        g.hidden = visible === 0;
+        shown += visible;
+        pills.forEach(function (p) { if (p.getAttribute('href') === '#' + g.getAttribute('aria-labelledby')) p.parentNode.hidden = visible === 0; });
+      });
+      none.hidden = shown !== 0;
+      count.textContent = searching ? 'Showing ' + shown + ' of ' + total + ' articles.' : 'Showing all ' + total + ' articles. Select one to read it.';
+    }
+    q.addEventListener('input', run);
+    chips.forEach(function (c) { c.addEventListener('click', function () {
+      filter = c.getAttribute('data-f');
+      chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      run();
+    }); });
+    run();
+  })();
+</script>

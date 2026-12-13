@@ -1,7 +1,7 @@
 ---
-title: Your heart surgery journey, step by step
-description: What happens from your first consultation to going home after heart, lung or blood vessel surgery, in seven steps, explained in plain language.
-heading: Your heart surgery journey, step by step
+title: Your care journey, step by step
+description: What happens from your first consultation to going home, in the seven steps of our care plan, whether that is observation, medicine or surgery.
+heading: Your care journey, step by step
 intro: What to expect from your first consultation to going home, and what you can ask along the way.
 author: Dr Sriram Shankar
 updated: 2026-12-09
@@ -11,8 +11,8 @@ topic: journey
 takeaways:
   - "Every patient gets a clear plan: observation, medicine or surgery. We call this our Algorithm of Care. It has seven steps."
   - "Steps 1 and 2 are a thorough consultation and a clinical diagnosis. Step 3 is choosing a plan from your care and surgical options."
-  - "Steps 4 and 5 are pre-surgery arrangements, including counselling on the costs of surgery, and meeting your care team."
-  - "Steps 6 and 7 are updates after surgery, then discharge and rehabilitation."
+  - "If you choose surgery, steps 4 and 5 are the arrangements, including counselling on costs, and meeting your care team."
+  - "Steps 6 and 7 apply after surgery: updates, then discharge and rehabilitation."
 nextSteps:
   - label: "Our approach to care"
     href: "/about#our-algorithm-of-care"

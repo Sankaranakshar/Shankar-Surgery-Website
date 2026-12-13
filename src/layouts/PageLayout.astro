@@ -42,6 +42,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
       <Breadcrumbs trail={[{ name: 'Home', path: '/' }, ...trail]} />
       <h1>{heading}</h1>
       {intro && <p class="lead">{intro}</p>}
+      <slot name="head" />
       {jump.length >= 3 && (
         <ul class={toc ? 'jump jump-has-toc' : 'jump'} aria-label="On this page">
           {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
