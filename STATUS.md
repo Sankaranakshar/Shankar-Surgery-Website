@@ -77,6 +77,21 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### Home page "What we treat" section: design decision (13 December, not on the site)
+- Akshar found the section boring. Two new ideas were built on a temporary sample page (`src/pages/sample-treat.astro`, not part of the site, must be deleted before any commit): a drawing of the lungs, heart and aorta that stays pinned while the list of conditions scrolls, with the matching part highlighted; and a "I have been told I have..." plain-words list.
+- Akshar chose the drawing (Idea A), then said the hand-built drawing is too basic and chose a professional illustration.
+- Next step is Akshar's: approve a budget (a new cost), get quotes from medical illustrators and send them `ILLUSTRATION-BRIEF.md`. Claude cannot hire anyone or send messages. Dr Sriram must check the anatomy in two stages.
+- Until the illustration arrives the home page keeps its current "What we treat" cards. The sample page and its scroll behaviour are the starting point for building it in. Nothing was committed.
+
+### Patient education page rebuilt (13 December, Akshar: "update all pages especially patient education"; NOT yet committed, waiting for Akshar's approval)
+- Why: the page was one very long scroll (about 10,800 px) with the 53 condition articles in a single "Conditions we treat" group, so a parent or patient could not find their condition.
+- Now: conditions are split into seven groups by body area and age (Heart valves in adults; Coronary arteries and the aorta in adults; Lung and chest in adults; Holes and blood vessel conditions in children; Valve and complex heart conditions in children; Single ventricle care in children; Lung, windpipe and chest in children). Each group is a plain list of titles with a one-line description. The groups are set in `src/sites/shankar-surgery/patient-education.ts` (`conditionGroups`); an article not named there still shows, under "More conditions".
+- New "Find an article" box (type a word) and Everyone / Adults / Children buttons. Without JavaScript the box is hidden and every article shows. On phones the ten jump buttons are hidden so the search box is on the first screen.
+- The site-wide search box was removed from this page (it is still on the Search page).
+- Same day, Akshar's two follow-ups: (1) the find box and Everyone/Adults/Children buttons now sit inside the grey heading block with the title and intro, above the jump buttons; (2) wording no longer suggests surgery is the only option: group "Your visit and your surgery" is now "Your visit and your care"; the page intro says conditions and "how they are treated, with or without surgery"; the first article is retitled "Your care journey, step by step" (web address unchanged), with its description and two takeaways reworded so steps 4 to 7 read as applying if surgery is chosen. The article body already described observation, medicine and surgery.
+- Tested: normal build 13 pages 0 errors; drafts build 90 pages 0 errors; browser at 1280px and 375px: all 69 articles listed, search "valve" gives 18, Children gives 47, Adults 31, no results message works, jump buttons follow the filter, no sideways scrolling, tap targets 44px or more, keyboard focus outline visible.
+- Not tested: on the Cloudflare test site (not deployed); tablet width by eye.
+
 ### General-information notice on every page (13 December, Akshar: "add disclaimer to all pages")
 - Before: the footer on every page already had one small grey line, and the full notice box showed only on articles, service pages, Services and Patient education.
 - Now: the full notice box also shows at the bottom of every other page (home, About, Contact, Your visit, both doctor profiles, Privacy, Search). It says "This website explains..." on those pages and "This page explains..." on the medical pages. Not added to Terms (it is the full disclaimer itself) or the 404 page.
