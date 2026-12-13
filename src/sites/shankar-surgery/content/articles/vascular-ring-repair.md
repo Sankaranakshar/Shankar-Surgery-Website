@@ -1,8 +1,8 @@
 ---
-title: "Vascular ring repair"
-description: What a vascular ring is, the different kinds, how it presses on a child's windpipe and food pipe, how it is found, and how it is divided at surgery.
-heading: "Vascular ring repair"
-intro: What a vascular ring is, and how it is repaired.
+title: "Vascular ring and double aortic arch repair"
+description: What a vascular ring and a double aortic arch are, how they press on a child's windpipe and food pipe, how they are found, and how the ring is divided.
+heading: "Vascular ring and double aortic arch repair"
+intro: What a vascular ring and a double aortic arch are, and how they are repaired.
 author: Dr Sriram Shankar
 updated: 2026-12-12
 published: 2026-12-12
@@ -25,7 +25,8 @@ draft: true
 DRAFT for Dr Sriram to check (not part of the website text). Delete this note when he has reviewed the page. BATCH 3 (see ARTICLE-PLAN.md).
 1. From his old site and 2026 biography: vascular ring repair is on his list of children's heart operations. The old site says the ring is divided to free the windpipe and the food pipe. That is all the page says about what he does.
 2. Everything else is general plain-language text written from public sources and is new. Please check every statement. Sources used: NHS, GOSH, Seattle Children's and CHOP pages on vascular rings, and MedlinePlus. Please check especially: the kinds of ring named, the pulmonary artery sling mention, the operation described and the risks.
-3. Which rings does he repair (double arch, right arch with a left ligament, others)? Is a pulmonary artery sling (a different condition, where the left lung artery wraps round the windpipe) part of his work? The page mentions it only in one line. Correct it to his practice. This page and the double aortic arch page overlap: Akshar to decide whether they stay separate or are merged (see the plan).
+3. MERGED on 13 Dec 2026 (Akshar's rule: patient ease of understanding and SEO): this page now also holds what used to be the separate double aortic arch page. The double aortic arch wording is from that page and was fact-checked with it. Also check: does he do the operation through the side of the chest or by keyhole, and in which children is the breastbone opened? Does he work with the ear, nose and throat team for the airway?
+4. Which rings does he repair (double arch, right arch with a left ligament, others)? Is a pulmonary artery sling (a different condition, where the left lung artery wraps round the windpipe) part of his work? The page mentions it only in one line. Correct it to his practice. Correct it to his practice.
 No hospital stay, recovery times or percentages are given, on purpose (question 7 on his list).
 FACT-CHECK: on 12 Dec 2026 an independent reader compared the statements with public pages (CHOP, review articles and other children's hospital pages) and the corrections were applied. Cleveland Clinic, Seattle Children's, MedlinePlus, NHS and the full texts of some reviews could not be opened, so some points rest on general medical knowledge: the other arrangements of the arm artery. Dr Sriram's review is still required.
 To publish: remove "draft: true", add "reviewer: Dr Sriram Shankar" and "reviewed: <date>" at the top, and delete this note.
@@ -37,7 +38,7 @@ Blood vessels near the heart normally pass in front of or beside the windpipe (t
 
 ## The kinds of ring
 
-- **Double aortic arch.** Two aortic arches form a complete ring. This is one of the most common. The article on double aortic arch describes it.
+- **Double aortic arch.** Two aortic arches form, one on each side, and join behind the windpipe and the food pipe. Together they make a complete ring. This is one of the most common kinds. The two arches may be of similar size, or one may be smaller.
 - **Right aortic arch with a left ligament.** The aortic arch curves to the right instead of the left, and a fibrous cord (the ligamentum arteriosum, what remains of the duct that was open before birth) or a vessel on the left completes the ring.
 - **Other arrangements.** Some children have an artery to the arm in an unusual place, passing behind the food pipe. By itself this is not a complete ring, but it can press on the food pipe, and it often causes no symptoms.
 
@@ -64,13 +65,13 @@ Some children have mild symptoms and are found later. Sudden severe breathing di
 
 ## Your choices
 
-If a ring is causing symptoms, surgery is advised, because no medicine relieves the pressure and it is unlikely to improve with time. If a ring is found by chance and causes no symptoms, the team may discuss watching.
+If a ring is causing symptoms, surgery is advised, because no medicine relieves the pressure and it is unlikely to improve with time. A double aortic arch usually causes symptoms, and repair is often advised even when they are mild. If a ring is found by chance and causes no symptoms, the team may discuss watching.
 
 ## The operation
 
-The operation is done under a general anaesthetic, so your child is asleep. The surgeon usually works through a cut on the left side of the chest, between the ribs. Some children can have it through small cuts with a camera. A heart-lung machine is not usually needed.
+The operation is done under a general anaesthetic, so your child is asleep. The surgeon usually works through a cut on the left side of the chest, between the ribs. Some children can have it through small cuts with a camera. Occasionally the breastbone is opened. A heart-lung machine is not usually needed.
 
-The surgeon divides the part of the ring that will free the windpipe and the food pipe (the smaller arch, or the fibrous cord or vessel that closes the ring), and frees the windpipe and the food pipe from any fibrous bands. The chest is then closed. Sometimes a bronchoscopy is done during the operation to check the airway.
+The surgeon divides the part of the ring that will free the windpipe and the food pipe (in a double aortic arch, usually the smaller arch or the one with less blood flow, divided between clamps and the ends stitched; in other rings, the fibrous cord or vessel that closes the ring), and frees the windpipe and the food pipe from any fibrous bands. The chest is then closed. Sometimes a bronchoscopy is done during the operation to check the airway.
 
 ## Before and after
 

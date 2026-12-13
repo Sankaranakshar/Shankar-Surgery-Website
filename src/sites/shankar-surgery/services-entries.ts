@@ -161,17 +161,11 @@ export const serviceEntries: Record<string, Entry[]> = {
       done: 'The separated parts are joined, so that blood can reach the body.',
     },
     {
-      name: 'Double aortic arch repair',
-      slug: 'double-aortic-arch-repair',
-      what: 'Two aortic arches form a ring around the windpipe and the food pipe. The ring can press on them and cause breathing or swallowing problems.',
-      done: 'One of the arches is divided, to free the windpipe and the food pipe.',
-      also: 'vascular ring',
-    },
-    {
-      name: 'Vascular ring repair',
+      name: 'Vascular ring and double aortic arch repair',
       slug: 'vascular-ring-repair',
-      what: 'Blood vessels near the heart form a ring around the windpipe and the food pipe, and press on them. A double aortic arch is one kind.',
-      done: 'The ring is divided by surgery, to free the windpipe and the food pipe.',
+      what: 'Blood vessels near the heart form a ring around the windpipe and the food pipe, and press on them, causing breathing or swallowing problems. A double aortic arch, in which two aortic arches form the ring, is one kind.',
+      done: 'The ring is divided by surgery. In a double aortic arch, one of the arches is divided. This frees the windpipe and the food pipe.',
+      also: 'vascular ring double aortic arch',
     },
     {
       name: 'Aortopulmonary window repair',
