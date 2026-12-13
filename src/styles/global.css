@@ -215,11 +215,6 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .svc-group h2 { margin: 0 0 .5rem; font-size: 1.6rem; }
 .svc-blurb { margin: 0; color: var(--muted); }
 /* Services lookup: search box, then each condition with its operations as small expandable entries */
-.svc-find { background: var(--tint); border-radius: var(--radius-lg); padding: 1.5rem; margin: 0 0 2.5rem; display: grid; gap: .6rem; max-width: 44rem; }
-.svc-find label { font-weight: 600; color: var(--navy); }
-.svc-find input { width: 100%; min-height: 52px; font: inherit; padding: .6rem 1.1rem; border: 2px solid var(--line); border-radius: var(--pill); background: #fff; color: var(--ink); }
-.svc-find input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-color: var(--navy); }
-.svc-count, .svc-none { margin: 0; color: var(--muted); font-size: .95rem; }
 .prose .svc-lines, .prose .entries { padding-left: 0; margin-bottom: 0; }
 .prose .entries { margin-top: 1.1rem; }
 .prose .svc-line, .prose .entry { margin-bottom: 0; }
@@ -242,7 +237,7 @@ footer small { display: block; margin-top: 1.5rem; color: #8ea4b1; line-height: 
 .entry-body p { margin: 0 0 .6rem; color: var(--ink); }
 .entry-body p:last-child { margin-bottom: 0; }
 .svc-disclaimer { max-width: 44rem; margin: 0 0 2.5rem; }
-@media (max-width: 47.99rem) { .svc-disclaimer { margin-bottom: 1.5rem; padding: .9rem 1.1rem; font-size: .88rem; } .svc-find { margin-bottom: 1.25rem; } }
+@media (max-width: 47.99rem) { .svc-disclaimer { margin-bottom: 1.5rem; padding: .9rem 1.1rem; font-size: .88rem; } }
 .entry-body .know-more { margin: 1rem 0 0; }
 .entry-body .know-more .btn { min-height: 40px; padding: .45rem 1.15rem; font-size: .85rem; }
 .svc-plan { background: var(--tint); border-radius: var(--radius-lg); padding: 2rem 1.5rem; display: grid; gap: 1.25rem; align-items: center; margin-top: 1rem; }
