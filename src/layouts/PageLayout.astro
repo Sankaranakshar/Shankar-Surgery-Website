@@ -20,9 +20,12 @@ interface Props {
   headings?: { depth: number; slug: string; text: string }[];
   wide?: boolean;
   hideVisit?: boolean;
+  ownDisclaimer?: boolean; // the page shows the notice itself
+  sideToc?: boolean; // long pages: on wide screens the contents list sits beside the text, and follows your place
 }
-const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
+const { title, description, path, heading, intro, trail, updated, medical, headings = [], wide = false, hideVisit = false, sideToc = false, ownDisclaimer = false, draft = false, pageType, extraNodes = [], mainEntity } = Astro.props;
 const jump = headings.filter((h) => h.depth === 2);
+const toc = sideToc && jump.length >= 3;
 const doctorOf = (name?: string) => clinic.doctors.find((d) => d.name === name) ?? null;
 const author = medical ? doctorOf(medical.author) : null;
 const nodes = [
@@ -32,22 +35,31 @@ const nodes = [
 ];
 const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={title} description={description} path={path} trail={trail} nodes={nodes}>
+<Base title={title} description={description} path={path} trail={trail} nodes={nodes} disclaimer={!medical && !ownDisclaimer && path !== '/terms'}>
   {draft && <p class="draft-banner" role="note"><strong>DRAFT.</strong> Not published. This page is shown only for review, on the private test site and in the local preview, until the doctor concerned has reviewed it. It will not appear on the real website until it is published.</p>}
   <div class="page-head">
     <div class="wrap">
       <Breadcrumbs trail={[{ name: 'Home', path: '/' }, ...trail]} />
       <h1>{heading}</h1>
       {intro && <p class="lead">{intro}</p>}
+      <slot name="head" />
       {jump.length >= 3 && (
-        <ul class="jump" aria-label="On this page">
+        <ul class={toc ? 'jump jump-has-toc' : 'jump'} aria-label="On this page">
           {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
         </ul>
       )}
     </div>
   </div>
   <section>
-    <div class={wide ? 'wrap' : 'wrap'}>
+    <div class={toc ? 'wrap has-toc' : 'wrap'}>
+      {toc && (
+        <nav class="toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            {jump.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          </ol>
+        </nav>
+      )}
       <slot name="before" />
       <div class={wide ? "prose wide" : "prose"} data-pagefind-body><slot /></div>
       <slot name="after" />
@@ -60,4 +72,21 @@ const fmt = (d: Date) => d.toLocaleDateString('en-SG', { day: 'numeric', month: 
     </div>
   </section>
   {!hideVisit && <Visit />}
+  {toc && (
+    <script is:inline>
+      (function () {
+        var links = [].slice.call(document.querySelectorAll('.toc a'));
+        var heads = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
+        if (!heads.length) return;
+        function update() {
+          var cur = heads[0];
+          heads.forEach(function (h) { if (h.getBoundingClientRect().top < 240) cur = h; });
+          links.forEach(function (a) { if (a.getAttribute('href') === '#' + cur.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+        }
+        var tick = false;
+        addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(function () { update(); tick = false; }); } }, { passive: true });
+        update();
+      })();
+    </script>
+  )}
 </Base>

@@ -36,7 +36,7 @@ export const visit = {
     id: 'in-an-emergency',
     title: 'In an emergency',
     // The number itself and its label come from clinic.emergency.
-    text: 'Call the emergency line below, call 995 for an ambulance, or go to the nearest hospital emergency department.',
+    text: 'Call 995 for an ambulance, or go to the nearest hospital emergency department. After hours, for Dr Shankar\u2019s assistance, call the number below.',
   },
   // Short labels for the jump pills under the intro (id, label).
   jump: [

@@ -42,10 +42,10 @@ export const clinic = {
   phoneLink: 'tel:+6564797718',
   email: 'healthyheart@shankarsurgery.com',
   emergency: {
-    // Hospital emergency line shown on the Contact page (as on the current site).
+    // After-hours number for Dr Shankar's assistance, shown on the Contact and Your visit pages (as on the current site). In an emergency the pages say to call 995 first.
     phone: '+65 6535 8833',
     phoneLink: 'tel:+6565358833',
-    note: '24 hrs international service',
+    note: 'After hours, for Dr Shankar\u2019s assistance. 24 hrs international service.',
   },
   // Hours as published on the current Contact page.
   hours: [

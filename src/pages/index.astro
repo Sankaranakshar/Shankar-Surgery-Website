@@ -32,8 +32,7 @@ const people = [
     <div class="wrap">
       <div class="hero-card">
         <div class="hero-text">
-          <p class="small">{home.eyebrow}</p>
-          <h1>{home.headingMain} <em class="accent">{home.headingAccent}</em></h1>
+          <h1>{home.headingMain} {home.headingAccent}</h1>
           <p class="intro">{home.lead}</p>
           <div class="actions">
             <a class="btn btn-light" href={clinic.appointmentUrl} target="_blank" rel="noopener">Book an appointment</a>
@@ -52,7 +51,7 @@ const people = [
     <div class="wrap">
       <dl>
         <div class="f"><dt>Where</dt><dd>{a.building}<br>{a.unit}, {a.street}</dd></div>
-        <div class="f"><dt>Opening hours</dt><dd>Mon to Fri {clinic.hours[0].label}<br>Sat {clinic.hours[1].label}</dd></div>
+        <div class="f"><dt>Opening hours</dt><dd>Mon to Fri: {clinic.hours[0].label}<br>Saturday: {clinic.hours[1].label}</dd></div>
         <div class="f"><dt>Contact</dt><dd><a href={clinic.phoneLink}>{clinic.phone}</a><br><a href={`mailto:${clinic.email}`}>{clinic.email}</a></dd></div>
       </dl>
     </div>

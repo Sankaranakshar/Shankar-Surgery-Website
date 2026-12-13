@@ -14,10 +14,10 @@ export const home = {
   heroCaption: 'Dr Sriram Shankar, Cardiothoracic Surgeon',
   areasHeading: 'What we treat',
   areas: [
-    { go: 'Adult services', title: 'Heart disease', text: 'Surgery and care for conditions of the heart.', href: '/services#adults' },
-    { go: 'Adult services', title: 'Blood vessel disease', text: 'Surgery and care for conditions of the blood vessels.', href: '/services#adults' },
-    { go: 'Adult services', title: 'Lung conditions', text: 'Surgery and care for conditions of the lungs and chest.', href: '/services#adults' },
-    { go: 'Children’s services', title: 'Children’s heart surgery', text: 'Antenatal counselling, surgery for complex heart defects and long term follow-up.', href: '/services#children' },
+    { go: 'See heart conditions', title: 'Heart disease', text: 'Surgery and care for conditions of the heart.', href: '/services#line-coronary-bypass' },
+    { go: 'See blood vessel conditions', title: 'Blood vessel disease', text: 'Surgery and care for conditions of the blood vessels.', href: '/services#line-aortic-surgery' },
+    { go: 'See lung conditions', title: 'Lung conditions', text: 'Surgery and care for conditions of the lungs and chest.', href: '/services#line-thoracic-surgery' },
+    { go: 'See children’s conditions', title: 'Children’s heart surgery', text: 'Antenatal counselling, surgery for complex heart defects and long term follow-up.', href: '/services#children' },
   ],
   approachHeading: 'Why Shankar Surgery',
   approachIntro: 'What you can expect when you see us.',
@@ -29,5 +29,5 @@ export const home = {
   ],
   doctorsHeading: 'Our doctors and team',
   visitHeading: 'We are here to help you',
-  visitText: 'Call during opening hours. After hours, email us. In an emergency, call +65 6535 8833.',
+  visitText: 'Call during opening hours. In an emergency, call 995. After hours, for Dr Shankar\u2019s assistance, call +65 6535 8833.',
 };

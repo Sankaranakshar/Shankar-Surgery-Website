@@ -4,6 +4,7 @@ import '../styles/global.css';
 import { getImage } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Disclaimer from '../components/Disclaimer.astro';
 import { clinic } from '../site';
 import { clinicNode, websiteNode, breadcrumbNode } from '../lib/schema';
 import logo from '../sites/shankar-surgery/assets/logo-heart.png';
@@ -16,8 +17,9 @@ interface Props {
   trail?: { name: string; path: string }[]; // breadcrumb trail (home is added automatically)
   nodes?: object[]; // extra structured data for this page (page type, doctors, article)
   noindex?: boolean;
+  disclaimer?: boolean; // the website-wide notice above the footer. Off where the page already shows one (medical pages, Services, Patient education) or is the notice itself (Terms)
 }
-const { title, description, path, trail = [], nodes = [], noindex = false } = Astro.props;
+const { title, description, path, trail = [], nodes = [], noindex = false, disclaimer = true } = Astro.props;
 const fullTitle = path === '/' ? title : `${title} | ${clinic.name}`;
 const canonical = new URL(path, clinic.url).toString();
 const logoImg = await getImage({ src: logo, width: 512, format: 'png' });
@@ -59,6 +61,7 @@ const graph = {
   <Header current={path} />
   <main id="main">
     <slot />
+    {disclaimer && <div class="wrap"><Disclaimer site class="site-disclaimer" /></div>}
   </main>
   <Footer />
   <!-- Google Analytics (decision 6: kept). Loaded after the page so it never slows the first view.
