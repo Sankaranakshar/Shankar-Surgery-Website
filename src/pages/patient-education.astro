@@ -27,18 +27,26 @@ const hasChildren = sections.some((g) => g.audience === 'children'), hasAdults =
 const jump = sections.map((g) => ({ depth: 2, slug: g.id, text: g.heading }));
 const total = sections.reduce((n, g) => n + g.items.length, 0);
 ---
-<PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide ownDisclaimer headings={jump} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
+<PageLayout title={d.title} description={d.description} path="/patient-education" heading={d.heading ?? d.title} intro={d.intro} updated={d.updated} wide ownDisclaimer jumpLabel="Jump to a topic" headings={jump} trail={[{ name: 'Patient education', path: '/patient-education' }]}>
   <div class="pe-find" id="pe-find" slot="head" hidden>
     <label for="pe-q">Find an article</label>
     <input id="pe-q" type="search" placeholder="For example: valve, aorta" autocomplete="off" enterkeyhint="search" />
+    <p id="pe-count" class="pe-count" role="status" aria-live="polite" data-total={total}></p>
+    <button type="button" class="pe-filter-btn" id="pe-filter-btn" aria-expanded="false" aria-controls="pe-chips" hidden>
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 5h14M6 10h8M9 15h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+      <span>Filters<span class="pe-filter-now" id="pe-filter-now"></span></span>
+      <svg class="pe-chev" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </button>
     {hasChildren && hasAdults && (
-      <div class="pe-chips" role="group" aria-label="Show articles for">
-        <button type="button" class="chip" data-f="all" aria-pressed="true">Everyone</button>
-        <button type="button" class="chip" data-f="adults" aria-pressed="false">Adults</button>
-        <button type="button" class="chip" data-f="children" aria-pressed="false">Children</button>
+      <div class="pe-chips-wrap" id="pe-chips">
+        <p class="pe-label" id="pe-chips-label">Show articles for</p>
+        <div class="pe-chips" role="group" aria-labelledby="pe-chips-label">
+          <button type="button" class="chip" data-f="all" aria-pressed="true">Everyone</button>
+          <button type="button" class="chip" data-f="adults" aria-pressed="false">Adults</button>
+          <button type="button" class="chip" data-f="children" aria-pressed="false">Children</button>
+        </div>
       </div>
     )}
-    <p id="pe-count" class="pe-count" role="status" aria-live="polite" data-total={total}></p>
     <p id="pe-none" class="pe-none" hidden>Nothing matches that. Try a simpler word, or call us on <a href={clinic.phoneLink}>{clinic.phone}</a>.</p>
   </div>
   {start && (
@@ -85,6 +93,17 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
     var chips = Array.prototype.slice.call(box.querySelectorAll('.chip'));
     var groups = Array.prototype.slice.call(document.querySelectorAll('.pe-group'));
     var pills = Array.prototype.slice.call(document.querySelectorAll('.page-head .jump a'));
+    // Filters panel: the Everyone / Adults / Children buttons and the topic buttons fold away behind one Filters button.
+    var fbtn = document.getElementById('pe-filter-btn'), fnow = document.getElementById('pe-filter-now');
+    var chipsBox = document.getElementById('pe-chips'), jumpList = document.querySelector('.page-head .jump'), jumpLabel = document.getElementById('jump-label');
+    var names = { all: '', adults: 'Adults', children: 'Children' };
+    function panel(open) {
+      if (chipsBox) chipsBox.hidden = !open;
+      if (jumpList) jumpList.hidden = !open;
+      if (jumpLabel) jumpLabel.hidden = !open;
+      if (fbtn) fbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    if (fbtn) { fbtn.hidden = false; panel(false); fbtn.addEventListener('click', function () { panel(fbtn.getAttribute('aria-expanded') !== 'true'); }); }
     var filter = 'all';
     function run() {
       var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0, searching = words.length > 0 || filter !== 'all';
@@ -109,6 +128,7 @@ const total = sections.reduce((n, g) => n + g.items.length, 0);
     q.addEventListener('input', run);
     chips.forEach(function (c) { c.addEventListener('click', function () {
       filter = c.getAttribute('data-f');
+      if (fnow) fnow.textContent = names[filter] ? ': ' + names[filter] : '';
       chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
       run();
     }); });
