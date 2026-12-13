@@ -77,6 +77,17 @@ Tested: normal build 13 pages, 0 errors, 2 warnings (both flag the word "special
 - Tested: normal build 13 pages 0 errors; drafts build 0 errors; local browser shows the three pages and the Know more buttons.
 - Next: Akshar and Dr Sriram read the pilot, then the rest in batches (see ARTICLE-PLAN.md). Dr Sriram must review before anything is published.
 
+### Old Webflow addresses compared with the new site (13 December, read only)
+
+Akshar asked for a comparison before going live. Sources: the old site's public sitemap and links, a list of its pages and blog items read from Webflow (read only, nothing changed there), and live tests of each address on the private test site.
+
+- **Live on the old site (7 addresses):** `/`, `/about`, `/contact`, `/patient-education`, `/services`, `/search`, `/posts/srirams-first-blog`. Also `/blog` (already a redirect to `/patient-education`) and `/404`.
+- **Result: nothing is missing.** All of these answer on the new test site. `/posts/srirams-first-blog` and `/blog` redirect (301) to `/patient-education/srirams-first-blog` and `/patient-education`. `/404` answers. Extra forms such as `/about/` and `/about.html` redirect to `/about`.
+- **Webflow had 21 blog posts but only 1 was ever published** (Sriram's first blog). The other 20 are drafts, never public, so Google cannot know them and no redirects are needed. A draft `/book` page also exists on Webflow and was never published.
+- **Other domains to remember at go-live (not in this repo).** The old site answers on 4 domains: `shankarsurgery.com`, `www.shankarsurgery.com`, `drshankarsurgery.com` and `www.drshankarsurgery.com`. The three other than the main one currently redirect (301) to `https://shankarsurgery.com`, keeping the same path. When the domains move to Cloudflare, those same redirects must be set up, or the extra domains will stop leading anywhere. This is a Cloudflare setting that Akshar controls.
+- **Wording difference to decide (not changed).** The old page titles carry "Singapore" and the specialty, for example "Our Care Philosophy & Surgical Approach | Shankar Surgery Singapore". The new About, Contact and Patient education titles are shorter ("About us | Shankar Surgery"). Google may keep ranking either, but keeping "Singapore" in the titles is the safer choice for a local clinic.
+- **Not checked.** What Google has actually indexed (needs Search Console, Akshar's account), and links from other websites to old addresses.
+
 ### UI polish after the review (13 December, branch claude/ui-polish, not pushed)
 
 Akshar approved the plan to fix every finding from the review. Each fix is its own commit, so one can be undone without the others.
