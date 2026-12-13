@@ -4,6 +4,8 @@
 // Without JavaScript, or with "reduce motion" switched on, nothing moves: all seven steps show as a plain list.
 import { algorithm } from '../sites/shankar-surgery/algorithm';
 import KnowMore from './KnowMore.astro';
+// headingId lets a page keep its own link anchor (the About page uses #our-algorithm-of-care, which other pages link to).
+const { headingId = 'care-algorithm-h' } = Astro.props;
 // Short labels for the choice that is made at the end of step 3 (wording from the Services page and the care journey article).
 const choices = [
   { title: 'Observation', text: 'We watch carefully over time.' },
@@ -11,9 +13,9 @@ const choices = [
   { title: 'Surgery', text: 'We explain the operation, its risks and its benefits.' },
 ];
 ---
-<section class="cf" id="care-algorithm" aria-labelledby="care-algorithm-h">
+<section class="cf" id="care-algorithm" aria-labelledby={headingId}>
   <div class="prose cf-intro">
-    <h2 id="care-algorithm-h">{algorithm.heading}</h2>
+    <h2 id={headingId}>{algorithm.heading}</h2>
     <p>{algorithm.intro}</p>
   </div>
   <div class="cf-track" id="cf-track">
